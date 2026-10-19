@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 007cf35ed39616f4f92bff6bcde1acdc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6934150488528682659
+    second: GRUBBIN_0
+  - first:
+      213: -9075352386797181425
+    second: GRUBBIN_1
+  - first:
+      213: -3062990581619519248
+    second: GRUBBIN_2
+  - first:
+      213: 4007801458588894448
+    second: GRUBBIN_3
+  - first:
+      213: 2282357627603440160
+    second: GRUBBIN_4
+  - first:
+      213: 1900078463540897944
+    second: GRUBBIN_5
+  - first:
+      213: 1723298246185602212
+    second: GRUBBIN_6
+  - first:
+      213: 4233935346984825406
+    second: GRUBBIN_7
+  - first:
+      213: -6031304016224488331
+    second: GRUBBIN_8
+  - first:
+      213: 3823381856663049049
+    second: GRUBBIN_9
+  - first:
+      213: -8225519604862715459
+    second: GRUBBIN_10
+  - first:
+      213: 3687694401956789501
+    second: GRUBBIN_11
+  - first:
+      213: -6982813935689142486
+    second: GRUBBIN_12
+  - first:
+      213: 8173961608401577985
+    second: GRUBBIN_13
+  - first:
+      213: -1106828158809955857
+    second: GRUBBIN_14
+  - first:
+      213: -3627476274128470877
+    second: GRUBBIN_15
+  - first:
+      213: -4483661835769167168
+    second: GRUBBIN_16
+  - first:
+      213: 6629939828518064872
+    second: GRUBBIN_17
+  - first:
+      213: -4748231602953506449
+    second: GRUBBIN_18
+  - first:
+      213: 2418131165159177537
+    second: GRUBBIN_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GRUBBIN_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae7adf612d0b3060800000000000000
+      internalID: 6934150488528682659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_1
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06e575661fdd0280800000000000000
+      internalID: -9075352386797181425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 35
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f093306b421e75d0800000000000000
+      internalID: -3062990581619519248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_3
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4cb7d31329e9730800000000000000
+      internalID: 4007801458588894448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_4
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022d4bb7b209caf10800000000000000
+      internalID: 2282357627603440160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_5
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898a9b8ab4f6e5a10800000000000000
+      internalID: 1900078463540897944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_6
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 35
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac42fddf926ae710800000000000000
+      internalID: 1723298246185602212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_7
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 36
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32300704c5f1ca30800000000000000
+      internalID: 4233935346984825406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_8
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 35
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5747d84d3f08c4ca0800000000000000
+      internalID: -6031304016224488331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_9
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953131f9a816f0530800000000000000
+      internalID: 3823381856663049049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_10
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db97523008519dd80800000000000000
+      internalID: -8225519604862715459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_11
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcb4d435825d2330800000000000000
+      internalID: 3687694401956789501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_12
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 35
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fe996d8bf081f90800000000000000
+      internalID: -6982813935689142486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_13
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108e47c76cebf6170800000000000000
+      internalID: 8173961608401577985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_14
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1abbe57a1c3a0f0800000000000000
+      internalID: -1106828158809955857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_15
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac3a614c8d98adc0800000000000000
+      internalID: -3627476274128470877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_16
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 35
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2c00ad055d6c1c0800000000000000
+      internalID: -4483661835769167168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_17
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 36
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e29809a527420c50800000000000000
+      internalID: 6629939828518064872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_18
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 35
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f613caaa384ea1eb0800000000000000
+      internalID: -4748231602953506449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRUBBIN_19
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 35
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d3d9f9b7dee8120800000000000000
+      internalID: 2418131165159177537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GRUBBIN_0: 6934150488528682659
+      GRUBBIN_1: -9075352386797181425
+      GRUBBIN_10: -8225519604862715459
+      GRUBBIN_11: 3687694401956789501
+      GRUBBIN_12: -6982813935689142486
+      GRUBBIN_13: 8173961608401577985
+      GRUBBIN_14: -1106828158809955857
+      GRUBBIN_15: -3627476274128470877
+      GRUBBIN_16: -4483661835769167168
+      GRUBBIN_17: 6629939828518064872
+      GRUBBIN_18: -4748231602953506449
+      GRUBBIN_19: 2418131165159177537
+      GRUBBIN_2: -3062990581619519248
+      GRUBBIN_3: 4007801458588894448
+      GRUBBIN_4: 2282357627603440160
+      GRUBBIN_5: 1900078463540897944
+      GRUBBIN_6: 1723298246185602212
+      GRUBBIN_7: 4233935346984825406
+      GRUBBIN_8: -6031304016224488331
+      GRUBBIN_9: 3823381856663049049
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

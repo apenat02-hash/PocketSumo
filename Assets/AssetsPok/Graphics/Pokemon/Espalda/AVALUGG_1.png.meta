@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: e9c79d7d3a5a4f64696f7db0e5d17c4d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1487482000166123507
+    second: AVALUGG_1_0
+  - first:
+      213: 6197188067611174627
+    second: AVALUGG_1_1
+  - first:
+      213: 3477707791812552966
+    second: AVALUGG_1_2
+  - first:
+      213: 5908583933137383634
+    second: AVALUGG_1_3
+  - first:
+      213: 4161696363011752076
+    second: AVALUGG_1_4
+  - first:
+      213: -5104771964271658639
+    second: AVALUGG_1_5
+  - first:
+      213: 7477281194825600543
+    second: AVALUGG_1_6
+  - first:
+      213: -3805899343522194955
+    second: AVALUGG_1_7
+  - first:
+      213: -8690985256710421564
+    second: AVALUGG_1_8
+  - first:
+      213: 2789432191847608629
+    second: AVALUGG_1_9
+  - first:
+      213: -770708914888331676
+    second: AVALUGG_1_10
+  - first:
+      213: 8212588515920263881
+    second: AVALUGG_1_11
+  - first:
+      213: 3523066892007971011
+    second: AVALUGG_1_12
+  - first:
+      213: 6552265168633973915
+    second: AVALUGG_1_13
+  - first:
+      213: 5152972713973031361
+    second: AVALUGG_1_14
+  - first:
+      213: -5555200050409760326
+    second: AVALUGG_1_15
+  - first:
+      213: 6051782272710897981
+    second: AVALUGG_1_16
+  - first:
+      213: 6771107403265000931
+    second: AVALUGG_1_17
+  - first:
+      213: -3984453064171037042
+    second: AVALUGG_1_18
+  - first:
+      213: 2209165360407844222
+    second: AVALUGG_1_19
+  - first:
+      213: -8077330121519327657
+    second: AVALUGG_1_20
+  - first:
+      213: 1446368247069600602
+    second: AVALUGG_1_21
+  - first:
+      213: 8278083730732028141
+    second: AVALUGG_1_22
+  - first:
+      213: 6901380024904795532
+    second: AVALUGG_1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AVALUGG_1_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d088f4a70076b5be0800000000000000
+      internalID: -1487482000166123507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6e040a6b5d00650800000000000000
+      internalID: 6197188067611174627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_2
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609689b9fcc434030800000000000000
+      internalID: 3477707791812552966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_3
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0fb3c38c18ff150800000000000000
+      internalID: 5908583933137383634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_4
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80c954eac051c930800000000000000
+      internalID: 4161696363011752076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_5
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179f63ad1f43829b0800000000000000
+      internalID: -5104771964271658639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_6
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 12
+        width: 93
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ec94f51a3a4c760800000000000000
+      internalID: 7477281194825600543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_7
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 12
+        width: 93
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9977a26babe2bc0800000000000000
+      internalID: -3805899343522194955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_8
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 12
+        width: 91
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c34e91b4fa636780800000000000000
+      internalID: -8690985256710421564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_9
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 12
+        width: 91
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531bd18accd06b620800000000000000
+      internalID: 2789432191847608629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_10
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 12
+        width: 89
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46eaad64354ed45f0800000000000000
+      internalID: -770708914888331676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_11
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 12
+        width: 89
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca31e93eb9f8f170800000000000000
+      internalID: 8212588515920263881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_12
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 12
+        width: 88
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8131a1ca274e030800000000000000
+      internalID: 3523066892007971011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_13
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 12
+        width: 88
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cc79a94725eea50800000000000000
+      internalID: 6552265168633973915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_14
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 12
+        width: 89
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1a4a9b169038740800000000000000
+      internalID: 5152972713973031361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_15
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 12
+        width: 89
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab91813acf6f7e2b0800000000000000
+      internalID: -5555200050409760326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_16
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 12
+        width: 91
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3170fec9ef3cf350800000000000000
+      internalID: 6051782272710897981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_17
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 12
+        width: 91
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5c0a3fe4ec7fd50800000000000000
+      internalID: 6771107403265000931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_18
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 12
+        width: 93
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e5ed57c0164b8c0800000000000000
+      internalID: -3984453064171037042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_19
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 12
+        width: 93
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75153dc03888ae10800000000000000
+      internalID: 2209165360407844222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_20
+      rect:
+        serializedVersion: 2
+        x: 2209
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756174dcc0f87ef80800000000000000
+      internalID: -8077330121519327657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_21
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5becfce148821410800000000000000
+      internalID: 1446368247069600602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_22
+      rect:
+        serializedVersion: 2
+        x: 2429
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0193f3b49a1e270800000000000000
+      internalID: 8278083730732028141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AVALUGG_1_23
+      rect:
+        serializedVersion: 2
+        x: 2539
+        y: 12
+        width: 92
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c854d6c4190a6cf50800000000000000
+      internalID: 6901380024904795532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AVALUGG_1_0: -1487482000166123507
+      AVALUGG_1_1: 6197188067611174627
+      AVALUGG_1_10: -770708914888331676
+      AVALUGG_1_11: 8212588515920263881
+      AVALUGG_1_12: 3523066892007971011
+      AVALUGG_1_13: 6552265168633973915
+      AVALUGG_1_14: 5152972713973031361
+      AVALUGG_1_15: -5555200050409760326
+      AVALUGG_1_16: 6051782272710897981
+      AVALUGG_1_17: 6771107403265000931
+      AVALUGG_1_18: -3984453064171037042
+      AVALUGG_1_19: 2209165360407844222
+      AVALUGG_1_2: 3477707791812552966
+      AVALUGG_1_20: -8077330121519327657
+      AVALUGG_1_21: 1446368247069600602
+      AVALUGG_1_22: 8278083730732028141
+      AVALUGG_1_23: 6901380024904795532
+      AVALUGG_1_3: 5908583933137383634
+      AVALUGG_1_4: 4161696363011752076
+      AVALUGG_1_5: -5104771964271658639
+      AVALUGG_1_6: 7477281194825600543
+      AVALUGG_1_7: -3805899343522194955
+      AVALUGG_1_8: -8690985256710421564
+      AVALUGG_1_9: 2789432191847608629
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

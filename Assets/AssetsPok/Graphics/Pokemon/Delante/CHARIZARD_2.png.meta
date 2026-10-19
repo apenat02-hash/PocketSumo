@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: bc9f9f76d84a2c04a9e4a5cd837c1bd2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2728420386646930077
+    second: CHARIZARD_2_0
+  - first:
+      213: 2680044734148801882
+    second: CHARIZARD_2_1
+  - first:
+      213: 8404998934986392798
+    second: CHARIZARD_2_2
+  - first:
+      213: 6041340141383633986
+    second: CHARIZARD_2_3
+  - first:
+      213: -6473716276469766533
+    second: CHARIZARD_2_4
+  - first:
+      213: 4600654433924675559
+    second: CHARIZARD_2_5
+  - first:
+      213: -4793272568697543242
+    second: CHARIZARD_2_6
+  - first:
+      213: 660465208356360021
+    second: CHARIZARD_2_7
+  - first:
+      213: 5612286133644610299
+    second: CHARIZARD_2_8
+  - first:
+      213: 3237170887265504560
+    second: CHARIZARD_2_9
+  - first:
+      213: -4114757857063051963
+    second: CHARIZARD_2_10
+  - first:
+      213: -6707246473934904225
+    second: CHARIZARD_2_11
+  - first:
+      213: 9210228042057274650
+    second: CHARIZARD_2_12
+  - first:
+      213: 5138353985427104096
+    second: CHARIZARD_2_13
+  - first:
+      213: 750396076262357525
+    second: CHARIZARD_2_14
+  - first:
+      213: -8471300592509316772
+    second: CHARIZARD_2_15
+  - first:
+      213: 6340322617265111486
+    second: CHARIZARD_2_16
+  - first:
+      213: -3838578880017299932
+    second: CHARIZARD_2_17
+  - first:
+      213: 1766878742280375138
+    second: CHARIZARD_2_18
+  - first:
+      213: 8423622941941735771
+    second: CHARIZARD_2_19
+  - first:
+      213: 2325188220796141669
+    second: CHARIZARD_2_20
+  - first:
+      213: -7652061572184013997
+    second: CHARIZARD_2_21
+  - first:
+      213: 5213885167739167424
+    second: CHARIZARD_2_22
+  - first:
+      213: 2013174567238367890
+    second: CHARIZARD_2_23
+  - first:
+      213: -8317713376919009126
+    second: CHARIZARD_2_24
+  - first:
+      213: -459703523690914413
+    second: CHARIZARD_2_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CHARIZARD_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 97
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dc9f73d14b22ad0800000000000000
+      internalID: -2728420386646930077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1
+        width: 96
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5578197c7e613520800000000000000
+      internalID: 2680044734148801882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1
+        width: 94
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed48661fffd84a470800000000000000
+      internalID: 8404998934986392798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_3
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cca76a9d627d350800000000000000
+      internalID: 6041340141383633986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_4
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1
+        width: 89
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76ea54885db826a0800000000000000
+      internalID: -6473716276469766533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_5
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1
+        width: 87
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7f76415dec8df30800000000000000
+      internalID: 4600654433924675559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1
+        width: 90
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5a82f9effda7db0800000000000000
+      internalID: -4793272568697543242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 1
+        width: 89
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fc5929b917a2900800000000000000
+      internalID: 660465208356360021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_8
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1
+        width: 89
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfaccbdd088d2ed40800000000000000
+      internalID: 5612286133644610299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_9
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1
+        width: 88
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d42bc45cdbcec20800000000000000
+      internalID: 3237170887265504560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_10
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1
+        width: 88
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d5209a78175e6c0800000000000000
+      internalID: -4114757857063051963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_11
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 1
+        width: 89
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f546e145ed21be2a0800000000000000
+      internalID: -6707246473934904225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_12
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1
+        width: 87
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a155a2b3b9d41df70800000000000000
+      internalID: 9210228042057274650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_13
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1
+        width: 87
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061689fb9b91f4740800000000000000
+      internalID: 5138353985427104096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_14
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1
+        width: 90
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51af67e6141f96a00800000000000000
+      internalID: 750396076262357525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_15
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1
+        width: 91
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c511de57ef4ef6a80800000000000000
+      internalID: -8471300592509316772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_16
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1
+        width: 91
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb14673f3d95df750800000000000000
+      internalID: 6340322617265111486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_17
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 1
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4268046a8d0aabac0800000000000000
+      internalID: -3838578880017299932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_18
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 1
+        width: 91
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b8fc2dad6358810800000000000000
+      internalID: 1766878742280375138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_19
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1
+        width: 86
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51a4487f68b6e470800000000000000
+      internalID: 8423622941941735771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_20
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 1
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5600a701e5ab44020800000000000000
+      internalID: 2325188220796141669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_21
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 1
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3530e8eda8a6ec590800000000000000
+      internalID: -7652061572184013997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_22
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 1
+        width: 89
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c265ca8fe07b5840800000000000000
+      internalID: 5213885167739167424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_23
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 1
+        width: 89
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29af7174a9b30fb10800000000000000
+      internalID: 2013174567238367890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_24
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 1
+        width: 90
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a984a39b0cb819c80800000000000000
+      internalID: -8317713376919009126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHARIZARD_2_25
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 1
+        width: 92
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d5860b41ece99f0800000000000000
+      internalID: -459703523690914413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CHARIZARD_2_0: -2728420386646930077
+      CHARIZARD_2_1: 2680044734148801882
+      CHARIZARD_2_10: -4114757857063051963
+      CHARIZARD_2_11: -6707246473934904225
+      CHARIZARD_2_12: 9210228042057274650
+      CHARIZARD_2_13: 5138353985427104096
+      CHARIZARD_2_14: 750396076262357525
+      CHARIZARD_2_15: -8471300592509316772
+      CHARIZARD_2_16: 6340322617265111486
+      CHARIZARD_2_17: -3838578880017299932
+      CHARIZARD_2_18: 1766878742280375138
+      CHARIZARD_2_19: 8423622941941735771
+      CHARIZARD_2_2: 8404998934986392798
+      CHARIZARD_2_20: 2325188220796141669
+      CHARIZARD_2_21: -7652061572184013997
+      CHARIZARD_2_22: 5213885167739167424
+      CHARIZARD_2_23: 2013174567238367890
+      CHARIZARD_2_24: -8317713376919009126
+      CHARIZARD_2_25: -459703523690914413
+      CHARIZARD_2_3: 6041340141383633986
+      CHARIZARD_2_4: -6473716276469766533
+      CHARIZARD_2_5: 4600654433924675559
+      CHARIZARD_2_6: -4793272568697543242
+      CHARIZARD_2_7: 660465208356360021
+      CHARIZARD_2_8: 5612286133644610299
+      CHARIZARD_2_9: 3237170887265504560
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

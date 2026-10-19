@@ -1,0 +1,847 @@
+fileFormatVersion: 2
+guid: a14b8e83398375744a336e0229a524ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6542184785914019208
+    second: MELMETAL_0
+  - first:
+      213: 7618423511718578498
+    second: MELMETAL_1
+  - first:
+      213: -4510185030427959779
+    second: MELMETAL_2
+  - first:
+      213: 3180401590222439336
+    second: MELMETAL_3
+  - first:
+      213: 3752073126000483526
+    second: MELMETAL_4
+  - first:
+      213: 7197775908592001098
+    second: MELMETAL_5
+  - first:
+      213: 9003238117463938748
+    second: MELMETAL_6
+  - first:
+      213: -4682222170651472347
+    second: MELMETAL_7
+  - first:
+      213: 4763150232431180177
+    second: MELMETAL_8
+  - first:
+      213: -7959527222516997291
+    second: MELMETAL_9
+  - first:
+      213: -8297384370069081927
+    second: MELMETAL_10
+  - first:
+      213: -3700758273059636114
+    second: MELMETAL_11
+  - first:
+      213: -4112391616823392234
+    second: MELMETAL_12
+  - first:
+      213: -8336915681175773243
+    second: MELMETAL_13
+  - first:
+      213: -1171504272904115407
+    second: MELMETAL_14
+  - first:
+      213: 8403825850603806007
+    second: MELMETAL_15
+  - first:
+      213: 3586916220508629068
+    second: MELMETAL_16
+  - first:
+      213: -1541666863631209249
+    second: MELMETAL_17
+  - first:
+      213: -2028496719422538502
+    second: MELMETAL_18
+  - first:
+      213: 5209130287576222450
+    second: MELMETAL_19
+  - first:
+      213: 2174666019469850582
+    second: MELMETAL_20
+  - first:
+      213: 53249627868844573
+    second: MELMETAL_21
+  - first:
+      213: -5801940393894929156
+    second: MELMETAL_22
+  - first:
+      213: 176363809301124336
+    second: MELMETAL_23
+  - first:
+      213: -4246859084161432781
+    second: MELMETAL_24
+  - first:
+      213: 6592162840740235398
+    second: MELMETAL_25
+  - first:
+      213: -7757137785380882233
+    second: MELMETAL_26
+  - first:
+      213: -1424588113988878285
+    second: MELMETAL_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MELMETAL_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 12
+        width: 98
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87241a4699d7535a0800000000000000
+      internalID: -6542184785914019208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 12
+        width: 100
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249487cd1d31ab960800000000000000
+      internalID: 7618423511718578498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_2
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 12
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e9e0e5c9a9861c0800000000000000
+      internalID: -4510185030427959779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 12
+        width: 102
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3cb44556e032c20800000000000000
+      internalID: 3180401590222439336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_4
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 12
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc5c86f0aa021430800000000000000
+      internalID: 3752073126000483526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_5
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 12
+        width: 100
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40ad7cad03a3e360800000000000000
+      internalID: 7197775908592001098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_6
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 12
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6d1bbdd5de1fc70800000000000000
+      internalID: 9003238117463938748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_7
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 12
+        width: 98
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e4cd64eb7650fb0800000000000000
+      internalID: -4682222170651472347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_8
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 12
+        width: 100
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19931ef66eb1a1240800000000000000
+      internalID: 4763150232431180177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_9
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 12
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553a2d999241a8190800000000000000
+      internalID: -7959527222516997291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_10
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 12
+        width: 102
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0772970e4c9dc80800000000000000
+      internalID: -8297384370069081927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_11
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 12
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c31b645f344acc0800000000000000
+      internalID: -3700758273059636114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_12
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 12
+        width: 100
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61882f5ec99dde6c0800000000000000
+      internalID: -4112391616823392234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_13
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 12
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf522ddb535d4c80800000000000000
+      internalID: -8336915681175773243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_14
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 12
+        width: 98
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ba2b8121bfdbfe0800000000000000
+      internalID: -1171504272904115407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_15
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 12
+        width: 100
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d1c73f51360a470800000000000000
+      internalID: 8403825850603806007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_16
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 12
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48e08a5c4947c130800000000000000
+      internalID: 3586916220508629068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_17
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 12
+        width: 102
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc6547d726ea9ae0800000000000000
+      internalID: -1541666863631209249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_18
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 12
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc36ca2bf459d3e0800000000000000
+      internalID: -2028496719422538502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_19
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 12
+        width: 100
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa85bbb56c8a4840800000000000000
+      internalID: 5209130287576222450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_20
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 12
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7fc9b0937fd2e10800000000000000
+      internalID: 2174666019469850582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_21
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 12
+        width: 98
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d125b81214e2db000800000000000000
+      internalID: 53249627868844573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_22
+      rect:
+        serializedVersion: 2
+        x: 2224
+        y: 12
+        width: 100
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc17e5a3fd5b7fa0800000000000000
+      internalID: -5801940393894929156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_23
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 12
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4d0ac33f1927200800000000000000
+      internalID: 176363809301124336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_24
+      rect:
+        serializedVersion: 2
+        x: 2423
+        y: 12
+        width: 102
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333ca6de9202015c0800000000000000
+      internalID: -4246859084161432781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_25
+      rect:
+        serializedVersion: 2
+        x: 2524
+        y: 12
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6880ad74d211c7b50800000000000000
+      internalID: 6592162840740235398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_26
+      rect:
+        serializedVersion: 2
+        x: 2626
+        y: 12
+        width: 100
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8bc94884c195490800000000000000
+      internalID: -7757137785380882233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELMETAL_27
+      rect:
+        serializedVersion: 2
+        x: 2728
+        y: 12
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330037a78a8da3ce0800000000000000
+      internalID: -1424588113988878285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MELMETAL_0: -6542184785914019208
+      MELMETAL_1: 7618423511718578498
+      MELMETAL_10: -8297384370069081927
+      MELMETAL_11: -3700758273059636114
+      MELMETAL_12: -4112391616823392234
+      MELMETAL_13: -8336915681175773243
+      MELMETAL_14: -1171504272904115407
+      MELMETAL_15: 8403825850603806007
+      MELMETAL_16: 3586916220508629068
+      MELMETAL_17: -1541666863631209249
+      MELMETAL_18: -2028496719422538502
+      MELMETAL_19: 5209130287576222450
+      MELMETAL_2: -4510185030427959779
+      MELMETAL_20: 2174666019469850582
+      MELMETAL_21: 53249627868844573
+      MELMETAL_22: -5801940393894929156
+      MELMETAL_23: 176363809301124336
+      MELMETAL_24: -4246859084161432781
+      MELMETAL_25: 6592162840740235398
+      MELMETAL_26: -7757137785380882233
+      MELMETAL_27: -1424588113988878285
+      MELMETAL_3: 3180401590222439336
+      MELMETAL_4: 3752073126000483526
+      MELMETAL_5: 7197775908592001098
+      MELMETAL_6: 9003238117463938748
+      MELMETAL_7: -4682222170651472347
+      MELMETAL_8: 4763150232431180177
+      MELMETAL_9: -7959527222516997291
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

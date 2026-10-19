@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: 9adbdeb9b11fe9245b48ff6d532a6c49
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4777389976793861804
+    second: FUECOCO_0
+  - first:
+      213: 5726362213291345039
+    second: FUECOCO_1
+  - first:
+      213: -2924215695229442978
+    second: FUECOCO_2
+  - first:
+      213: -4298331569200289697
+    second: FUECOCO_3
+  - first:
+      213: 477079682874201610
+    second: FUECOCO_4
+  - first:
+      213: 5136766789202331306
+    second: FUECOCO_5
+  - first:
+      213: -42052826016589143
+    second: FUECOCO_6
+  - first:
+      213: 7165134913055480945
+    second: FUECOCO_7
+  - first:
+      213: -769336266280144573
+    second: FUECOCO_8
+  - first:
+      213: -7473005020945283809
+    second: FUECOCO_9
+  - first:
+      213: 9161796758279231568
+    second: FUECOCO_10
+  - first:
+      213: -1090279202987829447
+    second: FUECOCO_11
+  - first:
+      213: 5794440591463883705
+    second: FUECOCO_12
+  - first:
+      213: -3152366097480900423
+    second: FUECOCO_13
+  - first:
+      213: -5733131475401970534
+    second: FUECOCO_14
+  - first:
+      213: -2045405499187171950
+    second: FUECOCO_15
+  - first:
+      213: -5105599657169791860
+    second: FUECOCO_16
+  - first:
+      213: -1821370743189289713
+    second: FUECOCO_17
+  - first:
+      213: 8212863483492247344
+    second: FUECOCO_18
+  - first:
+      213: -2856558366400371609
+    second: FUECOCO_19
+  - first:
+      213: 6261591545379645649
+    second: FUECOCO_20
+  - first:
+      213: 6180355455664019216
+    second: FUECOCO_21
+  - first:
+      213: -895923022514157441
+    second: FUECOCO_22
+  - first:
+      213: -5721670464726366541
+    second: FUECOCO_23
+  - first:
+      213: -3078065121045074193
+    second: FUECOCO_24
+  - first:
+      213: 4154080490422253805
+    second: FUECOCO_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FUECOCO_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 19
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae4f484fd2bc4240800000000000000
+      internalID: 4777389976793861804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_1
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 19
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84437ae710287f40800000000000000
+      internalID: 5726362213291345039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_2
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 19
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e542a3f71591b67d0800000000000000
+      internalID: -2924215695229442978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_3
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 19
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5828fa16324954c0800000000000000
+      internalID: -4298331569200289697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_4
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 19
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06d543a17dee9600800000000000000
+      internalID: 477079682874201610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_5
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 19
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6cd64dd26794740800000000000000
+      internalID: 5136766789202331306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_6
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 19
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aada737d299a6ff0800000000000000
+      internalID: -42052826016589143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_7
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 19
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cdb6cad3caf6360800000000000000
+      internalID: 7165134913055480945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_8
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 19
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341fb8fedb4c255f0800000000000000
+      internalID: -769336266280144573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_9
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 19
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1588d1f68d8a4890800000000000000
+      internalID: -7473005020945283809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_10
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 19
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0581f814c9d352f70800000000000000
+      internalID: 9161796758279231568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_11
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 19
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9371ae767dc8ed0f0800000000000000
+      internalID: -1090279202987829447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_12
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 19
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b32f46840df96050800000000000000
+      internalID: 5794440591463883705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_13
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 19
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0aaad7cbb8044d0800000000000000
+      internalID: -3152366097480900423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_14
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 19
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ced0e6c43df60b0800000000000000
+      internalID: -5733131475401970534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_15
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 19
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d615719824d93e0800000000000000
+      internalID: -2045405499187171950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_16
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 19
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84d90599244529b0800000000000000
+      internalID: -5105599657169791860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_17
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 19
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05c9e785f039b6e0800000000000000
+      internalID: -1821370743189289713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_18
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 19
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037255a13d3f9f170800000000000000
+      internalID: 8212863483492247344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_19
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 19
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764298aec477b58d0800000000000000
+      internalID: -2856558366400371609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_20
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 19
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d861fec554a5e650800000000000000
+      internalID: 6261591545379645649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_21
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 19
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0175080ca8805c550800000000000000
+      internalID: 6180355455664019216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_22
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 19
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7803f002ca0193f0800000000000000
+      internalID: -895923022514157441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_23
+      rect:
+        serializedVersion: 2
+        x: 2234
+        y: 19
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6042ce60b8890b0800000000000000
+      internalID: -5721670464726366541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_24
+      rect:
+        serializedVersion: 2
+        x: 2330
+        y: 19
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feea698a4148845d0800000000000000
+      internalID: -3078065121045074193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FUECOCO_25
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 19
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8bfff523246a930800000000000000
+      internalID: 4154080490422253805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FUECOCO_0: 4777389976793861804
+      FUECOCO_1: 5726362213291345039
+      FUECOCO_10: 9161796758279231568
+      FUECOCO_11: -1090279202987829447
+      FUECOCO_12: 5794440591463883705
+      FUECOCO_13: -3152366097480900423
+      FUECOCO_14: -5733131475401970534
+      FUECOCO_15: -2045405499187171950
+      FUECOCO_16: -5105599657169791860
+      FUECOCO_17: -1821370743189289713
+      FUECOCO_18: 8212863483492247344
+      FUECOCO_19: -2856558366400371609
+      FUECOCO_2: -2924215695229442978
+      FUECOCO_20: 6261591545379645649
+      FUECOCO_21: 6180355455664019216
+      FUECOCO_22: -895923022514157441
+      FUECOCO_23: -5721670464726366541
+      FUECOCO_24: -3078065121045074193
+      FUECOCO_25: 4154080490422253805
+      FUECOCO_3: -4298331569200289697
+      FUECOCO_4: 477079682874201610
+      FUECOCO_5: 5136766789202331306
+      FUECOCO_6: -42052826016589143
+      FUECOCO_7: 7165134913055480945
+      FUECOCO_8: -769336266280144573
+      FUECOCO_9: -7473005020945283809
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

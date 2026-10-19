@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 04ba41ab1a7c9344184d21af48f9aba5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8182424019834861692
+    second: HOUNDSTONE_0
+  - first:
+      213: 4919951240823335719
+    second: HOUNDSTONE_1
+  - first:
+      213: 7308473694299254799
+    second: HOUNDSTONE_2
+  - first:
+      213: -6673401797485945734
+    second: HOUNDSTONE_3
+  - first:
+      213: 4818186484775141464
+    second: HOUNDSTONE_4
+  - first:
+      213: -5903122419011088037
+    second: HOUNDSTONE_5
+  - first:
+      213: 8659193646727746016
+    second: HOUNDSTONE_6
+  - first:
+      213: -8743923047782516889
+    second: HOUNDSTONE_7
+  - first:
+      213: 7283761721127754299
+    second: HOUNDSTONE_8
+  - first:
+      213: 519819238048985312
+    second: HOUNDSTONE_9
+  - first:
+      213: -8091900158474186036
+    second: HOUNDSTONE_10
+  - first:
+      213: -1821947089520852597
+    second: HOUNDSTONE_11
+  - first:
+      213: 901446486214826331
+    second: HOUNDSTONE_12
+  - first:
+      213: -1623900729702332121
+    second: HOUNDSTONE_13
+  - first:
+      213: -6934065032022259194
+    second: HOUNDSTONE_14
+  - first:
+      213: -5617941140683038274
+    second: HOUNDSTONE_15
+  - first:
+      213: 4198374657263413966
+    second: HOUNDSTONE_16
+  - first:
+      213: -8913244043534719475
+    second: HOUNDSTONE_17
+  - first:
+      213: 7690138085547278536
+    second: HOUNDSTONE_18
+  - first:
+      213: -8235280784036115564
+    second: HOUNDSTONE_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HOUNDSTONE_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 7
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7871ef2b4fcd8170800000000000000
+      internalID: 8182424019834861692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 6
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b6485269d274440800000000000000
+      internalID: 4919951240823335719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_2
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 6
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f007efe5a1aec6560800000000000000
+      internalID: 7308473694299254799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 6
+        width: 64
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c95612c605363a0800000000000000
+      internalID: -6673401797485945734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_4
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 6
+        width: 63
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8504c9e7413add240800000000000000
+      internalID: 4818186484775141464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_5
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 6
+        width: 63
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51133d9f65e31ea0800000000000000
+      internalID: -5903122419011088037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_6
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 6
+        width: 60
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1d68a4eb2ab2870800000000000000
+      internalID: 8659193646727746016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_7
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 6
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7677299b05857a680800000000000000
+      internalID: -8743923047782516889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_8
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 6
+        width: 60
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a5860c1be151560800000000000000
+      internalID: 7283761721127754299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_9
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 6
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0f257c7d4c63700800000000000000
+      internalID: 519819238048985312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_10
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 6
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc21838bdabc3bf80800000000000000
+      internalID: -8091900158474186036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_11
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 6
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b818d8176c427b6e0800000000000000
+      internalID: -1821947089520852597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_12
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 6
+        width: 60
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59dbda9dc4928c00800000000000000
+      internalID: 901446486214826331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_13
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 6
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729489fd3eeb679e0800000000000000
+      internalID: -1623900729702332121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_14
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 6
+        width: 60
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a0bd4779045cf90800000000000000
+      internalID: -6934065032022259194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_15
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 6
+        width: 63
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1e8843c401902b0800000000000000
+      internalID: -5617941140683038274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_16
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 6
+        width: 63
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca2030c18f934a30800000000000000
+      internalID: 4198374657263413966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_17
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 6
+        width: 64
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d062fbc44cbcd4480800000000000000
+      internalID: -8913244043534719475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_18
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 6
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c08fbe38dbd8ba60800000000000000
+      internalID: 7690138085547278536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HOUNDSTONE_19
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 6
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b4de162c766bd80800000000000000
+      internalID: -8235280784036115564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HOUNDSTONE_0: 8182424019834861692
+      HOUNDSTONE_1: 4919951240823335719
+      HOUNDSTONE_10: -8091900158474186036
+      HOUNDSTONE_11: -1821947089520852597
+      HOUNDSTONE_12: 901446486214826331
+      HOUNDSTONE_13: -1623900729702332121
+      HOUNDSTONE_14: -6934065032022259194
+      HOUNDSTONE_15: -5617941140683038274
+      HOUNDSTONE_16: 4198374657263413966
+      HOUNDSTONE_17: -8913244043534719475
+      HOUNDSTONE_18: 7690138085547278536
+      HOUNDSTONE_19: -8235280784036115564
+      HOUNDSTONE_2: 7308473694299254799
+      HOUNDSTONE_3: -6673401797485945734
+      HOUNDSTONE_4: 4818186484775141464
+      HOUNDSTONE_5: -5903122419011088037
+      HOUNDSTONE_6: 8659193646727746016
+      HOUNDSTONE_7: -8743923047782516889
+      HOUNDSTONE_8: 7283761721127754299
+      HOUNDSTONE_9: 519819238048985312
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

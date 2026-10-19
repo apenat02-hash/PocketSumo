@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: f188e2e130a4d6e4fa8ca8eea58b52e8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7204001507858454710
+    second: FLORGES_3_0
+  - first:
+      213: -889820583215753857
+    second: FLORGES_3_1
+  - first:
+      213: -1572723444652264296
+    second: FLORGES_3_2
+  - first:
+      213: -9140003609540614640
+    second: FLORGES_3_3
+  - first:
+      213: -1928782200331079010
+    second: FLORGES_3_4
+  - first:
+      213: -5896760032263786837
+    second: FLORGES_3_5
+  - first:
+      213: -1770355275247767678
+    second: FLORGES_3_6
+  - first:
+      213: 5784618698408333931
+    second: FLORGES_3_7
+  - first:
+      213: -879196425738366870
+    second: FLORGES_3_8
+  - first:
+      213: 3556940465431445712
+    second: FLORGES_3_9
+  - first:
+      213: -8834069449092606051
+    second: FLORGES_3_10
+  - first:
+      213: -1655433949406610671
+    second: FLORGES_3_11
+  - first:
+      213: 4145716401449500907
+    second: FLORGES_3_12
+  - first:
+      213: -4102370309550319204
+    second: FLORGES_3_13
+  - first:
+      213: 2438381356264990769
+    second: FLORGES_3_14
+  - first:
+      213: 8917152639517607421
+    second: FLORGES_3_15
+  - first:
+      213: -1591434203229650881
+    second: FLORGES_3_16
+  - first:
+      213: -8491329691446412756
+    second: FLORGES_3_17
+  - first:
+      213: 9037289017732282970
+    second: FLORGES_3_18
+  - first:
+      213: -2225655325607198096
+    second: FLORGES_3_19
+  - first:
+      213: -8956579161459481188
+    second: FLORGES_3_20
+  - first:
+      213: 4088970965194125707
+    second: FLORGES_3_21
+  - first:
+      213: 2385433195527711292
+    second: FLORGES_3_22
+  - first:
+      213: -4224867133380532677
+    second: FLORGES_3_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FLORGES_3_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 11
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b81845f331c9f360800000000000000
+      internalID: 7204001507858454710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 11
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75189fd4e8b6a3f0800000000000000
+      internalID: -889820583215753857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 11
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894b2971c509c2ae0800000000000000
+      internalID: -1572723444652264296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 11
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0162b87942f282180800000000000000
+      internalID: -9140003609540614640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 11
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e927b24dec69b35e0800000000000000
+      internalID: -1928782200331079010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_5
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 11
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae22373eff7a2ea0800000000000000
+      internalID: -5896760032263786837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_6
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 11
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f2e94c14f6e67e0800000000000000
+      internalID: -1770355275247767678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_7
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 11
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6216b7de08174050800000000000000
+      internalID: 5784618698408333931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_8
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 11
+        width: 80
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60521c42877cc3f0800000000000000
+      internalID: -879196425738366870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_9
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 11
+        width: 80
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d00141028acc5130800000000000000
+      internalID: 3556940465431445712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_10
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 11
+        width: 85
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9754b514a4176580800000000000000
+      internalID: -8834069449092606051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_11
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 11
+        width: 85
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b3f780897b609e0800000000000000
+      internalID: -1655433949406610671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_12
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 11
+        width: 91
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be088e72a1b888930800000000000000
+      internalID: 4145716401449500907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_13
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 11
+        width: 91
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99d42250f37117c0800000000000000
+      internalID: -4102370309550319204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_14
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 11
+        width: 85
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1382c17aceed6d120800000000000000
+      internalID: 2438381356264990769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_15
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 11
+        width: 85
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5426e941710cb70800000000000000
+      internalID: 8917152639517607421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_16
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 11
+        width: 80
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30071126071ae9e0800000000000000
+      internalID: -1591434203229650881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_17
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 11
+        width: 80
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2afb9672acb82a80800000000000000
+      internalID: -8491329691446412756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_18
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 11
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ab872ea76ea6d70800000000000000
+      internalID: 9037289017732282970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_19
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 11
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0720abcf542ec11e0800000000000000
+      internalID: -2225655325607198096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_20
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 11
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95aa86e4b6d3b380800000000000000
+      internalID: -8956579161459481188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_21
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 11
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b813845bd61feb830800000000000000
+      internalID: 4088970965194125707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_22
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 11
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3aaade4ad2ca1120800000000000000
+      internalID: 2385433195527711292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLORGES_3_23
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 11
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3661abf9b14e55c0800000000000000
+      internalID: -4224867133380532677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FLORGES_3_0: 7204001507858454710
+      FLORGES_3_1: -889820583215753857
+      FLORGES_3_10: -8834069449092606051
+      FLORGES_3_11: -1655433949406610671
+      FLORGES_3_12: 4145716401449500907
+      FLORGES_3_13: -4102370309550319204
+      FLORGES_3_14: 2438381356264990769
+      FLORGES_3_15: 8917152639517607421
+      FLORGES_3_16: -1591434203229650881
+      FLORGES_3_17: -8491329691446412756
+      FLORGES_3_18: 9037289017732282970
+      FLORGES_3_19: -2225655325607198096
+      FLORGES_3_2: -1572723444652264296
+      FLORGES_3_20: -8956579161459481188
+      FLORGES_3_21: 4088970965194125707
+      FLORGES_3_22: 2385433195527711292
+      FLORGES_3_23: -4224867133380532677
+      FLORGES_3_3: -9140003609540614640
+      FLORGES_3_4: -1928782200331079010
+      FLORGES_3_5: -5896760032263786837
+      FLORGES_3_6: -1770355275247767678
+      FLORGES_3_7: 5784618698408333931
+      FLORGES_3_8: -879196425738366870
+      FLORGES_3_9: 3556940465431445712
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

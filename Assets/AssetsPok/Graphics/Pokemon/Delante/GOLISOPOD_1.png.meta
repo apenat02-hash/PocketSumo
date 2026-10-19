@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: f4b8fa4af56b5a240815cc1a935e3246
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1976367245437013207
+    second: GOLISOPOD_1_0
+  - first:
+      213: 443826715582238480
+    second: GOLISOPOD_1_1
+  - first:
+      213: 2228719463693280032
+    second: GOLISOPOD_1_2
+  - first:
+      213: -6748361247564129752
+    second: GOLISOPOD_1_3
+  - first:
+      213: -2282164521836142196
+    second: GOLISOPOD_1_4
+  - first:
+      213: -2108673196905450738
+    second: GOLISOPOD_1_5
+  - first:
+      213: 6543966917633380011
+    second: GOLISOPOD_1_6
+  - first:
+      213: 7816210863190449053
+    second: GOLISOPOD_1_7
+  - first:
+      213: -7142231026708966836
+    second: GOLISOPOD_1_8
+  - first:
+      213: 824536927225889337
+    second: GOLISOPOD_1_9
+  - first:
+      213: -2682901165437182971
+    second: GOLISOPOD_1_10
+  - first:
+      213: -732043615244713574
+    second: GOLISOPOD_1_11
+  - first:
+      213: -4345565715833566507
+    second: GOLISOPOD_1_12
+  - first:
+      213: -1729625432603383824
+    second: GOLISOPOD_1_13
+  - first:
+      213: 4153041399806103107
+    second: GOLISOPOD_1_14
+  - first:
+      213: -2491533688668629476
+    second: GOLISOPOD_1_15
+  - first:
+      213: -7789630307256361123
+    second: GOLISOPOD_1_16
+  - first:
+      213: -5167836221766142443
+    second: GOLISOPOD_1_17
+  - first:
+      213: -4805771681673856169
+    second: GOLISOPOD_1_18
+  - first:
+      213: 2079141986357073579
+    second: GOLISOPOD_1_19
+  - first:
+      213: 7057398731687994385
+    second: GOLISOPOD_1_20
+  - first:
+      213: -6142603366802460064
+    second: GOLISOPOD_1_21
+  - first:
+      213: 3838109869733051056
+    second: GOLISOPOD_1_22
+  - first:
+      213: -7569918187180063022
+    second: GOLISOPOD_1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GOLISOPOD_1_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 99
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc8df9d9877d6b10800000000000000
+      internalID: 1976367245437013207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2
+        width: 99
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f8b1cdb0ac82600800000000000000
+      internalID: 443826715582238480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 2
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023ef614b800eee10800000000000000
+      internalID: 2228719463693280032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_3
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 2
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a9dee13310952a0800000000000000
+      internalID: -6748361247564129752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_4
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 2
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8125f4757f1450e0800000000000000
+      internalID: -2282164521836142196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03301f46ec7cb2e0800000000000000
+      internalID: -2108673196905450738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_6
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 2
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae027b7d37d0da50800000000000000
+      internalID: 6543966917633380011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_7
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 3
+        width: 97
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b14063e52c87c60800000000000000
+      internalID: 7816210863190449053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_8
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c421d3de8b2b1ec90800000000000000
+      internalID: -7142231026708966836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_9
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 2
+        width: 97
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932cd7b77f7517b00800000000000000
+      internalID: 824536927225889337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_10
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 2
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c92aaca9b64cad0800000000000000
+      internalID: -2682901165437182971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_11
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 2
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a910f31e53247d5f0800000000000000
+      internalID: -732043615244713574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_12
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 2
+        width: 99
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dacf97510371b3c0800000000000000
+      internalID: -4345565715833566507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_13
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 2
+        width: 98
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7a13f35d22ff7e0800000000000000
+      internalID: -1729625432603383824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_14
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 2
+        width: 97
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e0fec362192a930800000000000000
+      internalID: 4153041399806103107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_15
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 2
+        width: 97
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16dcf49f4b4c6dd0800000000000000
+      internalID: -2491533688668629476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_16
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f1e5cb18ca5e390800000000000000
+      internalID: -7789630307256361123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_17
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 1
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5167b3036582848b0800000000000000
+      internalID: -5167836221766142443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_18
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 2
+        width: 97
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bb23a1e187e4db0800000000000000
+      internalID: -4805771681673856169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_19
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 2
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6d96eee989adc10800000000000000
+      internalID: 2079141986357073579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_20
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 2
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1142e8831cae0f160800000000000000
+      internalID: 7057398731687994385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_21
+      rect:
+        serializedVersion: 2
+        x: 2144
+        y: 3
+        width: 98
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062fe9568c611caa0800000000000000
+      internalID: -6142603366802460064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_22
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 3
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bafb526794b34530800000000000000
+      internalID: 3838109869733051056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLISOPOD_1_23
+      rect:
+        serializedVersion: 2
+        x: 2347
+        y: 2
+        width: 100
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d60d52148f32f690800000000000000
+      internalID: -7569918187180063022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GOLISOPOD_1_0: 1976367245437013207
+      GOLISOPOD_1_1: 443826715582238480
+      GOLISOPOD_1_10: -2682901165437182971
+      GOLISOPOD_1_11: -732043615244713574
+      GOLISOPOD_1_12: -4345565715833566507
+      GOLISOPOD_1_13: -1729625432603383824
+      GOLISOPOD_1_14: 4153041399806103107
+      GOLISOPOD_1_15: -2491533688668629476
+      GOLISOPOD_1_16: -7789630307256361123
+      GOLISOPOD_1_17: -5167836221766142443
+      GOLISOPOD_1_18: -4805771681673856169
+      GOLISOPOD_1_19: 2079141986357073579
+      GOLISOPOD_1_2: 2228719463693280032
+      GOLISOPOD_1_20: 7057398731687994385
+      GOLISOPOD_1_21: -6142603366802460064
+      GOLISOPOD_1_22: 3838109869733051056
+      GOLISOPOD_1_23: -7569918187180063022
+      GOLISOPOD_1_3: -6748361247564129752
+      GOLISOPOD_1_4: -2282164521836142196
+      GOLISOPOD_1_5: -2108673196905450738
+      GOLISOPOD_1_6: 6543966917633380011
+      GOLISOPOD_1_7: 7816210863190449053
+      GOLISOPOD_1_8: -7142231026708966836
+      GOLISOPOD_1_9: 824536927225889337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

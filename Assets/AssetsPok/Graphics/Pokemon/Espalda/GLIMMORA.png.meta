@@ -1,0 +1,899 @@
+fileFormatVersion: 2
+guid: de887ae8676c510499a518fffeb365c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1129828364110712662
+    second: GLIMMORA_0
+  - first:
+      213: 712042050033576378
+    second: GLIMMORA_1
+  - first:
+      213: -232105587894691982
+    second: GLIMMORA_2
+  - first:
+      213: 3075190830918301364
+    second: GLIMMORA_3
+  - first:
+      213: 1743250852439849358
+    second: GLIMMORA_4
+  - first:
+      213: 3769553429496832078
+    second: GLIMMORA_5
+  - first:
+      213: -4903536479487889378
+    second: GLIMMORA_6
+  - first:
+      213: -6230902150348541770
+    second: GLIMMORA_7
+  - first:
+      213: -4894092398018714766
+    second: GLIMMORA_8
+  - first:
+      213: -8223006776840595713
+    second: GLIMMORA_9
+  - first:
+      213: -7271700138863316379
+    second: GLIMMORA_10
+  - first:
+      213: -2329170464129469390
+    second: GLIMMORA_11
+  - first:
+      213: -4765445864847561488
+    second: GLIMMORA_12
+  - first:
+      213: -4333529728717457129
+    second: GLIMMORA_13
+  - first:
+      213: 7412641083329555248
+    second: GLIMMORA_14
+  - first:
+      213: -5361591819459246064
+    second: GLIMMORA_15
+  - first:
+      213: -8550197758479381145
+    second: GLIMMORA_16
+  - first:
+      213: 8256114411200799186
+    second: GLIMMORA_17
+  - first:
+      213: 3801614941467214248
+    second: GLIMMORA_18
+  - first:
+      213: 7221111041396793501
+    second: GLIMMORA_19
+  - first:
+      213: -6928420808353851764
+    second: GLIMMORA_20
+  - first:
+      213: 2499859658881838475
+    second: GLIMMORA_21
+  - first:
+      213: -4800840990196856285
+    second: GLIMMORA_22
+  - first:
+      213: -8197101355095434433
+    second: GLIMMORA_23
+  - first:
+      213: -3963993117786293472
+    second: GLIMMORA_24
+  - first:
+      213: 5315931404817451879
+    second: GLIMMORA_25
+  - first:
+      213: -2288242021624146494
+    second: GLIMMORA_26
+  - first:
+      213: 6991127739669470511
+    second: GLIMMORA_27
+  - first:
+      213: -2237239507304116765
+    second: GLIMMORA_28
+  - first:
+      213: 1733918171430716776
+    second: GLIMMORA_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GLIMMORA_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 3
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fcafb39e4fdaf00800000000000000
+      internalID: 1129828364110712662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab96461d87ea1e900800000000000000
+      internalID: 712042050033576378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2775723923567ccf0800000000000000
+      internalID: -232105587894691982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_3
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 0
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b67c6584c54daa20800000000000000
+      internalID: 3075190830918301364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_4
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89f2160a65413810800000000000000
+      internalID: 1743250852439849358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_5
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40a3074fd4205430800000000000000
+      internalID: 3769553429496832078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_6
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 3
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1074fc4d8323fbb0800000000000000
+      internalID: -4903536479487889378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_7
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 6
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0f14ac1836789a0800000000000000
+      internalID: -6230902150348541770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_8
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 6
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273a72ed4e0b41cb0800000000000000
+      internalID: -4894092398018714766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_9
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 3
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff659c067e202ed80800000000000000
+      internalID: -8223006776840595713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_10
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562b4e5304bb51b90800000000000000
+      internalID: -7271700138863316379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_11
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2343b38adcf1dafd0800000000000000
+      internalID: -2329170464129469390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_12
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 0
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc286dfb3cbdddb0800000000000000
+      internalID: -4765445864847561488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_13
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7197338fba53cd3c0800000000000000
+      internalID: -4333529728717457129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_14
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b235b9acdfed660800000000000000
+      internalID: 7412641083329555248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_15
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 3
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018cd7aa5acc795b0800000000000000
+      internalID: -5361591819459246064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_16
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dce768078975980800000000000000
+      internalID: -8550197758479381145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_17
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d16b90705c939270800000000000000
+      internalID: 8256114411200799186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_18
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 0
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a188feb5ac02c430800000000000000
+      internalID: 3801614941467214248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_19
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d906b1aab3a863460800000000000000
+      internalID: 7221111041396793501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_20
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86d4afabfd49df90800000000000000
+      internalID: -6928420808353851764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_21
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 3
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d2bfb6d1941b220800000000000000
+      internalID: 2499859658881838475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_22
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 6
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a8e2c2e8cff5db0800000000000000
+      internalID: -4800840990196856285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_23
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 6
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bd9a56fbb0e3e80800000000000000
+      internalID: -8197101355095434433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_24
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 3
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b3142f2411df8c0800000000000000
+      internalID: -3963993117786293472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_25
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bcc7a927bf5c940800000000000000
+      internalID: 5315931404817451879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_26
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c598f441088e30e0800000000000000
+      internalID: -2288242021624146494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_27
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 0
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2dd06e73a9750160800000000000000
+      internalID: 6991127739669470511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_28
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed0ba1858ab3f0e0800000000000000
+      internalID: -2237239507304116765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GLIMMORA_29
+      rect:
+        serializedVersion: 2
+        x: 2211
+        y: 1
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86509b5e36d101810800000000000000
+      internalID: 1733918171430716776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GLIMMORA_0: 1129828364110712662
+      GLIMMORA_1: 712042050033576378
+      GLIMMORA_10: -7271700138863316379
+      GLIMMORA_11: -2329170464129469390
+      GLIMMORA_12: -4765445864847561488
+      GLIMMORA_13: -4333529728717457129
+      GLIMMORA_14: 7412641083329555248
+      GLIMMORA_15: -5361591819459246064
+      GLIMMORA_16: -8550197758479381145
+      GLIMMORA_17: 8256114411200799186
+      GLIMMORA_18: 3801614941467214248
+      GLIMMORA_19: 7221111041396793501
+      GLIMMORA_2: -232105587894691982
+      GLIMMORA_20: -6928420808353851764
+      GLIMMORA_21: 2499859658881838475
+      GLIMMORA_22: -4800840990196856285
+      GLIMMORA_23: -8197101355095434433
+      GLIMMORA_24: -3963993117786293472
+      GLIMMORA_25: 5315931404817451879
+      GLIMMORA_26: -2288242021624146494
+      GLIMMORA_27: 6991127739669470511
+      GLIMMORA_28: -2237239507304116765
+      GLIMMORA_29: 1733918171430716776
+      GLIMMORA_3: 3075190830918301364
+      GLIMMORA_4: 1743250852439849358
+      GLIMMORA_5: 3769553429496832078
+      GLIMMORA_6: -4903536479487889378
+      GLIMMORA_7: -6230902150348541770
+      GLIMMORA_8: -4894092398018714766
+      GLIMMORA_9: -8223006776840595713
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

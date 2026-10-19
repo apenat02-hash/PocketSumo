@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: a90c2e6e3749ca94184933597f80c94a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5156416355712939201
+    second: AEGISLASH_1_0
+  - first:
+      213: 3383893174204227161
+    second: AEGISLASH_1_1
+  - first:
+      213: 4496413391834621539
+    second: AEGISLASH_1_2
+  - first:
+      213: 6699051073591328139
+    second: AEGISLASH_1_3
+  - first:
+      213: 2669215904790166189
+    second: AEGISLASH_1_4
+  - first:
+      213: 6390353672681606623
+    second: AEGISLASH_1_5
+  - first:
+      213: -5738642230976477008
+    second: AEGISLASH_1_6
+  - first:
+      213: -3291907010339300115
+    second: AEGISLASH_1_7
+  - first:
+      213: -4810726881192742184
+    second: AEGISLASH_1_8
+  - first:
+      213: 619237735291952825
+    second: AEGISLASH_1_9
+  - first:
+      213: -7775206825280039909
+    second: AEGISLASH_1_10
+  - first:
+      213: 3348490782022960646
+    second: AEGISLASH_1_11
+  - first:
+      213: -5207480988925649878
+    second: AEGISLASH_1_12
+  - first:
+      213: 3195636534717859373
+    second: AEGISLASH_1_13
+  - first:
+      213: -4169751488636708684
+    second: AEGISLASH_1_14
+  - first:
+      213: 7487440235279469938
+    second: AEGISLASH_1_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AEGISLASH_1_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 6
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b47b3f4aab078b0800000000000000
+      internalID: -5156416355712939201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 5
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95edf4ec9e006fe20800000000000000
+      internalID: 3383893174204227161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_2
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 6
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366ac972828766e30800000000000000
+      internalID: 4496413391834621539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_3
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 5
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d3c95557fc7fc50800000000000000
+      internalID: 6699051073591328139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_4
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 6
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa37d929b5fa0520800000000000000
+      internalID: 2669215904790166189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_5
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 7
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddcc49cec81fa850800000000000000
+      internalID: 6390353672681606623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_6
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 8
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b88799ab4f3c50b0800000000000000
+      internalID: -5738642230976477008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_7
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 9
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec9b1fe30cc052d0800000000000000
+      internalID: -3291907010339300115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_8
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 10
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2751fc36ddc3db0800000000000000
+      internalID: -4810726881192742184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_9
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 9
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be189b7079f79800800000000000000
+      internalID: 619237735291952825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_10
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 8
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b149df3569ae81490800000000000000
+      internalID: -7775206825280039909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_11
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 8
+        width: 68
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606062c00aa387e20800000000000000
+      internalID: 3348490782022960646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_12
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 7
+        width: 68
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c9c7881af4bb7b0800000000000000
+      internalID: -5207480988925649878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_13
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 6
+        width: 68
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d264e134f7e295c20800000000000000
+      internalID: 3195636534717859373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_14
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 6
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b817260d111226c0800000000000000
+      internalID: -4169751488636708684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AEGISLASH_1_15
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 5
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dcccc493bb8e760800000000000000
+      internalID: 7487440235279469938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AEGISLASH_1_0: -5156416355712939201
+      AEGISLASH_1_1: 3383893174204227161
+      AEGISLASH_1_10: -7775206825280039909
+      AEGISLASH_1_11: 3348490782022960646
+      AEGISLASH_1_12: -5207480988925649878
+      AEGISLASH_1_13: 3195636534717859373
+      AEGISLASH_1_14: -4169751488636708684
+      AEGISLASH_1_15: 7487440235279469938
+      AEGISLASH_1_2: 4496413391834621539
+      AEGISLASH_1_3: 6699051073591328139
+      AEGISLASH_1_4: 2669215904790166189
+      AEGISLASH_1_5: 6390353672681606623
+      AEGISLASH_1_6: -5738642230976477008
+      AEGISLASH_1_7: -3291907010339300115
+      AEGISLASH_1_8: -4810726881192742184
+      AEGISLASH_1_9: 619237735291952825
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
