@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 77441f35276d8ed438bc88e59359bd96
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8557351808903008711
+    second: PIDOVE_0
+  - first:
+      213: -7324674048021017520
+    second: PIDOVE_1
+  - first:
+      213: -6354722903169407206
+    second: PIDOVE_2
+  - first:
+      213: 1447206836857454896
+    second: PIDOVE_3
+  - first:
+      213: 3379854650626384341
+    second: PIDOVE_4
+  - first:
+      213: 9013789903315124671
+    second: PIDOVE_5
+  - first:
+      213: -7000977214843282247
+    second: PIDOVE_6
+  - first:
+      213: 1542188607439002376
+    second: PIDOVE_7
+  - first:
+      213: 2263083860142433200
+    second: PIDOVE_8
+  - first:
+      213: 6764715659537738472
+    second: PIDOVE_9
+  - first:
+      213: 6496629645152738570
+    second: PIDOVE_10
+  - first:
+      213: 4861189242891111329
+    second: PIDOVE_11
+  - first:
+      213: 8118543180579323245
+    second: PIDOVE_12
+  - first:
+      213: 1053879164342139393
+    second: PIDOVE_13
+  - first:
+      213: 8384375160342820321
+    second: PIDOVE_14
+  - first:
+      213: -903936534494218343
+    second: PIDOVE_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PIDOVE_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 199
+        width: 52
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1d5b3a122d1c670800000000000000
+      internalID: 8557351808903008711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 197
+        width: 52
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c4f28d2c7895a90800000000000000
+      internalID: -7324674048021017520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 199
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a176c86303d7fc7a0800000000000000
+      internalID: -6354722903169407206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 197
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031c76353f2851410800000000000000
+      internalID: 1447206836857454896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 137
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1a903c5e7a7ee20800000000000000
+      internalID: 3379854650626384341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 135
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1c913f82a671d70800000000000000
+      internalID: 9013789903315124671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_6
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 143
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc99acd05887de90800000000000000
+      internalID: -7000977214843282247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_7
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 141
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b5e0b1e54f66510800000000000000
+      internalID: 1542188607439002376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 73
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3a5bcc7c6186f10800000000000000
+      internalID: 2263083860142433200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 71
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eae4452d0911ed50800000000000000
+      internalID: 6764715659537738472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_10
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 79
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dd99cdd3aa82a50800000000000000
+      internalID: 6496629645152738570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_11
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 77
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab89785cd9667340800000000000000
+      internalID: 4861189242891111329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 7
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6db914420cdaa070800000000000000
+      internalID: 8118543180579323245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_13
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 5
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a7cca248120ae00800000000000000
+      internalID: 1053879164342139393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 7
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5b7d739c84b5470800000000000000
+      internalID: 8384375160342820321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PIDOVE_15
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 5
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99779f9d2829473f0800000000000000
+      internalID: -903936534494218343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PIDOVE_0: 8557351808903008711
+      PIDOVE_1: -7324674048021017520
+      PIDOVE_10: 6496629645152738570
+      PIDOVE_11: 4861189242891111329
+      PIDOVE_12: 8118543180579323245
+      PIDOVE_13: 1053879164342139393
+      PIDOVE_14: 8384375160342820321
+      PIDOVE_15: -903936534494218343
+      PIDOVE_2: -6354722903169407206
+      PIDOVE_3: 1447206836857454896
+      PIDOVE_4: 3379854650626384341
+      PIDOVE_5: 9013789903315124671
+      PIDOVE_6: -7000977214843282247
+      PIDOVE_7: 1542188607439002376
+      PIDOVE_8: 2263083860142433200
+      PIDOVE_9: 6764715659537738472
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
