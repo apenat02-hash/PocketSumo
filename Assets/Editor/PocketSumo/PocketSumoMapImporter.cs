@@ -1450,6 +1450,7 @@ public class PocketSumoMapImporter : EditorWindow
         return null;
     }
 
+    
     private static List<Texture2D> LoadTilesetPages(
         List<string> paths)
     {
@@ -1459,17 +1460,31 @@ public class PocketSumoMapImporter : EditorWindow
         {
             Texture2D texture = LoadPage(path);
 
-            if (texture.width != 256 ||
-                texture.height < 32 ||
-                texture.height % 32 != 0)
+            if (texture.width != 256 || texture.height < 32)
                 throw new Exception(
-                    "Dimensiones no válidas en " + path);
+                    "Dimensiones no válidas en " + path +
+                    ". Se esperaba una imagen de 256 px de ancho " +
+                    "y al menos 32 px de alto.");
+
+            int completeRows = texture.height / 32;
+            int remainingPixels = texture.height % 32;
+
+            if (completeRows <= 0)
+                throw new Exception(
+                    "La imagen no contiene filas completas de tiles: " + path);
+
+            Debug.Log(
+                "Tileset: " + Path.GetFileName(path) +
+                " | Dimensiones: " + texture.width + "x" + texture.height +
+                " | Filas aprovechables: " + completeRows +
+                " | Píxeles sobrantes ignorados: " + remainingPixels);
 
             result.Add(texture);
         }
 
         return result;
     }
+
 
     private static Texture2D LoadPage(string path)
     {
