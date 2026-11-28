@@ -825,6 +825,24 @@ public class PocketSumoMapImporter : EditorWindow
 
             npc.pattern = PSMMiniJson.GetInt(
                 visualGraphic, "pattern", 0);
+            
+            npc.sheetCols = Mathf.Max(1, PSMMiniJson.GetInt(
+                visualGraphic, "sheet_cols", 4));
+
+            npc.sheetRows = Mathf.Max(1, PSMMiniJson.GetInt(
+                visualGraphic, "sheet_rows", 4));
+
+            npc.sourceX = Mathf.Max(0, PSMMiniJson.GetInt(
+                visualGraphic, "src_x", 0));
+
+            npc.sourceY = Mathf.Max(0, PSMMiniJson.GetInt(
+                visualGraphic, "src_y", 0));
+
+            npc.sourceWidth = Mathf.Max(0, PSMMiniJson.GetInt(
+                visualGraphic, "src_w", 0));
+
+            npc.sourceHeight = Mathf.Max(0, PSMMiniJson.GetInt(
+                visualGraphic, "src_h", 0));
 
             Dictionary<string, object> activePage =
                 rawPages[visualPage] as Dictionary<string, object>;
