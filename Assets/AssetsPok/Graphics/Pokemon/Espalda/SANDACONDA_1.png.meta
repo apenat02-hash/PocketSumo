@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 7889c1d2e23dba4408929f6433d409ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8151776502082410655
+    second: SANDACONDA_1_0
+  - first:
+      213: 6517711450936885715
+    second: SANDACONDA_1_1
+  - first:
+      213: 2447289083677165650
+    second: SANDACONDA_1_2
+  - first:
+      213: 3227310252793622205
+    second: SANDACONDA_1_3
+  - first:
+      213: -2738436449271114705
+    second: SANDACONDA_1_4
+  - first:
+      213: -4612260466652762162
+    second: SANDACONDA_1_5
+  - first:
+      213: 1065983148655104978
+    second: SANDACONDA_1_6
+  - first:
+      213: 2266257302291228579
+    second: SANDACONDA_1_7
+  - first:
+      213: -7275607019668835070
+    second: SANDACONDA_1_8
+  - first:
+      213: -8672699777671457559
+    second: SANDACONDA_1_9
+  - first:
+      213: -4276278013073885151
+    second: SANDACONDA_1_10
+  - first:
+      213: 4793682697381562093
+    second: SANDACONDA_1_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SANDACONDA_1_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 94
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f989ff6e98de02170800000000000000
+      internalID: 8151776502082410655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 2
+        width: 94
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1c6954800937a50800000000000000
+      internalID: 6517711450936885715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 2
+        width: 94
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258c44f847486f120800000000000000
+      internalID: 2447289083677165650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_3
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 2
+        width: 90
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe6dbd6395b9cc20800000000000000
+      internalID: 3227310252793622205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_4
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 2
+        width: 89
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f249639ee8e1ff9d0800000000000000
+      internalID: -2738436449271114705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_5
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 2
+        width: 88
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfa599da85fdffb0800000000000000
+      internalID: -4612260466652762162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_6
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 2
+        width: 86
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3d320a6022bce00800000000000000
+      internalID: 1065983148655104978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_7
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 2
+        width: 88
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a724b0620d537f10800000000000000
+      internalID: 2266257302291228579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_8
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2
+        width: 89
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205fc43a6f9d70b90800000000000000
+      internalID: -7275607019668835070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_9
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 2
+        width: 90
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4984c808164a780800000000000000
+      internalID: -8672699777671457559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_10
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 2
+        width: 94
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128fae5cdcb97a4c0800000000000000
+      internalID: -4276278013073885151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SANDACONDA_1_11
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 2
+        width: 94
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de64d57e305968240800000000000000
+      internalID: 4793682697381562093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SANDACONDA_1_0: 8151776502082410655
+      SANDACONDA_1_1: 6517711450936885715
+      SANDACONDA_1_10: -4276278013073885151
+      SANDACONDA_1_11: 4793682697381562093
+      SANDACONDA_1_2: 2447289083677165650
+      SANDACONDA_1_3: 3227310252793622205
+      SANDACONDA_1_4: -2738436449271114705
+      SANDACONDA_1_5: -4612260466652762162
+      SANDACONDA_1_6: 1065983148655104978
+      SANDACONDA_1_7: 2266257302291228579
+      SANDACONDA_1_8: -7275607019668835070
+      SANDACONDA_1_9: -8672699777671457559
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

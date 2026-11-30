@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: f042e7ee1b5f68e4f817541d59649c0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9213434534570862607
+    second: SIZZLIPEDE_0
+  - first:
+      213: 4227072432213758299
+    second: SIZZLIPEDE_1
+  - first:
+      213: 4073049729760679681
+    second: SIZZLIPEDE_2
+  - first:
+      213: -7520914832237793210
+    second: SIZZLIPEDE_3
+  - first:
+      213: 4462744482898326976
+    second: SIZZLIPEDE_4
+  - first:
+      213: 3986128753988093343
+    second: SIZZLIPEDE_5
+  - first:
+      213: 4689228341631644844
+    second: SIZZLIPEDE_6
+  - first:
+      213: -2974221107090243649
+    second: SIZZLIPEDE_7
+  - first:
+      213: 7127744622938747517
+    second: SIZZLIPEDE_8
+  - first:
+      213: 4306580831577856975
+    second: SIZZLIPEDE_9
+  - first:
+      213: 3007251895847256492
+    second: SIZZLIPEDE_10
+  - first:
+      213: 948937667796840510
+    second: SIZZLIPEDE_11
+  - first:
+      213: 9074801735444368506
+    second: SIZZLIPEDE_12
+  - first:
+      213: -5649159751117214589
+    second: SIZZLIPEDE_13
+  - first:
+      213: -913934829709624803
+    second: SIZZLIPEDE_14
+  - first:
+      213: -5027800140628436741
+    second: SIZZLIPEDE_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SIZZLIPEDE_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 193
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08a962f4e1bcdf70800000000000000
+      internalID: 9213434534570862607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 191
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5192f92bf399aa30800000000000000
+      internalID: 4227072432213758299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 193
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107d2e63621668830800000000000000
+      internalID: 4073049729760679681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_3
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 191
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640ff7ebec750a790800000000000000
+      internalID: -7520914832237793210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 129
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c53d7a667adeed30800000000000000
+      internalID: 4462744482898326976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_5
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 127
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f954e6a7bf2915730800000000000000
+      internalID: 3986128753988093343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_6
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 129
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4f5a5055c731140800000000000000
+      internalID: 4689228341631644844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_7
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 127
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfba6449a179b6d0800000000000000
+      internalID: -2974221107090243649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 65
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72f6fb58f5dae260800000000000000
+      internalID: 7127744622938747517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_9
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 63
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb54b6f27c04cb30800000000000000
+      internalID: 4306580831577856975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 65
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1881a8aa7ebb920800000000000000
+      internalID: 3007251895847256492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_11
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 63
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30b40bf7cd4b2d00800000000000000
+      internalID: 948937667796840510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c8248191c20fd70800000000000000
+      internalID: 9074801735444368506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_13
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c693b03272a91b0800000000000000
+      internalID: -5649159751117214589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_14
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1afc475d1d0153f0800000000000000
+      internalID: -913934829709624803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SIZZLIPEDE_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 0
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8de28196aa93ab0800000000000000
+      internalID: -5027800140628436741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SIZZLIPEDE_0: 9213434534570862607
+      SIZZLIPEDE_1: 4227072432213758299
+      SIZZLIPEDE_10: 3007251895847256492
+      SIZZLIPEDE_11: 948937667796840510
+      SIZZLIPEDE_12: 9074801735444368506
+      SIZZLIPEDE_13: -5649159751117214589
+      SIZZLIPEDE_14: -913934829709624803
+      SIZZLIPEDE_15: -5027800140628436741
+      SIZZLIPEDE_2: 4073049729760679681
+      SIZZLIPEDE_3: -7520914832237793210
+      SIZZLIPEDE_4: 4462744482898326976
+      SIZZLIPEDE_5: 3986128753988093343
+      SIZZLIPEDE_6: 4689228341631644844
+      SIZZLIPEDE_7: -2974221107090243649
+      SIZZLIPEDE_8: 7127744622938747517
+      SIZZLIPEDE_9: 4306580831577856975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 9826c722e6b06ce489074ba6b5f54813
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4525148802716289647
+    second: STARAVIA_0
+  - first:
+      213: -5161591408117185906
+    second: STARAVIA_1
+  - first:
+      213: 789218869932833134
+    second: STARAVIA_2
+  - first:
+      213: -4904949879106026782
+    second: STARAVIA_3
+  - first:
+      213: -5956064045255884086
+    second: STARAVIA_4
+  - first:
+      213: 8272633058886642154
+    second: STARAVIA_5
+  - first:
+      213: 4851110027077155441
+    second: STARAVIA_6
+  - first:
+      213: -5987120852748199130
+    second: STARAVIA_7
+  - first:
+      213: -5553739170827158581
+    second: STARAVIA_8
+  - first:
+      213: 473677515809601699
+    second: STARAVIA_9
+  - first:
+      213: 639300695294266781
+    second: STARAVIA_10
+  - first:
+      213: 5239166601677423186
+    second: STARAVIA_11
+  - first:
+      213: -3440124559944985216
+    second: STARAVIA_12
+  - first:
+      213: -1447822899730017807
+    second: STARAVIA_13
+  - first:
+      213: -5204952963085472701
+    second: STARAVIA_14
+  - first:
+      213: 4868154715492423789
+    second: STARAVIA_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: STARAVIA_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 201
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a40bd5cde8cce30800000000000000
+      internalID: 4525148802716289647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 199
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82877b26f75e58b0800000000000000
+      internalID: -5161591408117185906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 195
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69b168716ed3fa00800000000000000
+      internalID: 789218869932833134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 193
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e24ace821e1eebb0800000000000000
+      internalID: -4904949879106026782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 137
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac20c03be4fc75da0800000000000000
+      internalID: -5956064045255884086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 135
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae96710dfeb4ec270800000000000000
+      internalID: 8272633058886642154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 129
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17af44a0eda925340800000000000000
+      internalID: 4851110027077155441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_7
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 127
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b1c983e4979eca0800000000000000
+      internalID: -5987120852748199130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 73
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbbcab26a72de2b0800000000000000
+      internalID: -5553739170827158581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_9
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 71
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8bbe3e037d29600800000000000000
+      internalID: 473677515809601699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 65
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dccaf58904fd800800000000000000
+      internalID: 639300695294266781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_11
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 63
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252c214144245b840800000000000000
+      internalID: 5239166601677423186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 7
+        width: 60
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085d16570f83240d0800000000000000
+      internalID: -3440124559944985216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_13
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 5
+        width: 60
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f19aeb5ebc48ebe0800000000000000
+      internalID: -1447822899730017807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_14
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 5
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c6caa6bda44c7b0800000000000000
+      internalID: -5204952963085472701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAVIA_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 3
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d689190dbe82f8340800000000000000
+      internalID: 4868154715492423789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      STARAVIA_0: 4525148802716289647
+      STARAVIA_1: -5161591408117185906
+      STARAVIA_10: 639300695294266781
+      STARAVIA_11: 5239166601677423186
+      STARAVIA_12: -3440124559944985216
+      STARAVIA_13: -1447822899730017807
+      STARAVIA_14: -5204952963085472701
+      STARAVIA_15: 4868154715492423789
+      STARAVIA_2: 789218869932833134
+      STARAVIA_3: -4904949879106026782
+      STARAVIA_4: -5956064045255884086
+      STARAVIA_5: 8272633058886642154
+      STARAVIA_6: 4851110027077155441
+      STARAVIA_7: -5987120852748199130
+      STARAVIA_8: -5553739170827158581
+      STARAVIA_9: 473677515809601699
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

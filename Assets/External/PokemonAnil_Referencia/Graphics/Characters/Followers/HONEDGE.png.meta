@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 0b57fd84c3e90e54ba3a28ce50925c42
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5076525863030363798
+    second: HONEDGE_0
+  - first:
+      213: -3977794932050788181
+    second: HONEDGE_1
+  - first:
+      213: -2061078348849237493
+    second: HONEDGE_2
+  - first:
+      213: 5985167301159017074
+    second: HONEDGE_3
+  - first:
+      213: 6437063617149138443
+    second: HONEDGE_4
+  - first:
+      213: 6590230304361479324
+    second: HONEDGE_5
+  - first:
+      213: -3861471708993120294
+    second: HONEDGE_6
+  - first:
+      213: -4848018596214168654
+    second: HONEDGE_7
+  - first:
+      213: 3520511402247915242
+    second: HONEDGE_8
+  - first:
+      213: 7689206948762409116
+    second: HONEDGE_9
+  - first:
+      213: 5039987666286526104
+    second: HONEDGE_10
+  - first:
+      213: -365824940855530092
+    second: HONEDGE_11
+  - first:
+      213: 6368690350827804135
+    second: HONEDGE_12
+  - first:
+      213: -8739785673005573127
+    second: HONEDGE_13
+  - first:
+      213: 3656480865133635200
+    second: HONEDGE_14
+  - first:
+      213: -4052050159407705339
+    second: HONEDGE_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HONEDGE_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 199
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69edf8cf9e8c89b0800000000000000
+      internalID: -5076525863030363798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 197
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba083c5a5980cc8c0800000000000000
+      internalID: -3977794932050788181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 199
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02b79a69249563e0800000000000000
+      internalID: -2061078348849237493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_3
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 197
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27addda13f59f0350800000000000000
+      internalID: 5985167301159017074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 137
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06f3c8314b055950800000000000000
+      internalID: 6437063617149138443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_5
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 135
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cfa779b83357b50800000000000000
+      internalID: 6590230304361479324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_6
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 137
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad79e3b80fb496ac0800000000000000
+      internalID: -3861471708993120294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_7
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 135
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3aa2cc5c068bcb0800000000000000
+      internalID: -4848018596214168654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_8
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 73
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae603b6c77e5bd030800000000000000
+      internalID: 3520511402247915242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_9
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 71
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98d2711bfc85ba60800000000000000
+      internalID: 7689206948762409116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_10
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 73
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ebb595412a1f540800000000000000
+      internalID: 5039987666286526104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_11
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 71
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49de35e87245ceaf0800000000000000
+      internalID: -365824940855530092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 7
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e59c8d9122226850800000000000000
+      internalID: 6368690350827804135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_13
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 5
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb547b5c3b06b680800000000000000
+      internalID: -8739785673005573127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_14
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 7
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086ad4659fd6eb230800000000000000
+      internalID: 3656480865133635200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HONEDGE_15
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 5
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503507449d934c7c0800000000000000
+      internalID: -4052050159407705339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HONEDGE_0: -5076525863030363798
+      HONEDGE_1: -3977794932050788181
+      HONEDGE_10: 5039987666286526104
+      HONEDGE_11: -365824940855530092
+      HONEDGE_12: 6368690350827804135
+      HONEDGE_13: -8739785673005573127
+      HONEDGE_14: 3656480865133635200
+      HONEDGE_15: -4052050159407705339
+      HONEDGE_2: -2061078348849237493
+      HONEDGE_3: 5985167301159017074
+      HONEDGE_4: 6437063617149138443
+      HONEDGE_5: 6590230304361479324
+      HONEDGE_6: -3861471708993120294
+      HONEDGE_7: -4848018596214168654
+      HONEDGE_8: 3520511402247915242
+      HONEDGE_9: 7689206948762409116
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

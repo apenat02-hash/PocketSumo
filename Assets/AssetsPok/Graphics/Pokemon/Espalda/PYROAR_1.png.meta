@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: 6b6ea9f7e35498b459995752d47b370c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2255739168335940796
+    second: PYROAR_1_0
+  - first:
+      213: -5081163424033935239
+    second: PYROAR_1_1
+  - first:
+      213: -4927681499030203190
+    second: PYROAR_1_2
+  - first:
+      213: 8095916047272131825
+    second: PYROAR_1_3
+  - first:
+      213: -1790091502354901010
+    second: PYROAR_1_4
+  - first:
+      213: 1447334232430829780
+    second: PYROAR_1_5
+  - first:
+      213: 4346359903770179053
+    second: PYROAR_1_6
+  - first:
+      213: -4938881107861767895
+    second: PYROAR_1_7
+  - first:
+      213: 7211295221362253977
+    second: PYROAR_1_8
+  - first:
+      213: 7379717909218217439
+    second: PYROAR_1_9
+  - first:
+      213: -1535732434852652202
+    second: PYROAR_1_10
+  - first:
+      213: -6963366072291488064
+    second: PYROAR_1_11
+  - first:
+      213: 2945431516593205088
+    second: PYROAR_1_12
+  - first:
+      213: 3955613513263222183
+    second: PYROAR_1_13
+  - first:
+      213: -5853808967711909212
+    second: PYROAR_1_14
+  - first:
+      213: 1360521334957323668
+    second: PYROAR_1_15
+  - first:
+      213: 4977390602574129150
+    second: PYROAR_1_16
+  - first:
+      213: -5390183914398684647
+    second: PYROAR_1_17
+  - first:
+      213: -770833544646478794
+    second: PYROAR_1_18
+  - first:
+      213: -6993180537302696126
+    second: PYROAR_1_19
+  - first:
+      213: 2280288717516818494
+    second: PYROAR_1_20
+  - first:
+      213: 3343628276518168043
+    second: PYROAR_1_21
+  - first:
+      213: 5506164271569694511
+    second: PYROAR_1_22
+  - first:
+      213: -5144364416634292600
+    second: PYROAR_1_23
+  - first:
+      213: -8659032615115029263
+    second: PYROAR_1_24
+  - first:
+      213: -451627271550639810
+    second: PYROAR_1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PYROAR_1_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1
+        width: 87
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443b6658d2102b0e0800000000000000
+      internalID: -2255739168335940796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1
+        width: 85
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970ffb879c41c79b0800000000000000
+      internalID: -5081163424033935239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1
+        width: 85
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac45a0cd8cb5d9bb0800000000000000
+      internalID: -4927681499030203190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_3
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc3a0140c87a5070800000000000000
+      internalID: 8095916047272131825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7d0be43415827e0800000000000000
+      internalID: -1790091502354901010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_5
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1
+        width: 83
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d06d4be0d6f51410800000000000000
+      internalID: 1447334232430829780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_6
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5f832fd4f515c30800000000000000
+      internalID: 4346359903770179053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_7
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929f20abcc1957bb0800000000000000
+      internalID: -4938881107861767895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_8
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1
+        width: 80
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990e4c7fbcaa31460800000000000000
+      internalID: 7211295221362253977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_9
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1
+        width: 78
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd4a89c6560a6660800000000000000
+      internalID: 7379717909218217439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_10
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1
+        width: 80
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bdf86bc7bffaae0800000000000000
+      internalID: -1535732434852652202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_11
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1
+        width: 79
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce0f0463772d5f90800000000000000
+      internalID: -6963366072291488064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_12
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1
+        width: 77
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f27c8db5640e820800000000000000
+      internalID: 2945431516593205088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_13
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 1
+        width: 79
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad0ac6588925e630800000000000000
+      internalID: 3955613513263222183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_14
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 1
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa198832c713cea0800000000000000
+      internalID: -5853808967711909212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_15
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 1
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495b87f12fa81e210800000000000000
+      internalID: 1360521334957323668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_16
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 1
+        width: 78
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef76cc6b16e331540800000000000000
+      internalID: 4977390602574129150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_17
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1
+        width: 80
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aed3cc9483235b0800000000000000
+      internalID: -5390183914398684647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_18
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1
+        width: 81
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6343466a9f27d45f0800000000000000
+      internalID: -770833544646478794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_19
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 1
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fb5ef4a5b33fe90800000000000000
+      internalID: -6993180537302696126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_20
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 1
+        width: 80
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38cbe0d18635af10800000000000000
+      internalID: 2280288717516818494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_21
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be521d2c334f66e20800000000000000
+      internalID: 3343628276518168043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_22
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 1
+        width: 81
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2febd96b33d96c40800000000000000
+      internalID: 5506164271569694511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_23
+      rect:
+        serializedVersion: 2
+        x: 2218
+        y: 1
+        width: 81
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8867a5fa1db8b98b0800000000000000
+      internalID: -5144364416634292600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_24
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 1
+        width: 83
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f40c8dc6bfe4d780800000000000000
+      internalID: -8659032615115029263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PYROAR_1_25
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 1
+        width: 87
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31685ca36f7bb9f0800000000000000
+      internalID: -451627271550639810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PYROAR_1_0: -2255739168335940796
+      PYROAR_1_1: -5081163424033935239
+      PYROAR_1_10: -1535732434852652202
+      PYROAR_1_11: -6963366072291488064
+      PYROAR_1_12: 2945431516593205088
+      PYROAR_1_13: 3955613513263222183
+      PYROAR_1_14: -5853808967711909212
+      PYROAR_1_15: 1360521334957323668
+      PYROAR_1_16: 4977390602574129150
+      PYROAR_1_17: -5390183914398684647
+      PYROAR_1_18: -770833544646478794
+      PYROAR_1_19: -6993180537302696126
+      PYROAR_1_2: -4927681499030203190
+      PYROAR_1_20: 2280288717516818494
+      PYROAR_1_21: 3343628276518168043
+      PYROAR_1_22: 5506164271569694511
+      PYROAR_1_23: -5144364416634292600
+      PYROAR_1_24: -8659032615115029263
+      PYROAR_1_25: -451627271550639810
+      PYROAR_1_3: 8095916047272131825
+      PYROAR_1_4: -1790091502354901010
+      PYROAR_1_5: 1447334232430829780
+      PYROAR_1_6: 4346359903770179053
+      PYROAR_1_7: -4938881107861767895
+      PYROAR_1_8: 7211295221362253977
+      PYROAR_1_9: 7379717909218217439
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

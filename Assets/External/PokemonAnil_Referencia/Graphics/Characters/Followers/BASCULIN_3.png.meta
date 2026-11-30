@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: e3547bf6a2a548f4c89347066b4f906a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5470619050560038102
+    second: BASCULIN_3_0
+  - first:
+      213: -7722746618815625494
+    second: BASCULIN_3_1
+  - first:
+      213: 1415630166661758731
+    second: BASCULIN_3_2
+  - first:
+      213: 8575137463794154539
+    second: BASCULIN_3_3
+  - first:
+      213: 2580879907816642300
+    second: BASCULIN_3_4
+  - first:
+      213: 6470669217386957611
+    second: BASCULIN_3_5
+  - first:
+      213: 3662190046821362601
+    second: BASCULIN_3_6
+  - first:
+      213: -7177106328404435506
+    second: BASCULIN_3_7
+  - first:
+      213: -7604699480113222027
+    second: BASCULIN_3_8
+  - first:
+      213: -4202951037984119892
+    second: BASCULIN_3_9
+  - first:
+      213: 1679906130463378363
+    second: BASCULIN_3_10
+  - first:
+      213: 2276341151454010444
+    second: BASCULIN_3_11
+  - first:
+      213: -8482174174982961137
+    second: BASCULIN_3_12
+  - first:
+      213: 5310256122281318902
+    second: BASCULIN_3_13
+  - first:
+      213: -2008865860294120589
+    second: BASCULIN_3_14
+  - first:
+      213: 5481100309024529903
+    second: BASCULIN_3_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BASCULIN_3_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 193
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4ad1aba0b8beb40800000000000000
+      internalID: 5470619050560038102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 191
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae64527fdda43d490800000000000000
+      internalID: -7722746618815625494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 193
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f7331e22455a310800000000000000
+      internalID: 1415630166661758731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 191
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c389d1712010770800000000000000
+      internalID: 8575137463794154539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_4
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 133
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf69a512a9021d320800000000000000
+      internalID: 2580879907816642300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_5
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 131
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b8761ce5f6cc950800000000000000
+      internalID: 6470669217386957611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_6
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 133
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab22c8c176b2d230800000000000000
+      internalID: 3662190046821362601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_7
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 131
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdde3cf1dbc56c90800000000000000
+      internalID: -7177106328404435506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 69
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ee0404d1ea67690800000000000000
+      internalID: -7604699480113222027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_9
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 67
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3e8949c4e1ca5c0800000000000000
+      internalID: -4202951037984119892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_10
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 69
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb4542a9b9305710800000000000000
+      internalID: 1679906130463378363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_11
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 67
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c15087730379f10800000000000000
+      internalID: 2276341151454010444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0806214783494a80800000000000000
+      internalID: -8482174174982961137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_13
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9dbeaeec1d1b940800000000000000
+      internalID: 5310256122281318902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b62cbb4231f14e0800000000000000
+      internalID: -2008865860294120589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BASCULIN_3_15
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 0
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedd0b1e0b7c01c40800000000000000
+      internalID: 5481100309024529903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BASCULIN_3_0: 5470619050560038102
+      BASCULIN_3_1: -7722746618815625494
+      BASCULIN_3_10: 1679906130463378363
+      BASCULIN_3_11: 2276341151454010444
+      BASCULIN_3_12: -8482174174982961137
+      BASCULIN_3_13: 5310256122281318902
+      BASCULIN_3_14: -2008865860294120589
+      BASCULIN_3_15: 5481100309024529903
+      BASCULIN_3_2: 1415630166661758731
+      BASCULIN_3_3: 8575137463794154539
+      BASCULIN_3_4: 2580879907816642300
+      BASCULIN_3_5: 6470669217386957611
+      BASCULIN_3_6: 3662190046821362601
+      BASCULIN_3_7: -7177106328404435506
+      BASCULIN_3_8: -7604699480113222027
+      BASCULIN_3_9: -4202951037984119892
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

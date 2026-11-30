@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: e621e6f94a8a85e4b85860d18888c777
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2606519460400564836
+    second: STARAPTOR_1_0
+  - first:
+      213: 7109327071641474696
+    second: STARAPTOR_1_1
+  - first:
+      213: -495285440019909968
+    second: STARAPTOR_1_2
+  - first:
+      213: -1650729426397152567
+    second: STARAPTOR_1_3
+  - first:
+      213: 2756522475043392346
+    second: STARAPTOR_1_4
+  - first:
+      213: -3014995515034641797
+    second: STARAPTOR_1_5
+  - first:
+      213: 3832502665843490175
+    second: STARAPTOR_1_6
+  - first:
+      213: 7762137223492182926
+    second: STARAPTOR_1_7
+  - first:
+      213: 1316994134299133233
+    second: STARAPTOR_1_8
+  - first:
+      213: -452398954865942358
+    second: STARAPTOR_1_9
+  - first:
+      213: -8626702159998355710
+    second: STARAPTOR_1_10
+  - first:
+      213: -1924880306881638189
+    second: STARAPTOR_1_11
+  - first:
+      213: 5233342328645078581
+    second: STARAPTOR_1_12
+  - first:
+      213: 4263156576137885942
+    second: STARAPTOR_1_13
+  - first:
+      213: -1914077254846201036
+    second: STARAPTOR_1_14
+  - first:
+      213: 6833949525799279391
+    second: STARAPTOR_1_15
+  - first:
+      213: -8276435956560533938
+    second: STARAPTOR_1_16
+  - first:
+      213: 8436890300253455021
+    second: STARAPTOR_1_17
+  - first:
+      213: 5703884194825469102
+    second: STARAPTOR_1_18
+  - first:
+      213: 5929777345414698094
+    second: STARAPTOR_1_19
+  - first:
+      213: 7687098141395306820
+    second: STARAPTOR_1_20
+  - first:
+      213: 6217539958867542967
+    second: STARAPTOR_1_21
+  - first:
+      213: -657448473994266935
+    second: STARAPTOR_1_22
+  - first:
+      213: -4772826549727366023
+    second: STARAPTOR_1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: STARAPTOR_1_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 4
+        width: 72
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c957ea65c58c3dbd0800000000000000
+      internalID: -2606519460400564836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 5
+        width: 72
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88612490e4769a260800000000000000
+      internalID: 7109327071641474696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 6
+        width: 102
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2b03534846029f0800000000000000
+      internalID: -495285440019909968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_3
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 8
+        width: 104
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca3057255e6719e0800000000000000
+      internalID: -1650729426397152567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_4
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 9
+        width: 135
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b875c1692214620800000000000000
+      internalID: 2756522475043392346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_5
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 10
+        width: 135
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ad6fe9d859826d0800000000000000
+      internalID: -3014995515034641797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_6
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 5
+        width: 113
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7db65e7ed8cf2530800000000000000
+      internalID: 3832502665843490175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_7
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 6
+        width: 112
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83a610eda6a8bb60800000000000000
+      internalID: 7762137223492182926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_8
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 7
+        width: 112
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1354c2aff27e64210800000000000000
+      internalID: 1316994134299133233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_9
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 8
+        width: 85
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa025762c81c8b9f0800000000000000
+      internalID: -452398954865942358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_10
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 9
+        width: 85
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207f33a771cc74880800000000000000
+      internalID: -8626702159998355710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_11
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 8
+        width: 112
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0dc213f837945e0800000000000000
+      internalID: -1924880306881638189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_12
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 9
+        width: 112
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ec7e6de1190a840800000000000000
+      internalID: 5233342328645078581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_13
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 9
+        width: 113
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8b19e9156c92b30800000000000000
+      internalID: 4263156576137885942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_14
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 17
+        width: 133
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433cc30c0e4df65e0800000000000000
+      internalID: -1914077254846201036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_15
+      rect:
+        serializedVersion: 2
+        x: 2102
+        y: 15
+        width: 134
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b173ac2e017de50800000000000000
+      internalID: 6833949525799279391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_16
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 14
+        width: 106
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4660f21951342d80800000000000000
+      internalID: -8276435956560533938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_17
+      rect:
+        serializedVersion: 2
+        x: 2386
+        y: 13
+        width: 107
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2cb8b070bd51570800000000000000
+      internalID: 8436890300253455021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_18
+      rect:
+        serializedVersion: 2
+        x: 2527
+        y: 12
+        width: 78
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac79886474482f40800000000000000
+      internalID: 5703884194825469102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_19
+      rect:
+        serializedVersion: 2
+        x: 2667
+        y: 10
+        width: 76
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e641a9e041dca4250800000000000000
+      internalID: 5929777345414698094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_20
+      rect:
+        serializedVersion: 2
+        x: 2808
+        y: 8
+        width: 75
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449ce67180f0eaa60800000000000000
+      internalID: 7687098141395306820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_21
+      rect:
+        serializedVersion: 2
+        x: 2948
+        y: 8
+        width: 75
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3c81196a3294650800000000000000
+      internalID: 6217539958867542967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_22
+      rect:
+        serializedVersion: 2
+        x: 3090
+        y: 6
+        width: 73
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6f271a81640e6f0800000000000000
+      internalID: -657448473994266935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: STARAPTOR_1_23
+      rect:
+        serializedVersion: 2
+        x: 3230
+        y: 5
+        width: 72
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97472f06a8383cdb0800000000000000
+      internalID: -4772826549727366023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      STARAPTOR_1_0: -2606519460400564836
+      STARAPTOR_1_1: 7109327071641474696
+      STARAPTOR_1_10: -8626702159998355710
+      STARAPTOR_1_11: -1924880306881638189
+      STARAPTOR_1_12: 5233342328645078581
+      STARAPTOR_1_13: 4263156576137885942
+      STARAPTOR_1_14: -1914077254846201036
+      STARAPTOR_1_15: 6833949525799279391
+      STARAPTOR_1_16: -8276435956560533938
+      STARAPTOR_1_17: 8436890300253455021
+      STARAPTOR_1_18: 5703884194825469102
+      STARAPTOR_1_19: 5929777345414698094
+      STARAPTOR_1_2: -495285440019909968
+      STARAPTOR_1_20: 7687098141395306820
+      STARAPTOR_1_21: 6217539958867542967
+      STARAPTOR_1_22: -657448473994266935
+      STARAPTOR_1_23: -4772826549727366023
+      STARAPTOR_1_3: -1650729426397152567
+      STARAPTOR_1_4: 2756522475043392346
+      STARAPTOR_1_5: -3014995515034641797
+      STARAPTOR_1_6: 3832502665843490175
+      STARAPTOR_1_7: 7762137223492182926
+      STARAPTOR_1_8: 1316994134299133233
+      STARAPTOR_1_9: -452398954865942358
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

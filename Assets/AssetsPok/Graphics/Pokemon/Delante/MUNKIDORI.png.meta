@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: efde4bce3537eb74185b86b6d383b62b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4500867465902964912
+    second: MUNKIDORI_0
+  - first:
+      213: -7596820561545414590
+    second: MUNKIDORI_1
+  - first:
+      213: 6421623107709026315
+    second: MUNKIDORI_2
+  - first:
+      213: -255528985032624408
+    second: MUNKIDORI_3
+  - first:
+      213: 2555892012101879416
+    second: MUNKIDORI_4
+  - first:
+      213: 1781176581023230444
+    second: MUNKIDORI_5
+  - first:
+      213: -4693161848687586044
+    second: MUNKIDORI_6
+  - first:
+      213: -4491705093054079261
+    second: MUNKIDORI_7
+  - first:
+      213: -5640380157776271391
+    second: MUNKIDORI_8
+  - first:
+      213: 3290336666202848287
+    second: MUNKIDORI_9
+  - first:
+      213: 216622724907960207
+    second: MUNKIDORI_10
+  - first:
+      213: 5268861134223565722
+    second: MUNKIDORI_11
+  - first:
+      213: -8231760998124863196
+    second: MUNKIDORI_12
+  - first:
+      213: -4975565519530157517
+    second: MUNKIDORI_13
+  - first:
+      213: -5425295637538798692
+    second: MUNKIDORI_14
+  - first:
+      213: -5633332619846466141
+    second: MUNKIDORI_15
+  - first:
+      213: -6825616046335934664
+    second: MUNKIDORI_16
+  - first:
+      213: 629550580583668376
+    second: MUNKIDORI_17
+  - first:
+      213: -5557442907261126162
+    second: MUNKIDORI_18
+  - first:
+      213: -3931594925314836828
+    second: MUNKIDORI_19
+  - first:
+      213: -8103312124184089784
+    second: MUNKIDORI_20
+  - first:
+      213: -7913589928194011395
+    second: MUNKIDORI_21
+  - first:
+      213: -5200730428806467240
+    second: MUNKIDORI_22
+  - first:
+      213: -8225291382547730376
+    second: MUNKIDORI_23
+  - first:
+      213: 5077166754587797306
+    second: MUNKIDORI_24
+  - first:
+      213: -6284901956953680233
+    second: MUNKIDORI_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MUNKIDORI_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 0
+        width: 35
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fbdb9e2e4b981c0800000000000000
+      internalID: -4500867465902964912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248b3bee2fba29690800000000000000
+      internalID: -7596820561545414590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 0
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00cf6871303e1950800000000000000
+      internalID: 6421623107709026315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_3
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e67051fdbd247cf0800000000000000
+      internalID: -255528985032624408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87647994e3a587320800000000000000
+      internalID: 2555892012101879416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 0
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce96222d9a208b810800000000000000
+      internalID: 1781176581023230444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_6
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 0
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4059f8ff92a8edeb0800000000000000
+      internalID: -4693161848687586044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 0
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eed2b414024aa1c0800000000000000
+      internalID: -4491705093054079261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_8
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 0
+        width: 35
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e76599612859b1b0800000000000000
+      internalID: -5640380157776271391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_9
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 0
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cb674d3cf99ad20800000000000000
+      internalID: 3290336666202848287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_10
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 0
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f878a687839910300800000000000000
+      internalID: 216622724907960207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_11
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 0
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93e1443941ce1940800000000000000
+      internalID: 5268861134223565722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_12
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 0
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4214ad66cf8e2cd80800000000000000
+      internalID: -8231760998124863196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_13
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 0
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a19bb858d33fab0800000000000000
+      internalID: -4975565519530157517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_14
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 0
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c930603bc5a75b4b0800000000000000
+      internalID: -5425295637538798692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_15
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 0
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a54e6434d162d1b0800000000000000
+      internalID: -5633332619846466141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_16
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 0
+        width: 35
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fb0f89e5a8641a0800000000000000
+      internalID: -6825616046335934664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_17
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 0
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a94d3eaec9cb800800000000000000
+      internalID: 629550580583668376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_18
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 0
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9bf25de1fffd2b0800000000000000
+      internalID: -5557442907261126162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_19
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 0
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a671e3fe3b2079c0800000000000000
+      internalID: -3931594925314836828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_20
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 0
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b24e56e804b8f80800000000000000
+      internalID: -8103312124184089784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_21
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 0
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe03e763e74d2290800000000000000
+      internalID: -7913589928194011395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_22
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 0
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851fc6aca3b43d7b0800000000000000
+      internalID: -5200730428806467240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_23
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 0
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83039292115e9dd80800000000000000
+      internalID: -8225291382547730376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_24
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 0
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37e0a86348b57640800000000000000
+      internalID: 5077166754587797306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MUNKIDORI_25
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 0
+        width: 35
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7965e9f08fa87c8a0800000000000000
+      internalID: -6284901956953680233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MUNKIDORI_0: -4500867465902964912
+      MUNKIDORI_1: -7596820561545414590
+      MUNKIDORI_10: 216622724907960207
+      MUNKIDORI_11: 5268861134223565722
+      MUNKIDORI_12: -8231760998124863196
+      MUNKIDORI_13: -4975565519530157517
+      MUNKIDORI_14: -5425295637538798692
+      MUNKIDORI_15: -5633332619846466141
+      MUNKIDORI_16: -6825616046335934664
+      MUNKIDORI_17: 629550580583668376
+      MUNKIDORI_18: -5557442907261126162
+      MUNKIDORI_19: -3931594925314836828
+      MUNKIDORI_2: 6421623107709026315
+      MUNKIDORI_20: -8103312124184089784
+      MUNKIDORI_21: -7913589928194011395
+      MUNKIDORI_22: -5200730428806467240
+      MUNKIDORI_23: -8225291382547730376
+      MUNKIDORI_24: 5077166754587797306
+      MUNKIDORI_25: -6284901956953680233
+      MUNKIDORI_3: -255528985032624408
+      MUNKIDORI_4: 2555892012101879416
+      MUNKIDORI_5: 1781176581023230444
+      MUNKIDORI_6: -4693161848687586044
+      MUNKIDORI_7: -4491705093054079261
+      MUNKIDORI_8: -5640380157776271391
+      MUNKIDORI_9: 3290336666202848287
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

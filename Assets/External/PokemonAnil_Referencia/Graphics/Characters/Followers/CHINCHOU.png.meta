@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 2ed6ed61421e712489f6c9bdfbe1f607
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3051605697758140864
+    second: CHINCHOU_0
+  - first:
+      213: -5977141623363566940
+    second: CHINCHOU_1
+  - first:
+      213: -5712488950330747595
+    second: CHINCHOU_2
+  - first:
+      213: -2042602759228267564
+    second: CHINCHOU_3
+  - first:
+      213: -1970379930887470892
+    second: CHINCHOU_4
+  - first:
+      213: 429794909261577416
+    second: CHINCHOU_5
+  - first:
+      213: 1132615779146409930
+    second: CHINCHOU_6
+  - first:
+      213: -1394791594562893256
+    second: CHINCHOU_7
+  - first:
+      213: 4727073894394760373
+    second: CHINCHOU_8
+  - first:
+      213: 1688830150107338188
+    second: CHINCHOU_9
+  - first:
+      213: 1938250678198260855
+    second: CHINCHOU_10
+  - first:
+      213: 7048146568385620189
+    second: CHINCHOU_11
+  - first:
+      213: -7497843555917896031
+    second: CHINCHOU_12
+  - first:
+      213: -7700023966709196587
+    second: CHINCHOU_13
+  - first:
+      213: -1167574357889459565
+    second: CHINCHOU_14
+  - first:
+      213: 629227107363212730
+    second: CHINCHOU_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CHINCHOU_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 197
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c99e69c63b795a20800000000000000
+      internalID: 3051605697758140864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 195
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2863f9c5dec0da0800000000000000
+      internalID: -5977141623363566940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 197
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5351134d09929b0b0800000000000000
+      internalID: -5712488950330747595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 195
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d367f6dc9737a3e0800000000000000
+      internalID: -2042602759228267564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 131
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0c4e274edc7a4e0800000000000000
+      internalID: -1970379930887470892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 129
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccbecc5130f6f500800000000000000
+      internalID: 429794909261577416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_6
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 131
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7260fdc0cd7bf00800000000000000
+      internalID: 1132615779146409930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_7
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 129
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ac0664f64b4ace0800000000000000
+      internalID: -1394791594562893256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 67
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc0c6e69a0f99140800000000000000
+      internalID: 4727073894394760373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_9
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 65
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc51e1fd21eef6710800000000000000
+      internalID: 1688830150107338188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_10
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 67
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774daa7f8bc06ea10800000000000000
+      internalID: 1938250678198260855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_11
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 65
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8638516fb00d160800000000000000
+      internalID: 7048146568385620189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6ef0cd20f42f790800000000000000
+      internalID: -7497843555917896031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_13
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8dd4eaff4042590800000000000000
+      internalID: -7700023966709196587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_14
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 3
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ad42dbe41fbcfe0800000000000000
+      internalID: -1167574357889459565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHINCHOU_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd4e6968b67bb800800000000000000
+      internalID: 629227107363212730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CHINCHOU_0: 3051605697758140864
+      CHINCHOU_1: -5977141623363566940
+      CHINCHOU_10: 1938250678198260855
+      CHINCHOU_11: 7048146568385620189
+      CHINCHOU_12: -7497843555917896031
+      CHINCHOU_13: -7700023966709196587
+      CHINCHOU_14: -1167574357889459565
+      CHINCHOU_15: 629227107363212730
+      CHINCHOU_2: -5712488950330747595
+      CHINCHOU_3: -2042602759228267564
+      CHINCHOU_4: -1970379930887470892
+      CHINCHOU_5: 429794909261577416
+      CHINCHOU_6: 1132615779146409930
+      CHINCHOU_7: -1394791594562893256
+      CHINCHOU_8: 4727073894394760373
+      CHINCHOU_9: 1688830150107338188
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

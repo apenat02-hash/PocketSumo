@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 90ff7dd7a30d5c644927e9092397ceb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1764352604164350149
+    second: DEWGONG_0
+  - first:
+      213: 5501938408082127299
+    second: DEWGONG_1
+  - first:
+      213: -4867020343160987451
+    second: DEWGONG_2
+  - first:
+      213: -2303299321352358827
+    second: DEWGONG_3
+  - first:
+      213: -1593390087508879923
+    second: DEWGONG_4
+  - first:
+      213: -5216250466638545097
+    second: DEWGONG_5
+  - first:
+      213: 6780137706100368858
+    second: DEWGONG_6
+  - first:
+      213: -7062900533457842922
+    second: DEWGONG_7
+  - first:
+      213: -3070617314419162078
+    second: DEWGONG_8
+  - first:
+      213: -6200628177560922842
+    second: DEWGONG_9
+  - first:
+      213: -2836819978547931761
+    second: DEWGONG_10
+  - first:
+      213: 331701631570228490
+    second: DEWGONG_11
+  - first:
+      213: 6779778654471442773
+    second: DEWGONG_12
+  - first:
+      213: -5038724119093216697
+    second: DEWGONG_13
+  - first:
+      213: 1857159505322352121
+    second: DEWGONG_14
+  - first:
+      213: 1155910725339227633
+    second: DEWGONG_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DEWGONG_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 195
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c060c5785d3c7810800000000000000
+      internalID: 1764352604164350149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 193
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c930d5e4dfca5c40800000000000000
+      internalID: 5501938408082127299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 195
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c02a43d8ced47cb0800000000000000
+      internalID: -4867020343160987451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 193
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554f46b78790900e0800000000000000
+      internalID: -2303299321352358827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 129
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc59765582423e9e0800000000000000
+      internalID: -1593390087508879923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 127
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f3b8466d72c97b0800000000000000
+      internalID: -5216250466638545097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_6
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 129
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5285c2253e71e50800000000000000
+      internalID: 6780137706100368858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_7
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 127
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d045bb2698bfd90800000000000000
+      internalID: -7062900533457842922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 65
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224c1e442d9f265d0800000000000000
+      internalID: -3070617314419162078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_9
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 63
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625143c5681f2f9a0800000000000000
+      internalID: -6200628177560922842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_10
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 65
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f855be6724791a8d0800000000000000
+      internalID: -2836819978547931761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_11
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 63
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05392160e07a9400800000000000000
+      internalID: 331701631570228490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 3
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551db83f3cc961e50800000000000000
+      internalID: 6779778654471442773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_13
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a71482c1bd21ab0800000000000000
+      internalID: -5038724119093216697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_14
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 3
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd9afdfab4f5c910800000000000000
+      internalID: 1857159505322352121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEWGONG_15
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 1
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5a8ef2eae9a0010800000000000000
+      internalID: 1155910725339227633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DEWGONG_0: 1764352604164350149
+      DEWGONG_1: 5501938408082127299
+      DEWGONG_10: -2836819978547931761
+      DEWGONG_11: 331701631570228490
+      DEWGONG_12: 6779778654471442773
+      DEWGONG_13: -5038724119093216697
+      DEWGONG_14: 1857159505322352121
+      DEWGONG_15: 1155910725339227633
+      DEWGONG_2: -4867020343160987451
+      DEWGONG_3: -2303299321352358827
+      DEWGONG_4: -1593390087508879923
+      DEWGONG_5: -5216250466638545097
+      DEWGONG_6: 6780137706100368858
+      DEWGONG_7: -7062900533457842922
+      DEWGONG_8: -3070617314419162078
+      DEWGONG_9: -6200628177560922842
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

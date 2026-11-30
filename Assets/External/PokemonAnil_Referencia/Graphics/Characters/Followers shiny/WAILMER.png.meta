@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: fb1c7148b3ed1804db1d326e0748ab97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6902207800387923171
+    second: WAILMER_0
+  - first:
+      213: -5623346762697870690
+    second: WAILMER_1
+  - first:
+      213: -542312251819199586
+    second: WAILMER_2
+  - first:
+      213: 7376680990531013150
+    second: WAILMER_3
+  - first:
+      213: -1537961231842244384
+    second: WAILMER_4
+  - first:
+      213: 2741838484101351631
+    second: WAILMER_5
+  - first:
+      213: -5287924525732999133
+    second: WAILMER_6
+  - first:
+      213: -6853588602752895589
+    second: WAILMER_7
+  - first:
+      213: -2822394386243849272
+    second: WAILMER_8
+  - first:
+      213: 2987055921321276487
+    second: WAILMER_9
+  - first:
+      213: 6298149721130331944
+    second: WAILMER_10
+  - first:
+      213: 8312782405004647972
+    second: WAILMER_11
+  - first:
+      213: 391066815131774773
+    second: WAILMER_12
+  - first:
+      213: -3041680396600925172
+    second: WAILMER_13
+  - first:
+      213: -8098438625560651939
+    second: WAILMER_14
+  - first:
+      213: -3118455004564551973
+    second: WAILMER_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WAILMER_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 197
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec6d0ccc6199cf50800000000000000
+      internalID: 6902207800387923171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_1
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 195
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92fc80c9ebd5f1b0800000000000000
+      internalID: -5623346762697870690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 197
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9379f851e15978f0800000000000000
+      internalID: -542312251819199586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 195
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a4afd074c3f5660800000000000000
+      internalID: 7376680990531013150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 133
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e888b9786018aae0800000000000000
+      internalID: -1537961231842244384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 131
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc84b5c0397fc0620800000000000000
+      internalID: 2741838484101351631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 133
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320db9419a48d96b0800000000000000
+      internalID: -5287924525732999133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_7
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 131
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b957f384a7923e0a0800000000000000
+      internalID: -6853588602752895589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 69
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3f0e76247d4d8d0800000000000000
+      internalID: -2822394386243849272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_9
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 67
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744f49ac887247920800000000000000
+      internalID: 2987055921321276487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 69
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fe2366dc5876750800000000000000
+      internalID: 6298149721130331944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_11
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 67
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e5b69ed8fec5370800000000000000
+      internalID: 8312782405004647972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_12
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 5
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f6f5742395d6500800000000000000
+      internalID: 391066815131774773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_13
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 3
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0425587bc7c9c5d0800000000000000
+      internalID: -3041680396600925172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_14
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 5
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5797283af09c9f80800000000000000
+      internalID: -8098438625560651939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WAILMER_15
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 3
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd604e412b509b4d0800000000000000
+      internalID: -3118455004564551973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WAILMER_0: 6902207800387923171
+      WAILMER_1: -5623346762697870690
+      WAILMER_10: 6298149721130331944
+      WAILMER_11: 8312782405004647972
+      WAILMER_12: 391066815131774773
+      WAILMER_13: -3041680396600925172
+      WAILMER_14: -8098438625560651939
+      WAILMER_15: -3118455004564551973
+      WAILMER_2: -542312251819199586
+      WAILMER_3: 7376680990531013150
+      WAILMER_4: -1537961231842244384
+      WAILMER_5: 2741838484101351631
+      WAILMER_6: -5287924525732999133
+      WAILMER_7: -6853588602752895589
+      WAILMER_8: -2822394386243849272
+      WAILMER_9: 2987055921321276487
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

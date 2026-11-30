@@ -1,0 +1,847 @@
+fileFormatVersion: 2
+guid: 291a46ce93e95634a860b816e575ff3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1613638831658835987
+    second: MAUSHOLD_0
+  - first:
+      213: -4588605511341111302
+    second: MAUSHOLD_1
+  - first:
+      213: 4026083993348450889
+    second: MAUSHOLD_2
+  - first:
+      213: -1204410831235412062
+    second: MAUSHOLD_3
+  - first:
+      213: -5070249315477366550
+    second: MAUSHOLD_4
+  - first:
+      213: 6748272823849610918
+    second: MAUSHOLD_5
+  - first:
+      213: -8379039377303721729
+    second: MAUSHOLD_6
+  - first:
+      213: 2954056698228975655
+    second: MAUSHOLD_7
+  - first:
+      213: -593727375903147542
+    second: MAUSHOLD_8
+  - first:
+      213: -8033407841580856894
+    second: MAUSHOLD_9
+  - first:
+      213: 185538803643184985
+    second: MAUSHOLD_10
+  - first:
+      213: 1180952676511236946
+    second: MAUSHOLD_11
+  - first:
+      213: 1367831529020685151
+    second: MAUSHOLD_12
+  - first:
+      213: -4182776106754831402
+    second: MAUSHOLD_13
+  - first:
+      213: 6291689074229309881
+    second: MAUSHOLD_14
+  - first:
+      213: 628425422649054960
+    second: MAUSHOLD_15
+  - first:
+      213: -2138809265430382538
+    second: MAUSHOLD_16
+  - first:
+      213: -6188551002220533143
+    second: MAUSHOLD_17
+  - first:
+      213: -2760664699882062249
+    second: MAUSHOLD_18
+  - first:
+      213: -189642730031263821
+    second: MAUSHOLD_19
+  - first:
+      213: 2416526107413024768
+    second: MAUSHOLD_20
+  - first:
+      213: -3468164330629348886
+    second: MAUSHOLD_21
+  - first:
+      213: 1918535568301154614
+    second: MAUSHOLD_22
+  - first:
+      213: 1672708426998704855
+    second: MAUSHOLD_23
+  - first:
+      213: -2917927796494194770
+    second: MAUSHOLD_24
+  - first:
+      213: 2507619392599838757
+    second: MAUSHOLD_25
+  - first:
+      213: 2053686024779335402
+    second: MAUSHOLD_26
+  - first:
+      213: -2110738229393163010
+    second: MAUSHOLD_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MAUSHOLD_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 195
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defd23338043b99e0800000000000000
+      internalID: -1613638831658835987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 195
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af70d12599ff150c0800000000000000
+      internalID: -4588605511341111302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_2
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 197
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94aab639f068fd730800000000000000
+      internalID: 4026083993348450889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 197
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af8490fab2194fe0800000000000000
+      internalID: -1204410831235412062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_4
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 195
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8dd446c1bd2a9b0800000000000000
+      internalID: -5070249315477366550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 195
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae6af0216ea6ad50800000000000000
+      internalID: 6748272823849610918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_6
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 197
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff82dc4941ca7bb80800000000000000
+      internalID: -8379039377303721729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_7
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 197
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7282d407aeaeef820800000000000000
+      internalID: 2954056698228975655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 131
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae93ed9e818a2c7f0800000000000000
+      internalID: -593727375903147542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_9
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 133
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c94cb2812a938090800000000000000
+      internalID: -8033407841580856894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 131
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957f3331f8a239200800000000000000
+      internalID: 185538803643184985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_11
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 133
+        width: 20
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253cffbc336936010800000000000000
+      internalID: 1180952676511236946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_12
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 133
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b7bdf47838bf210800000000000000
+      internalID: 1367831529020685151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_13
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 135
+        width: 20
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db03edca4bc3f5c0800000000000000
+      internalID: -4182776106754831402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_14
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 67
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1f4a2d0e1905750800000000000000
+      internalID: 6291689074229309881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_15
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 69
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f652d4a79d98b800800000000000000
+      internalID: 628425422649054960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_16
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 69
+        width: 20
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63835b31e4c6152e0800000000000000
+      internalID: -2138809265430382538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_17
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 67
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ae14ed6a9dd1aa0800000000000000
+      internalID: -6188551002220533143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_18
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 71
+        width: 20
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75eb193051620b9d0800000000000000
+      internalID: -2760664699882062249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_19
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 69
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf404a11f04e5df0800000000000000
+      internalID: -189642730031263821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0009fcef0b9398120800000000000000
+      internalID: 2416526107413024768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 3
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1482a9aea9edfc0800000000000000
+      internalID: -3468164330629348886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_22
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 5
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631ea8d3fe100aa10800000000000000
+      internalID: 1918535568301154614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_23
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 5
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da6f04b377a63710800000000000000
+      internalID: 1672708426998704855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_24
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 3
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7a9b101207187d0800000000000000
+      internalID: -2917927796494194770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_25
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 3
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5205bc73d8adcc220800000000000000
+      internalID: 2507619392599838757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_26
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 5
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae608230f88208c10800000000000000
+      internalID: 2053686024779335402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAUSHOLD_27
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 5
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcfe2773c625b2e0800000000000000
+      internalID: -2110738229393163010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MAUSHOLD_0: -1613638831658835987
+      MAUSHOLD_1: -4588605511341111302
+      MAUSHOLD_10: 185538803643184985
+      MAUSHOLD_11: 1180952676511236946
+      MAUSHOLD_12: 1367831529020685151
+      MAUSHOLD_13: -4182776106754831402
+      MAUSHOLD_14: 6291689074229309881
+      MAUSHOLD_15: 628425422649054960
+      MAUSHOLD_16: -2138809265430382538
+      MAUSHOLD_17: -6188551002220533143
+      MAUSHOLD_18: -2760664699882062249
+      MAUSHOLD_19: -189642730031263821
+      MAUSHOLD_2: 4026083993348450889
+      MAUSHOLD_20: 2416526107413024768
+      MAUSHOLD_21: -3468164330629348886
+      MAUSHOLD_22: 1918535568301154614
+      MAUSHOLD_23: 1672708426998704855
+      MAUSHOLD_24: -2917927796494194770
+      MAUSHOLD_25: 2507619392599838757
+      MAUSHOLD_26: 2053686024779335402
+      MAUSHOLD_27: -2110738229393163010
+      MAUSHOLD_3: -1204410831235412062
+      MAUSHOLD_4: -5070249315477366550
+      MAUSHOLD_5: 6748272823849610918
+      MAUSHOLD_6: -8379039377303721729
+      MAUSHOLD_7: 2954056698228975655
+      MAUSHOLD_8: -593727375903147542
+      MAUSHOLD_9: -8033407841580856894
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

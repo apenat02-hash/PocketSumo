@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: e36c628d5c204e449bfe7dbe0fa1b486
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3716485941614879580
+    second: CHESNAUGHT_0
+  - first:
+      213: -7360692423125738216
+    second: CHESNAUGHT_1
+  - first:
+      213: 8882162342145343079
+    second: CHESNAUGHT_2
+  - first:
+      213: 371962641548642899
+    second: CHESNAUGHT_3
+  - first:
+      213: 5712989752765561484
+    second: CHESNAUGHT_4
+  - first:
+      213: -2221084491681747242
+    second: CHESNAUGHT_5
+  - first:
+      213: -6179830200640023013
+    second: CHESNAUGHT_6
+  - first:
+      213: 6397393963875894249
+    second: CHESNAUGHT_7
+  - first:
+      213: -6270274427558358655
+    second: CHESNAUGHT_8
+  - first:
+      213: 1220268127607684757
+    second: CHESNAUGHT_9
+  - first:
+      213: -302185367021980009
+    second: CHESNAUGHT_10
+  - first:
+      213: -4879825642246451934
+    second: CHESNAUGHT_11
+  - first:
+      213: -2277944421221544764
+    second: CHESNAUGHT_12
+  - first:
+      213: 8182848126285019963
+    second: CHESNAUGHT_13
+  - first:
+      213: -2389440066947987609
+    second: CHESNAUGHT_14
+  - first:
+      213: -7586723218049148752
+    second: CHESNAUGHT_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CHESNAUGHT_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 193
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acdf451ab36c6cc0800000000000000
+      internalID: -3716485941614879580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_1
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 191
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d5ea26d3199d990800000000000000
+      internalID: -7360692423125738216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 193
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ebce82797c34b70800000000000000
+      internalID: 8882162342145343079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 191
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a093f3d0a792500800000000000000
+      internalID: 371962641548642899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 129
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ab90359ed984f40800000000000000
+      internalID: 5712989752765561484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_5
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 127
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de2e213c6f1d21e0800000000000000
+      internalID: -2221084491681747242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_6
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 129
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16de96bc25dc3aa0800000000000000
+      internalID: -6179830200640023013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_7
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 127
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e30d015aeb18c850800000000000000
+      internalID: 6397393963875894249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 65
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1811b2521a28bf8a0800000000000000
+      internalID: -6270274427558358655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_9
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 63
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e79c495634fe010800000000000000
+      internalID: 1220268127607684757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 65
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796755e720c6ecbf0800000000000000
+      internalID: -302185367021980009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_11
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 63
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22dce0cce60674cb0800000000000000
+      internalID: -4879825642246451934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccc1033e9d1360e0800000000000000
+      internalID: -2277944421221544764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_13
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 60
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b703a24015f8170800000000000000
+      internalID: 8182848126285019963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_14
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767ca7d3be007ded0800000000000000
+      internalID: -2389440066947987609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHESNAUGHT_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 0
+        width: 60
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8d8faed6b86b690800000000000000
+      internalID: -7586723218049148752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CHESNAUGHT_0: -3716485941614879580
+      CHESNAUGHT_1: -7360692423125738216
+      CHESNAUGHT_10: -302185367021980009
+      CHESNAUGHT_11: -4879825642246451934
+      CHESNAUGHT_12: -2277944421221544764
+      CHESNAUGHT_13: 8182848126285019963
+      CHESNAUGHT_14: -2389440066947987609
+      CHESNAUGHT_15: -7586723218049148752
+      CHESNAUGHT_2: 8882162342145343079
+      CHESNAUGHT_3: 371962641548642899
+      CHESNAUGHT_4: 5712989752765561484
+      CHESNAUGHT_5: -2221084491681747242
+      CHESNAUGHT_6: -6179830200640023013
+      CHESNAUGHT_7: 6397393963875894249
+      CHESNAUGHT_8: -6270274427558358655
+      CHESNAUGHT_9: 1220268127607684757
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

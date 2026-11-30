@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: b9519b23aa2618840a30067ce9a8d759
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3129209993514328063
+    second: MACHAMP_0
+  - first:
+      213: 5629534559229510147
+    second: MACHAMP_1
+  - first:
+      213: -3641174711030251247
+    second: MACHAMP_2
+  - first:
+      213: -8407344458788826355
+    second: MACHAMP_3
+  - first:
+      213: -1794030320387587078
+    second: MACHAMP_4
+  - first:
+      213: -3678797995670622791
+    second: MACHAMP_5
+  - first:
+      213: -7502221440089758175
+    second: MACHAMP_6
+  - first:
+      213: 79898352387848043
+    second: MACHAMP_7
+  - first:
+      213: -2966848281135351208
+    second: MACHAMP_8
+  - first:
+      213: -4785532235279371630
+    second: MACHAMP_9
+  - first:
+      213: 8923315151414555350
+    second: MACHAMP_10
+  - first:
+      213: -4089169514986291127
+    second: MACHAMP_11
+  - first:
+      213: -931644165535013831
+    second: MACHAMP_12
+  - first:
+      213: -1632425772290048315
+    second: MACHAMP_13
+  - first:
+      213: 5143481226966055284
+    second: MACHAMP_14
+  - first:
+      213: -7909150550649014486
+    second: MACHAMP_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MACHAMP_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 195
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff160be8ef2d6b20800000000000000
+      internalID: 3129209993514328063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 193
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30209a5eadf102e40800000000000000
+      internalID: 5629534559229510147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 195
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11108ef54e2f77dc0800000000000000
+      internalID: -3641174711030251247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 193
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d031b8d32cc135b80800000000000000
+      internalID: -8407344458788826355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 131
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af38405cde25a17e0800000000000000
+      internalID: -1794030320387587078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 129
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd22abc6b842fcc0800000000000000
+      internalID: -3678797995670622791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 131
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12661254951c2e790800000000000000
+      internalID: -7502221440089758175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_7
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 129
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b677730d02bdb1100800000000000000
+      internalID: 79898352387848043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 67
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85af2741533a3d6d0800000000000000
+      internalID: -2966848281135351208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_9
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 65
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292fdfe69cf569db0800000000000000
+      internalID: -4785532235279371630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 67
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2fcea3adbf5db70800000000000000
+      internalID: 8923315151414555350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_11
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 65
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940c2e0ddf95047c0800000000000000
+      internalID: -4089169514986291127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 3
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934683841922213f0800000000000000
+      internalID: -931644165535013831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_13
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce7578b8657859e0800000000000000
+      internalID: -1632425772290048315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_14
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 3
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479b332bce0516740800000000000000
+      internalID: 5143481226966055284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MACHAMP_15
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 1
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27fa798a7d0d3290800000000000000
+      internalID: -7909150550649014486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MACHAMP_0: 3129209993514328063
+      MACHAMP_1: 5629534559229510147
+      MACHAMP_10: 8923315151414555350
+      MACHAMP_11: -4089169514986291127
+      MACHAMP_12: -931644165535013831
+      MACHAMP_13: -1632425772290048315
+      MACHAMP_14: 5143481226966055284
+      MACHAMP_15: -7909150550649014486
+      MACHAMP_2: -3641174711030251247
+      MACHAMP_3: -8407344458788826355
+      MACHAMP_4: -1794030320387587078
+      MACHAMP_5: -3678797995670622791
+      MACHAMP_6: -7502221440089758175
+      MACHAMP_7: 79898352387848043
+      MACHAMP_8: -2966848281135351208
+      MACHAMP_9: -4785532235279371630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

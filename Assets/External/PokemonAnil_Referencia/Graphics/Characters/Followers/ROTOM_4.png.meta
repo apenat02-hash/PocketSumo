@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 8c995c11c71ab454bb30277f30423529
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4610068136028938138
+    second: ROTOM_4_0
+  - first:
+      213: 7318522328496622127
+    second: ROTOM_4_1
+  - first:
+      213: 7380379926009125180
+    second: ROTOM_4_2
+  - first:
+      213: -5733164952839448443
+    second: ROTOM_4_3
+  - first:
+      213: 7147861884549519465
+    second: ROTOM_4_4
+  - first:
+      213: 6083251007878113764
+    second: ROTOM_4_5
+  - first:
+      213: -757334406971043188
+    second: ROTOM_4_6
+  - first:
+      213: -315286494599877712
+    second: ROTOM_4_7
+  - first:
+      213: -7575718891653458596
+    second: ROTOM_4_8
+  - first:
+      213: 8366330436092306647
+    second: ROTOM_4_9
+  - first:
+      213: 1845047321651094731
+    second: ROTOM_4_10
+  - first:
+      213: 1677540018248553671
+    second: ROTOM_4_11
+  - first:
+      213: -3689542637337831434
+    second: ROTOM_4_12
+  - first:
+      213: -43906263154036576
+    second: ROTOM_4_13
+  - first:
+      213: 6704364534136488753
+    second: ROTOM_4_14
+  - first:
+      213: -5381171391175405084
+    second: ROTOM_4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ROTOM_4_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 195
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660e5a9947fb500c0800000000000000
+      internalID: -4610068136028938138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 193
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a4ec6584d909560800000000000000
+      internalID: 7318522328496622127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_2
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 195
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39923590706c6660800000000000000
+      internalID: 7380379926009125180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_3
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 193
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588194bd9d4bf60b0800000000000000
+      internalID: -5733164952839448443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_4
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 131
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968d024538e423360800000000000000
+      internalID: 7147861884549519465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_5
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 129
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9ac1caf8c0c6450800000000000000
+      internalID: 6083251007878113764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_6
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 131
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c825f409e586d75f0800000000000000
+      internalID: -757334406971043188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_7
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 129
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb65e68a90ef9bf0800000000000000
+      internalID: -315286494599877712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 67
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5597c05ec3add690800000000000000
+      internalID: -7575718891653458596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_9
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 65
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d422d4743d2b1470800000000000000
+      internalID: 8366330436092306647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_10
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 67
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4acc873ccea9910800000000000000
+      internalID: 1845047321651094731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_11
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 65
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4153432c1d74710800000000000000
+      internalID: 1677540018248553671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f712d5f48c1cccc0800000000000000
+      internalID: -3689542637337831434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_13
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0f94d7c73046ff0800000000000000
+      internalID: -43906263154036576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_14
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 3
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133cee5c500ba0d50800000000000000
+      internalID: 6704364534136488753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROTOM_4_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1de71612d3255b0800000000000000
+      internalID: -5381171391175405084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ROTOM_4_0: -4610068136028938138
+      ROTOM_4_1: 7318522328496622127
+      ROTOM_4_10: 1845047321651094731
+      ROTOM_4_11: 1677540018248553671
+      ROTOM_4_12: -3689542637337831434
+      ROTOM_4_13: -43906263154036576
+      ROTOM_4_14: 6704364534136488753
+      ROTOM_4_15: -5381171391175405084
+      ROTOM_4_2: 7380379926009125180
+      ROTOM_4_3: -5733164952839448443
+      ROTOM_4_4: 7147861884549519465
+      ROTOM_4_5: 6083251007878113764
+      ROTOM_4_6: -757334406971043188
+      ROTOM_4_7: -315286494599877712
+      ROTOM_4_8: -7575718891653458596
+      ROTOM_4_9: 8366330436092306647
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
