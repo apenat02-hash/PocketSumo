@@ -11,10 +11,10 @@ Sprite:
   m_Rect:
     serializedVersion: 2
     x: 0
-    y: 0
-    width: 304
-    height: 184
-  m_Offset: {x: 0, y: -92}
+    y: 138
+    width: 76
+    height: 46
+  m_Offset: {x: 0, y: -23}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 32
   m_Pivot: {x: 0.5, y: 0}
@@ -102,7 +102,7 @@ Sprite:
         format: 0
         dimension: 0
       m_DataSize: 80
-      _typelessdata: 000098c00000b84000000000000098400000b84000000000000098c000000000000000000000984000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      _typelessdata: 000098bf0000b83f000000000000983f0000b83f00000000000098bf00000000000000000000983f00000000000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     m_BlendShapes:
       vertices: []
@@ -112,13 +112,13 @@ Sprite:
     textureRect:
       serializedVersion: 2
       x: 0
-      y: 0
-      width: 304
-      height: 184
+      y: 138
+      width: 76
+      height: 46
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
     settingsRaw: 3072
-    uvTransform: {x: 32, y: 152, z: 32, w: 0}
+    uvTransform: {x: 32, y: 38, z: 32, w: 138}
     downscaleMultiplier: 1
   m_AtlasRD:
     serializedVersion: 4
@@ -198,7 +198,7 @@ Sprite:
         format: 0
         dimension: 0
       m_DataSize: 80
-      _typelessdata: 000098c00000b84000000000000098400000b84000000000000098c000000000000000000000984000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      _typelessdata: 000098bf0000b83f000000000000983f0000b83f00000000000098bf00000000000000000000983f00000000000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     m_BlendShapes:
       vertices: []
@@ -208,13 +208,13 @@ Sprite:
     textureRect:
       serializedVersion: 2
       x: 0
-      y: 0
-      width: 304
-      height: 184
+      y: 138
+      width: 76
+      height: 46
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
     settingsRaw: 3072
-    uvTransform: {x: 32, y: 152, z: 32, w: 0}
+    uvTransform: {x: 32, y: 38, z: 32, w: 138}
     downscaleMultiplier: 1
   m_PhysicsShape: []
   m_Bones: []

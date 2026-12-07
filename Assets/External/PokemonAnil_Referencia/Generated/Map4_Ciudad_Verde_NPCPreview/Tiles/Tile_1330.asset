@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: Tile_1330
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 3586120867573619017}
+  m_Sprite: {fileID: 7258491689137526669}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
@@ -34,7 +34,7 @@ MonoBehaviour:
   m_InstancedGameObject: {fileID: 0}
   m_Flags: 1
   m_ColliderType: 0
---- !u!213 &3586120867573619017
+--- !u!213 &7258491689137526669
 Sprite:
   serializedVersion: 2
   m_ObjectHideFlags: 0
@@ -45,7 +45,7 @@ Sprite:
   m_Rect:
     serializedVersion: 2
     x: 64
-    y: 4384
+    y: 3178
     width: 32
     height: 32
   m_Offset: {x: 0, y: 0}
@@ -60,7 +60,7 @@ Sprite:
   m_SpriteAtlas: {fileID: 0}
   m_RD:
     serializedVersion: 4
-    texture: {fileID: 2800000, guid: 3cb998975f3c33b4199311bddd66fb6b, type: 3}
+    texture: {fileID: 2800000, guid: a71b351536852c24395754df2c12b194, type: 3}
     alphaTexture: {fileID: 0}
     secondaryTextures: []
     m_SubMeshes:
@@ -146,17 +146,17 @@ Sprite:
     textureRect:
       serializedVersion: 2
       x: 64
-      y: 4384
+      y: 3178
       width: 32
       height: 32
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
     settingsRaw: 3072
-    uvTransform: {x: 32, y: 80, z: 32, w: 4400}
+    uvTransform: {x: 32, y: 80, z: 32, w: 3194}
     downscaleMultiplier: 1
   m_AtlasRD:
     serializedVersion: 4
-    texture: {fileID: 2800000, guid: 3cb998975f3c33b4199311bddd66fb6b, type: 3}
+    texture: {fileID: 2800000, guid: a71b351536852c24395754df2c12b194, type: 3}
     alphaTexture: {fileID: 0}
     secondaryTextures: []
     m_SubMeshes:
@@ -242,13 +242,13 @@ Sprite:
     textureRect:
       serializedVersion: 2
       x: 64
-      y: 4384
+      y: 3178
       width: 32
       height: 32
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
     settingsRaw: 3072
-    uvTransform: {x: 32, y: 80, z: 32, w: 4400}
+    uvTransform: {x: 32, y: 80, z: 32, w: 3194}
     downscaleMultiplier: 1
   m_PhysicsShape: []
   m_Bones: []
