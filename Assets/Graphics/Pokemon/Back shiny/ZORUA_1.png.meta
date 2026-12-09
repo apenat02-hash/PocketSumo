@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: f26102d18211ec24abcf981a2e9185c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7136988454175454078
+    second: ZORUA_1_0
+  - first:
+      213: -5216773744203761241
+    second: ZORUA_1_1
+  - first:
+      213: -3942592108720947955
+    second: ZORUA_1_2
+  - first:
+      213: 798265127067961070
+    second: ZORUA_1_3
+  - first:
+      213: 2468650134162243683
+    second: ZORUA_1_4
+  - first:
+      213: -5295600989918449840
+    second: ZORUA_1_5
+  - first:
+      213: 3619752834682627652
+    second: ZORUA_1_6
+  - first:
+      213: -7373117323697471772
+    second: ZORUA_1_7
+  - first:
+      213: -6845629168197325639
+    second: ZORUA_1_8
+  - first:
+      213: -1386231324539170866
+    second: ZORUA_1_9
+  - first:
+      213: -3690887627580860181
+    second: ZORUA_1_10
+  - first:
+      213: -7712576358154089749
+    second: ZORUA_1_11
+  - first:
+      213: -56126308732909080
+    second: ZORUA_1_12
+  - first:
+      213: -3411060041279493870
+    second: ZORUA_1_13
+  - first:
+      213: 5440978500992550983
+    second: ZORUA_1_14
+  - first:
+      213: 538414645059236688
+    second: ZORUA_1_15
+  - first:
+      213: -1959731404973012371
+    second: ZORUA_1_16
+  - first:
+      213: -3420623144812884440
+    second: ZORUA_1_17
+  - first:
+      213: 637783203294854572
+    second: ZORUA_1_18
+  - first:
+      213: 4651521099037400469
+    second: ZORUA_1_19
+  - first:
+      213: -5910740655968690166
+    second: ZORUA_1_20
+  - first:
+      213: -2164179374191297264
+    second: ZORUA_1_21
+  - first:
+      213: -8918272169499694047
+    second: ZORUA_1_22
+  - first:
+      213: 6499422694733900072
+    second: ZORUA_1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ZORUA_1_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 11
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ccec670d254fc90800000000000000
+      internalID: -7136988454175454078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 11
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a976275beb4a97b0800000000000000
+      internalID: -5216773744203761241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 11
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dfd69ad591949c0800000000000000
+      internalID: -3942592108720947955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_3
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 11
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6c77757e1041b00800000000000000
+      internalID: 798265127067961070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_4
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 11
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3600671b738624220800000000000000
+      internalID: 2468650134162243683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_5
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 11
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f24bbf4fe3286b0800000000000000
+      internalID: -5295600989918449840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 11
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446a8fd5602fb3230800000000000000
+      internalID: 3619752834682627652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_7
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 11
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eebbb9cbdc6da990800000000000000
+      internalID: -7373117323697471772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_8
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 11
+        width: 44
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcab8d8a807ff0a0800000000000000
+      internalID: -6845629168197325639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_9
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 11
+        width: 44
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfc25474fd13cce0800000000000000
+      internalID: -1386231324539170866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_10
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 11
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be89824024557ccc0800000000000000
+      internalID: -3690887627580860181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_11
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 11
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea462d4aac67f490800000000000000
+      internalID: -7712576358154089749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_12
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 11
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9cb696b69983ff0800000000000000
+      internalID: -56126308732909080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_13
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 11
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219a10c07fa79a0d0800000000000000
+      internalID: -3411060041279493870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_14
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 11
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748c23e7e1d328b40800000000000000
+      internalID: 5440978500992550983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_15
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 11
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053bf9c5445d87700800000000000000
+      internalID: 538414645059236688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_16
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 11
+        width: 44
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a08679ba2adc4e0800000000000000
+      internalID: -1959731404973012371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_17
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 11
+        width: 44
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ec2fe7f518780d0800000000000000
+      internalID: -3420623144812884440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_18
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 11
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadb91cb17cd9d800800000000000000
+      internalID: 637783203294854572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_19
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 11
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ddb557bc58d8040800000000000000
+      internalID: 4651521099037400469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_20
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 11
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00e68990b4d8fda0800000000000000
+      internalID: -5910740655968690166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_21
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 11
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01db913535a47f1e0800000000000000
+      internalID: -2164179374191297264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_22
+      rect:
+        serializedVersion: 2
+        x: 2134
+        y: 11
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ce7be76beeb3480800000000000000
+      internalID: -8918272169499694047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZORUA_1_23
+      rect:
+        serializedVersion: 2
+        x: 2230
+        y: 11
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829e9b46186923a50800000000000000
+      internalID: 6499422694733900072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ZORUA_1_0: -7136988454175454078
+      ZORUA_1_1: -5216773744203761241
+      ZORUA_1_10: -3690887627580860181
+      ZORUA_1_11: -7712576358154089749
+      ZORUA_1_12: -56126308732909080
+      ZORUA_1_13: -3411060041279493870
+      ZORUA_1_14: 5440978500992550983
+      ZORUA_1_15: 538414645059236688
+      ZORUA_1_16: -1959731404973012371
+      ZORUA_1_17: -3420623144812884440
+      ZORUA_1_18: 637783203294854572
+      ZORUA_1_19: 4651521099037400469
+      ZORUA_1_2: -3942592108720947955
+      ZORUA_1_20: -5910740655968690166
+      ZORUA_1_21: -2164179374191297264
+      ZORUA_1_22: -8918272169499694047
+      ZORUA_1_23: 6499422694733900072
+      ZORUA_1_3: 798265127067961070
+      ZORUA_1_4: 2468650134162243683
+      ZORUA_1_5: -5295600989918449840
+      ZORUA_1_6: 3619752834682627652
+      ZORUA_1_7: -7373117323697471772
+      ZORUA_1_8: -6845629168197325639
+      ZORUA_1_9: -1386231324539170866
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

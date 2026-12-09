@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 5ab41112baca9944eb257b4228c26037
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1887590662520189521
+    second: PUPITAR_0
+  - first:
+      213: 1457088073288568418
+    second: PUPITAR_1
+  - first:
+      213: 9123137228191940899
+    second: PUPITAR_2
+  - first:
+      213: 1353714641787562515
+    second: PUPITAR_3
+  - first:
+      213: -4652033542311468164
+    second: PUPITAR_4
+  - first:
+      213: -8538676267374671839
+    second: PUPITAR_5
+  - first:
+      213: -5807079696718808611
+    second: PUPITAR_6
+  - first:
+      213: -1408719947121477540
+    second: PUPITAR_7
+  - first:
+      213: 1636392179127514342
+    second: PUPITAR_8
+  - first:
+      213: -1314798583543191757
+    second: PUPITAR_9
+  - first:
+      213: 484072113463337436
+    second: PUPITAR_10
+  - first:
+      213: 1545963441797911476
+    second: PUPITAR_11
+  - first:
+      213: -9199989005070754336
+    second: PUPITAR_12
+  - first:
+      213: 3900723504114387222
+    second: PUPITAR_13
+  - first:
+      213: -5750018608056536673
+    second: PUPITAR_14
+  - first:
+      213: 3460494775329830180
+    second: PUPITAR_15
+  - first:
+      213: 6402455710849236953
+    second: PUPITAR_16
+  - first:
+      213: 7118079438328444552
+    second: PUPITAR_17
+  - first:
+      213: -2736060295672593832
+    second: PUPITAR_18
+  - first:
+      213: -457944003024830151
+    second: PUPITAR_19
+  - first:
+      213: -3842628244936801396
+    second: PUPITAR_20
+  - first:
+      213: -1332949465998811982
+    second: PUPITAR_21
+  - first:
+      213: 8467236840070657381
+    second: PUPITAR_22
+  - first:
+      213: 5242100428213887758
+    second: PUPITAR_23
+  - first:
+      213: -8614382168326893973
+    second: PUPITAR_24
+  - first:
+      213: 3495628219456999668
+    second: PUPITAR_25
+  - first:
+      213: 8677663319847811380
+    second: PUPITAR_26
+  - first:
+      213: -8138722066200409523
+    second: PUPITAR_27
+  - first:
+      213: 1203798271027031304
+    second: PUPITAR_28
+  - first:
+      213: -8369619903642970774
+    second: PUPITAR_29
+  - first:
+      213: 198997670972726197
+    second: PUPITAR_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PUPITAR_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadc3271b4eedc5e0800000000000000
+      internalID: -1887590662520189521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ec2d6f1ed983410800000000000000
+      internalID: 1457088073288568418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 0
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321c58bf8f4eb9e70800000000000000
+      internalID: 9123137228191940899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_3
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 0
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a2efe5b4c59c210800000000000000
+      internalID: 1353714641787562515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_4
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 0
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73a25b0428a07fb0800000000000000
+      internalID: -4652033542311468164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_5
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 0
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1280317bc27808980800000000000000
+      internalID: -8538676267374671839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_6
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 0
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd931b678cb196fa0800000000000000
+      internalID: -5807079696718808611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_7
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 0
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5831dbfba8337ce0800000000000000
+      internalID: -1408719947121477540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_8
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e47f165402a5b610800000000000000
+      internalID: 1636392179127514342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_9
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337a8b487a5e0cde0800000000000000
+      internalID: -1314798583543191757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_10
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1a7a0c505c7b600800000000000000
+      internalID: 484072113463337436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_11
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 2
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3da183f8d547510800000000000000
+      internalID: 1545963441797911476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_12
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed12475eb2135080800000000000000
+      internalID: -9199989005070754336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_13
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61941cd2c57222630800000000000000
+      internalID: 3900723504114387222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_14
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 0
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9177e67a84d330b0800000000000000
+      internalID: -5750018608056536673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_15
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 2
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42531a6e9a5260030800000000000000
+      internalID: 3460494775329830180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_16
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 7
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dff65f1c871ad850800000000000000
+      internalID: 6402455710849236953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_17
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 2
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8863494398f78c260800000000000000
+      internalID: 7118079438328444552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_18
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 2
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852826848af870ad0800000000000000
+      internalID: -2736060295672593832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_19
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 2
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9314fa40b5e05a9f0800000000000000
+      internalID: -457944003024830151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_20
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 2
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83c8a868fd3caac0800000000000000
+      internalID: -3842628244936801396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_21
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 2
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc189fd589608de0800000000000000
+      internalID: -1332949465998811982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_22
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 2
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56533817b0ba18570800000000000000
+      internalID: 8467236840070657381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_23
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 2
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03ac9cc09eafb840800000000000000
+      internalID: 5242100428213887758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_24
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 2
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e8a611f01937880800000000000000
+      internalID: -8614382168326893973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_25
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 2
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0d09f4857f28030800000000000000
+      internalID: 3495628219456999668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_26
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 2
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43937fb20d04d6870800000000000000
+      internalID: 8677663319847811380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_27
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 2
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4acd7ec6637d0f80800000000000000
+      internalID: -8138722066200409523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_28
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dabc54620c4b010800000000000000
+      internalID: 1203798271027031304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_29
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 1
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a655252ba0329db80800000000000000
+      internalID: -8369619903642970774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PUPITAR_30
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb9571d35bf2c200800000000000000
+      internalID: 198997670972726197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PUPITAR_0: -1887590662520189521
+      PUPITAR_1: 1457088073288568418
+      PUPITAR_10: 484072113463337436
+      PUPITAR_11: 1545963441797911476
+      PUPITAR_12: -9199989005070754336
+      PUPITAR_13: 3900723504114387222
+      PUPITAR_14: -5750018608056536673
+      PUPITAR_15: 3460494775329830180
+      PUPITAR_16: 6402455710849236953
+      PUPITAR_17: 7118079438328444552
+      PUPITAR_18: -2736060295672593832
+      PUPITAR_19: -457944003024830151
+      PUPITAR_2: 9123137228191940899
+      PUPITAR_20: -3842628244936801396
+      PUPITAR_21: -1332949465998811982
+      PUPITAR_22: 8467236840070657381
+      PUPITAR_23: 5242100428213887758
+      PUPITAR_24: -8614382168326893973
+      PUPITAR_25: 3495628219456999668
+      PUPITAR_26: 8677663319847811380
+      PUPITAR_27: -8138722066200409523
+      PUPITAR_28: 1203798271027031304
+      PUPITAR_29: -8369619903642970774
+      PUPITAR_3: 1353714641787562515
+      PUPITAR_30: 198997670972726197
+      PUPITAR_4: -4652033542311468164
+      PUPITAR_5: -8538676267374671839
+      PUPITAR_6: -5807079696718808611
+      PUPITAR_7: -1408719947121477540
+      PUPITAR_8: 1636392179127514342
+      PUPITAR_9: -1314798583543191757
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

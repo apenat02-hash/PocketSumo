@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: e7ced4c806269024380b1ae9247d8687
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5803332799463667477
+    second: ARBOLIVA_0
+  - first:
+      213: -3396938279270919448
+    second: ARBOLIVA_1
+  - first:
+      213: -5844244019886895283
+    second: ARBOLIVA_2
+  - first:
+      213: -3716813247211722540
+    second: ARBOLIVA_3
+  - first:
+      213: 7973118901522148639
+    second: ARBOLIVA_4
+  - first:
+      213: 3043486480640132261
+    second: ARBOLIVA_5
+  - first:
+      213: 9015791819147865590
+    second: ARBOLIVA_6
+  - first:
+      213: -1859611891324324608
+    second: ARBOLIVA_7
+  - first:
+      213: 3649148439723742329
+    second: ARBOLIVA_8
+  - first:
+      213: -5205808513310773068
+    second: ARBOLIVA_9
+  - first:
+      213: 6847840721363978340
+    second: ARBOLIVA_10
+  - first:
+      213: 2858333950862734078
+    second: ARBOLIVA_11
+  - first:
+      213: 2434709249386949279
+    second: ARBOLIVA_12
+  - first:
+      213: -971365183210386185
+    second: ARBOLIVA_13
+  - first:
+      213: -5954462790563545051
+    second: ARBOLIVA_14
+  - first:
+      213: -2190011272745830076
+    second: ARBOLIVA_15
+  - first:
+      213: 8950756504060764513
+    second: ARBOLIVA_16
+  - first:
+      213: 6864912574331666207
+    second: ARBOLIVA_17
+  - first:
+      213: -3351387462885974283
+    second: ARBOLIVA_18
+  - first:
+      213: -5343314070260618716
+    second: ARBOLIVA_19
+  - first:
+      213: 4007091022697186608
+    second: ARBOLIVA_20
+  - first:
+      213: 8965906366567927881
+    second: ARBOLIVA_21
+  - first:
+      213: -4219927205926771018
+    second: ARBOLIVA_22
+  - first:
+      213: 8242448692700969477
+    second: ARBOLIVA_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ARBOLIVA_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 101
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517b7690f64998050800000000000000
+      internalID: 5803332799463667477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 2
+        width: 102
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2512cf1a6abd0d0800000000000000
+      internalID: -3396938279270919448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 3
+        width: 102
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fc0fd270315eea0800000000000000
+      internalID: -5844244019886895283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_3
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 3
+        width: 102
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8aa7f4b0a3b6cc0800000000000000
+      internalID: -3716813247211722540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_4
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 4
+        width: 102
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d2e25c56536ae60800000000000000
+      internalID: 7973118901522148639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_5
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 4
+        width: 102
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4424d34d2ac3a20800000000000000
+      internalID: 3043486480640132261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_6
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 3
+        width: 102
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd6e2d44e68e1d70800000000000000
+      internalID: 9015791819147865590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_7
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 3
+        width: 102
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005758566d45136e0800000000000000
+      internalID: -1859611891324324608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_8
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 2
+        width: 96
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97497620c2164a230800000000000000
+      internalID: 3649148439723742329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_9
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 2
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0386b1db041c7b0800000000000000
+      internalID: -5205808513310773068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_10
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 3
+        width: 76
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468ca5bcada680f50800000000000000
+      internalID: 6847840721363978340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_11
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 3
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2bc9e8597daa720800000000000000
+      internalID: 2858333950862734078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_12
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 4
+        width: 58
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a2115a923d9c120800000000000000
+      internalID: 2434709249386949279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_13
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 4
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc009b23840582f0800000000000000
+      internalID: -971365183210386185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_14
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 3
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520cd2cd3af7d5da0800000000000000
+      internalID: -5954462790563545051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_15
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 3
+        width: 58
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44932e1c9548b91e0800000000000000
+      internalID: -2190011272745830076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_16
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 1
+        width: 58
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1612f870e99773c70800000000000000
+      internalID: 8950756504060764513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_17
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 1
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fb62f4d91154f50800000000000000
+      internalID: 6864912574331666207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_18
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 2
+        width: 58
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fedbf1ebda7d71d0800000000000000
+      internalID: -3351387462885974283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_19
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 2
+        width: 58
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ae4c6c92cb8d5b0800000000000000
+      internalID: -5343314070260618716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_20
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 3
+        width: 58
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035c58efd0c0c9730800000000000000
+      internalID: 4007091022697186608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_21
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 3
+        width: 76
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940d1b4465c4d6c70800000000000000
+      internalID: 8965906366567927881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_22
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 2
+        width: 91
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b66ab8709ecf65c0800000000000000
+      internalID: -4219927205926771018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARBOLIVA_23
+      rect:
+        serializedVersion: 2
+        x: 2301
+        y: 2
+        width: 96
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50af2d76a6f036270800000000000000
+      internalID: 8242448692700969477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ARBOLIVA_0: 5803332799463667477
+      ARBOLIVA_1: -3396938279270919448
+      ARBOLIVA_10: 6847840721363978340
+      ARBOLIVA_11: 2858333950862734078
+      ARBOLIVA_12: 2434709249386949279
+      ARBOLIVA_13: -971365183210386185
+      ARBOLIVA_14: -5954462790563545051
+      ARBOLIVA_15: -2190011272745830076
+      ARBOLIVA_16: 8950756504060764513
+      ARBOLIVA_17: 6864912574331666207
+      ARBOLIVA_18: -3351387462885974283
+      ARBOLIVA_19: -5343314070260618716
+      ARBOLIVA_2: -5844244019886895283
+      ARBOLIVA_20: 4007091022697186608
+      ARBOLIVA_21: 8965906366567927881
+      ARBOLIVA_22: -4219927205926771018
+      ARBOLIVA_23: 8242448692700969477
+      ARBOLIVA_3: -3716813247211722540
+      ARBOLIVA_4: 7973118901522148639
+      ARBOLIVA_5: 3043486480640132261
+      ARBOLIVA_6: 9015791819147865590
+      ARBOLIVA_7: -1859611891324324608
+      ARBOLIVA_8: 3649148439723742329
+      ARBOLIVA_9: -5205808513310773068
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

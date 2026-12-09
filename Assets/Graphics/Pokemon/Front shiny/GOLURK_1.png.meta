@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 7ce7b860852fab149be8afb6e5a882d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2347570790284652485
+    second: GOLURK_1_0
+  - first:
+      213: -1272003571433216981
+    second: GOLURK_1_1
+  - first:
+      213: 5764264424798501591
+    second: GOLURK_1_2
+  - first:
+      213: 2813818694009516947
+    second: GOLURK_1_3
+  - first:
+      213: 7625944363297609669
+    second: GOLURK_1_4
+  - first:
+      213: 5168595612284742122
+    second: GOLURK_1_5
+  - first:
+      213: 9065766846991117341
+    second: GOLURK_1_6
+  - first:
+      213: -667952310502937368
+    second: GOLURK_1_7
+  - first:
+      213: 8086881373135014279
+    second: GOLURK_1_8
+  - first:
+      213: 2097055883981714003
+    second: GOLURK_1_9
+  - first:
+      213: -8395785724489634450
+    second: GOLURK_1_10
+  - first:
+      213: 4003050019758875296
+    second: GOLURK_1_11
+  - first:
+      213: 4483103314034164153
+    second: GOLURK_1_12
+  - first:
+      213: -3330011660830569137
+    second: GOLURK_1_13
+  - first:
+      213: -4917371997311086566
+    second: GOLURK_1_14
+  - first:
+      213: 1272541951491498465
+    second: GOLURK_1_15
+  - first:
+      213: -6911120633247789333
+    second: GOLURK_1_16
+  - first:
+      213: 6015665051767259514
+    second: GOLURK_1_17
+  - first:
+      213: -1485876848879226189
+    second: GOLURK_1_18
+  - first:
+      213: 5770966982761673284
+    second: GOLURK_1_19
+  - first:
+      213: -3005974662313221874
+    second: GOLURK_1_20
+  - first:
+      213: -6613761910888837763
+    second: GOLURK_1_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GOLURK_1_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 6
+        width: 109
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b301000edc0cb6fd0800000000000000
+      internalID: -2347570790284652485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_1
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 6
+        width: 111
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24e1bbbd7fe85ee0800000000000000
+      internalID: -1272003571433216981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_2
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 6
+        width: 113
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da398734f7ceff40800000000000000
+      internalID: 5764264424798501591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_3
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 6
+        width: 114
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3937ac6a131bc0720800000000000000
+      internalID: 2813818694009516947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_4
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 6
+        width: 115
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c71f339efbc4d960800000000000000
+      internalID: 7625944363297609669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_5
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 6
+        width: 116
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9efd1335a8ab740800000000000000
+      internalID: 5168595612284742122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_6
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 6
+        width: 117
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c2b633ae210dd70800000000000000
+      internalID: 9065766846991117341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_7
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 6
+        width: 119
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec229d99e4fab6f0800000000000000
+      internalID: -667952310502937368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_8
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 6
+        width: 119
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7898f6243cf5a3070800000000000000
+      internalID: 8086881373135014279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_9
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 6
+        width: 120
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3527fde373d3a1d10800000000000000
+      internalID: 2097055883981714003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_10
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 6
+        width: 120
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6def79cd5d2c7b80800000000000000
+      internalID: -8395785724489634450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_11
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 6
+        width: 120
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a229dda8c0bd8730800000000000000
+      internalID: 4003050019758875296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_12
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 6
+        width: 119
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1026c26be273e30800000000000000
+      internalID: 4483103314034164153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_13
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 6
+        width: 119
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d0942a90c69c1d0800000000000000
+      internalID: -3330011660830569137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_14
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 6
+        width: 119
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10d1d7c83cf1cbb0800000000000000
+      internalID: -4917371997311086566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_15
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 6
+        width: 118
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1ee64a92af8a110800000000000000
+      internalID: 1272541951491498465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_16
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 6
+        width: 117
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee84679664c610a0800000000000000
+      internalID: -6911120633247789333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_17
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 6
+        width: 116
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71c1520e7feb7350800000000000000
+      internalID: 6015665051767259514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_18
+      rect:
+        serializedVersion: 2
+        x: 2125
+        y: 6
+        width: 115
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2b392e0ea116be0800000000000000
+      internalID: -1485876848879226189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_19
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 6
+        width: 114
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442740a15e7961050800000000000000
+      internalID: 5770966982761673284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_20
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 6
+        width: 112
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01eef098f1a846d0800000000000000
+      internalID: -3005974662313221874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GOLURK_1_21
+      rect:
+        serializedVersion: 2
+        x: 2483
+        y: 6
+        width: 111
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d467055923734a0800000000000000
+      internalID: -6613761910888837763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GOLURK_1_0: -2347570790284652485
+      GOLURK_1_1: -1272003571433216981
+      GOLURK_1_10: -8395785724489634450
+      GOLURK_1_11: 4003050019758875296
+      GOLURK_1_12: 4483103314034164153
+      GOLURK_1_13: -3330011660830569137
+      GOLURK_1_14: -4917371997311086566
+      GOLURK_1_15: 1272541951491498465
+      GOLURK_1_16: -6911120633247789333
+      GOLURK_1_17: 6015665051767259514
+      GOLURK_1_18: -1485876848879226189
+      GOLURK_1_19: 5770966982761673284
+      GOLURK_1_2: 5764264424798501591
+      GOLURK_1_20: -3005974662313221874
+      GOLURK_1_21: -6613761910888837763
+      GOLURK_1_3: 2813818694009516947
+      GOLURK_1_4: 7625944363297609669
+      GOLURK_1_5: 5168595612284742122
+      GOLURK_1_6: 9065766846991117341
+      GOLURK_1_7: -667952310502937368
+      GOLURK_1_8: 8086881373135014279
+      GOLURK_1_9: 2097055883981714003
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

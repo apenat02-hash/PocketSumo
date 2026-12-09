@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 880391712150de348b4144e80cf7662e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 78636072876245689
+    second: BRELOOM_0
+  - first:
+      213: 2836189671585766283
+    second: BRELOOM_1
+  - first:
+      213: 8705750235758789602
+    second: BRELOOM_2
+  - first:
+      213: -6024743565285929736
+    second: BRELOOM_3
+  - first:
+      213: 7113994696981712799
+    second: BRELOOM_4
+  - first:
+      213: -1000578807288940446
+    second: BRELOOM_5
+  - first:
+      213: 3876377159540178512
+    second: BRELOOM_6
+  - first:
+      213: -7264943393262584765
+    second: BRELOOM_7
+  - first:
+      213: 8023013649503584487
+    second: BRELOOM_8
+  - first:
+      213: -7172777249638235131
+    second: BRELOOM_9
+  - first:
+      213: 4314286928881031552
+    second: BRELOOM_10
+  - first:
+      213: 5758151855038495266
+    second: BRELOOM_11
+  - first:
+      213: 6106014118030284240
+    second: BRELOOM_12
+  - first:
+      213: 2850946641242392993
+    second: BRELOOM_13
+  - first:
+      213: -3852295185995701027
+    second: BRELOOM_14
+  - first:
+      213: -4753780244540049074
+    second: BRELOOM_15
+  - first:
+      213: 7031082594560783435
+    second: BRELOOM_16
+  - first:
+      213: 7780001384439622996
+    second: BRELOOM_17
+  - first:
+      213: -8462391832166942112
+    second: BRELOOM_18
+  - first:
+      213: -6198722723776143922
+    second: BRELOOM_19
+  - first:
+      213: 8443435573156146098
+    second: BRELOOM_20
+  - first:
+      213: -3749755128334954769
+    second: BRELOOM_21
+  - first:
+      213: -8508302858838305082
+    second: BRELOOM_22
+  - first:
+      213: 5800697008008180891
+    second: BRELOOM_23
+  - first:
+      213: 7709654992084514526
+    second: BRELOOM_24
+  - first:
+      213: -2536428928688129745
+    second: BRELOOM_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BRELOOM_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b20256771f571100800000000000000
+      internalID: 78636072876245689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b5082ca7b2c5720800000000000000
+      internalID: 2836189671585766283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e30da1e6b901d870800000000000000
+      internalID: 8705750235758789602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_3
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 1
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fccf48d5afc36ca0800000000000000
+      internalID: -6024743565285929736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_4
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 3
+        width: 50
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f8b9f3c7cf9b260800000000000000
+      internalID: 7113994696981712799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_5
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26832c540ea3d12f0800000000000000
+      internalID: -1000578807288940446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_6
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 50
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e74d91d78abc530800000000000000
+      internalID: 3876377159540178512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_7
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 0
+        width: 49
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c3343a97cbd2b90800000000000000
+      internalID: -7264943393262584765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_8
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 0
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e085ce0868775f60800000000000000
+      internalID: 8023013649503584487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_9
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5044f4e281d257c90800000000000000
+      internalID: -7172777249638235131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_10
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 4
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089901f8a1d6fdb30800000000000000
+      internalID: 4314286928881031552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_11
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a735aaa9019ef40800000000000000
+      internalID: 5758151855038495266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_12
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 0
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d517b24d7becb450800000000000000
+      internalID: 6106014118030284240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_13
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 0
+        width: 50
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a988d08dd8909720800000000000000
+      internalID: 2850946641242392993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_14
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd467cc40f5e98ac0800000000000000
+      internalID: -3852295185995701027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_15
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 0
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49bbefdd0e270eb0800000000000000
+      internalID: -4753780244540049074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_16
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 4
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b443a331e5c639160800000000000000
+      internalID: 7031082594560783435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_17
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 8
+        width: 52
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d2297f90e18fb60800000000000000
+      internalID: 7780001384439622996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_18
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 11
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ab58dd67b8f8a80800000000000000
+      internalID: -8462391832166942112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_19
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 8
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd5e246686b9f9a0800000000000000
+      internalID: -6198722723776143922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_20
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 0
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb6ed52beb1d2570800000000000000
+      internalID: 8443435573156146098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_21
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 0
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee45ece39136fbc0800000000000000
+      internalID: -3749755128334954769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_22
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 0
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c69089f0af6ce980800000000000000
+      internalID: -8508302858838305082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_23
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 0
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94bff30237308050800000000000000
+      internalID: 5800697008008180891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_24
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 0
+        width: 48
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6b3082e523efa60800000000000000
+      internalID: 7709654992084514526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BRELOOM_25
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 0
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29f483f35bccccd0800000000000000
+      internalID: -2536428928688129745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BRELOOM_0: 78636072876245689
+      BRELOOM_1: 2836189671585766283
+      BRELOOM_10: 4314286928881031552
+      BRELOOM_11: 5758151855038495266
+      BRELOOM_12: 6106014118030284240
+      BRELOOM_13: 2850946641242392993
+      BRELOOM_14: -3852295185995701027
+      BRELOOM_15: -4753780244540049074
+      BRELOOM_16: 7031082594560783435
+      BRELOOM_17: 7780001384439622996
+      BRELOOM_18: -8462391832166942112
+      BRELOOM_19: -6198722723776143922
+      BRELOOM_2: 8705750235758789602
+      BRELOOM_20: 8443435573156146098
+      BRELOOM_21: -3749755128334954769
+      BRELOOM_22: -8508302858838305082
+      BRELOOM_23: 5800697008008180891
+      BRELOOM_24: 7709654992084514526
+      BRELOOM_25: -2536428928688129745
+      BRELOOM_3: -6024743565285929736
+      BRELOOM_4: 7113994696981712799
+      BRELOOM_5: -1000578807288940446
+      BRELOOM_6: 3876377159540178512
+      BRELOOM_7: -7264943393262584765
+      BRELOOM_8: 8023013649503584487
+      BRELOOM_9: -7172777249638235131
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

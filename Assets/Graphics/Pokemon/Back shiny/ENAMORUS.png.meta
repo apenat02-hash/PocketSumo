@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 0a63f9c86bef21d4aba583915d82a8dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5288958338988039421
+    second: ENAMORUS_0
+  - first:
+      213: -2703013809423437259
+    second: ENAMORUS_1
+  - first:
+      213: -3118159573671467848
+    second: ENAMORUS_2
+  - first:
+      213: 5690802674708211829
+    second: ENAMORUS_3
+  - first:
+      213: 6370006737092824525
+    second: ENAMORUS_4
+  - first:
+      213: 6823755493369378527
+    second: ENAMORUS_5
+  - first:
+      213: -6122504279880608525
+    second: ENAMORUS_6
+  - first:
+      213: 4263163579454531630
+    second: ENAMORUS_7
+  - first:
+      213: -1727121337332047150
+    second: ENAMORUS_8
+  - first:
+      213: 95935149351613441
+    second: ENAMORUS_9
+  - first:
+      213: 6666367026573264165
+    second: ENAMORUS_10
+  - first:
+      213: 8693272104573312853
+    second: ENAMORUS_11
+  - first:
+      213: -6035520243562229228
+    second: ENAMORUS_12
+  - first:
+      213: 1777407853115108134
+    second: ENAMORUS_13
+  - first:
+      213: 2483295351204421339
+    second: ENAMORUS_14
+  - first:
+      213: 8379564554202839404
+    second: ENAMORUS_15
+  - first:
+      213: 3345210026033924823
+    second: ENAMORUS_16
+  - first:
+      213: -3917545733927472419
+    second: ENAMORUS_17
+  - first:
+      213: -5396993586855396723
+    second: ENAMORUS_18
+  - first:
+      213: 5674610945267106792
+    second: ENAMORUS_19
+  - first:
+      213: -8557189292308587755
+    second: ENAMORUS_20
+  - first:
+      213: -860661938992074038
+    second: ENAMORUS_21
+  - first:
+      213: -6152584988628284037
+    second: ENAMORUS_22
+  - first:
+      213: -692972500741574893
+    second: ENAMORUS_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ENAMORUS_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 5
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30327cca968d996b0800000000000000
+      internalID: -5288958338988039421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 5
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5323752f247fc7ad0800000000000000
+      internalID: -2703013809423437259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 5
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4245273621ab4d0800000000000000
+      internalID: -3118159573671467848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_3
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 5
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57863d8a1eac9fe40800000000000000
+      internalID: 5690802674708211829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_4
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 6
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd434da06fc66850800000000000000
+      internalID: 6370006737092824525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_5
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 6
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6f668a779d2be50800000000000000
+      internalID: 6823755493369378527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_6
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 5
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f458edbbce780ba0800000000000000
+      internalID: -6122504279880608525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_7
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 5
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2825c430bcc92b30800000000000000
+      internalID: 4263163579454531630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_8
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2635c5b480808e0800000000000000
+      internalID: -1727121337332047150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_9
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104b3929284d45100800000000000000
+      internalID: 95935149351613441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_10
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525c641ad71b38c50800000000000000
+      internalID: 6666367026573264165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_11
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f97e09be4b4a870800000000000000
+      internalID: 8693272104573312853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_12
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4125bc7e0568d3ca0800000000000000
+      internalID: -6035520243562229228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_13
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b6ae9760f9aa810800000000000000
+      internalID: 1777407853115108134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_14
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde1be007ff667220800000000000000
+      internalID: 2483295351204421339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_15
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69f6b1b0913a4470800000000000000
+      internalID: 8379564554202839404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_16
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dac3d48bc29c6e20800000000000000
+      internalID: 3345210026033924823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_17
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 5
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2f7e939e412a9c0800000000000000
+      internalID: -3917545733927472419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_18
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 5
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a3c606de60a15b0800000000000000
+      internalID: -5396993586855396723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_19
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 5
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3803fd69440ce40800000000000000
+      internalID: 5674610945267106792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_20
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 6
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b9b243da1ce3980800000000000000
+      internalID: -8557189292308587755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_21
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 6
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2bda6c6805e04f0800000000000000
+      internalID: -860661938992074038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_22
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 5
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d0966fc80ad9aa0800000000000000
+      internalID: -6152584988628284037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENAMORUS_23
+      rect:
+        serializedVersion: 2
+        x: 2216
+        y: 5
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f2f2e9e211266f0800000000000000
+      internalID: -692972500741574893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ENAMORUS_0: -5288958338988039421
+      ENAMORUS_1: -2703013809423437259
+      ENAMORUS_10: 6666367026573264165
+      ENAMORUS_11: 8693272104573312853
+      ENAMORUS_12: -6035520243562229228
+      ENAMORUS_13: 1777407853115108134
+      ENAMORUS_14: 2483295351204421339
+      ENAMORUS_15: 8379564554202839404
+      ENAMORUS_16: 3345210026033924823
+      ENAMORUS_17: -3917545733927472419
+      ENAMORUS_18: -5396993586855396723
+      ENAMORUS_19: 5674610945267106792
+      ENAMORUS_2: -3118159573671467848
+      ENAMORUS_20: -8557189292308587755
+      ENAMORUS_21: -860661938992074038
+      ENAMORUS_22: -6152584988628284037
+      ENAMORUS_23: -692972500741574893
+      ENAMORUS_3: 5690802674708211829
+      ENAMORUS_4: 6370006737092824525
+      ENAMORUS_5: 6823755493369378527
+      ENAMORUS_6: -6122504279880608525
+      ENAMORUS_7: 4263163579454531630
+      ENAMORUS_8: -1727121337332047150
+      ENAMORUS_9: 95935149351613441
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

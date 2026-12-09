@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: 70aa0374595128740a6eeb3bb68c9a5f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8438626278182255771
+    second: IRONHANDS_0
+  - first:
+      213: -3599123771499378309
+    second: IRONHANDS_1
+  - first:
+      213: 6296505661118192303
+    second: IRONHANDS_2
+  - first:
+      213: -4387839221189023621
+    second: IRONHANDS_3
+  - first:
+      213: -291733460357805855
+    second: IRONHANDS_4
+  - first:
+      213: -9207966272181186477
+    second: IRONHANDS_5
+  - first:
+      213: -7029467095580367724
+    second: IRONHANDS_6
+  - first:
+      213: -9219477077653490399
+    second: IRONHANDS_7
+  - first:
+      213: -6266098947110705260
+    second: IRONHANDS_8
+  - first:
+      213: 1476961422002050939
+    second: IRONHANDS_9
+  - first:
+      213: 936379686941697228
+    second: IRONHANDS_10
+  - first:
+      213: -5294964589834550897
+    second: IRONHANDS_11
+  - first:
+      213: 2453669496936721342
+    second: IRONHANDS_12
+  - first:
+      213: -6016470296891337867
+    second: IRONHANDS_13
+  - first:
+      213: 6143443828919324287
+    second: IRONHANDS_14
+  - first:
+      213: -4822678677372907111
+    second: IRONHANDS_15
+  - first:
+      213: 4360518532949911766
+    second: IRONHANDS_16
+  - first:
+      213: -2076641097980260896
+    second: IRONHANDS_17
+  - first:
+      213: 8080181496657999595
+    second: IRONHANDS_18
+  - first:
+      213: 8461111905117800294
+    second: IRONHANDS_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IRONHANDS_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 195
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c7457e3e50c1570800000000000000
+      internalID: 8438626278182255771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 197
+        width: 60
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b798d11bff75d0ec0800000000000000
+      internalID: -3599123771499378309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 195
+        width: 60
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa9f29d98ea16750800000000000000
+      internalID: 6296505661118192303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 197
+        width: 60
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b786081e9734b13c0800000000000000
+      internalID: -4387839221189023621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 151
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e80746a6fd83fbf0800000000000000
+      internalID: -291733460357805855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_5
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 131
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350dcda167bb63080800000000000000
+      internalID: -9207966272181186477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_6
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 153
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494a2a79be0527e90800000000000000
+      internalID: -7029467095580367724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 133
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1257b9bd176dd0080800000000000000
+      internalID: -9219477077653490399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_8
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 131
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4976402f4385a09a0800000000000000
+      internalID: -6266098947110705260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_9
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 133
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77536986983f7410800000000000000
+      internalID: 1476961422002050939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_10
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 67
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc42d073d50befc00800000000000000
+      internalID: 936379686941697228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_11
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 69
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81c3ac62c18486b0800000000000000
+      internalID: -5294964589834550897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_12
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 67
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbef19486f2d0220800000000000000
+      internalID: 2453669496936721342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_13
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 87
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5735a104424318ca0800000000000000
+      internalID: -6016470296891337867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_14
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 69
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e4d40fc95e14550800000000000000
+      internalID: 6143443828919324287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_15
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 89
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99156596b47621db0800000000000000
+      internalID: -4822678677372907111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8acf0b08ca38c30800000000000000
+      internalID: 4360518532949911766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_17
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 5
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edc8e48ce94e23e0800000000000000
+      internalID: -2076641097980260896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 3
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6fbf4b242922070800000000000000
+      internalID: 8080181496657999595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IRONHANDS_19
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 5
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6670065e278eb6570800000000000000
+      internalID: 8461111905117800294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IRONHANDS_0: 8438626278182255771
+      IRONHANDS_1: -3599123771499378309
+      IRONHANDS_10: 936379686941697228
+      IRONHANDS_11: -5294964589834550897
+      IRONHANDS_12: 2453669496936721342
+      IRONHANDS_13: -6016470296891337867
+      IRONHANDS_14: 6143443828919324287
+      IRONHANDS_15: -4822678677372907111
+      IRONHANDS_16: 4360518532949911766
+      IRONHANDS_17: -2076641097980260896
+      IRONHANDS_18: 8080181496657999595
+      IRONHANDS_19: 8461111905117800294
+      IRONHANDS_2: 6296505661118192303
+      IRONHANDS_3: -4387839221189023621
+      IRONHANDS_4: -291733460357805855
+      IRONHANDS_5: -9207966272181186477
+      IRONHANDS_6: -7029467095580367724
+      IRONHANDS_7: -9219477077653490399
+      IRONHANDS_8: -6266098947110705260
+      IRONHANDS_9: 1476961422002050939
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

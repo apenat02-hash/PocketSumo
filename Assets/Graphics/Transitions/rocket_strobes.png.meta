@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: bde6340ac4511be419f9f85a2f95953a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4737726077162586633
+    second: rocket_strobes_0
+  - first:
+      213: -2632932673495204046
+    second: rocket_strobes_1
+  - first:
+      213: 7321493220166953451
+    second: rocket_strobes_2
+  - first:
+      213: 1448919922921133594
+    second: rocket_strobes_3
+  - first:
+      213: -9188378632761919048
+    second: rocket_strobes_4
+  - first:
+      213: -970741746269197572
+    second: rocket_strobes_5
+  - first:
+      213: -7638428365147293834
+    second: rocket_strobes_6
+  - first:
+      213: -6891137715659556305
+    second: rocket_strobes_7
+  - first:
+      213: -2390312241469703099
+    second: rocket_strobes_8
+  - first:
+      213: -7372186827978766357
+    second: rocket_strobes_9
+  - first:
+      213: 6662084474142575504
+    second: rocket_strobes_10
+  - first:
+      213: 4731054441854456364
+    second: rocket_strobes_11
+  - first:
+      213: 6061924738246813593
+    second: rocket_strobes_12
+  - first:
+      213: 7590588206407042398
+    second: rocket_strobes_13
+  - first:
+      213: 5149787610756858101
+    second: rocket_strobes_14
+  - first:
+      213: -1239956433439455936
+    second: rocket_strobes_15
+  - first:
+      213: 8442893482442060336
+    second: rocket_strobes_16
+  - first:
+      213: 7323070722782669488
+    second: rocket_strobes_17
+  - first:
+      213: -1544797940691125502
+    second: rocket_strobes_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rocket_strobes_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 355
+        width: 110
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd7e9ffb37304eb0800000000000000
+      internalID: -4737726077162586633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_1
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 355
+        width: 110
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f7cceeea1f57bd0800000000000000
+      internalID: -2632932673495204046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_2
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 323
+        width: 94
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be96b75fa4b2b9560800000000000000
+      internalID: 7321493220166953451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 307
+        width: 47
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1653b14ef89b1410800000000000000
+      internalID: 1448919922921133594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_4
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 307
+        width: 94
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9bf6cc0525c7080800000000000000
+      internalID: -9188378632761919048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_5
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 307
+        width: 47
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa6bf4668b3782f0800000000000000
+      internalID: -970741746269197572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_6
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 259
+        width: 78
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677b02d3fd9def590800000000000000
+      internalID: -7638428365147293834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_7
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 259
+        width: 78
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ab0d722c2cd50a0800000000000000
+      internalID: -6891137715659556305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_8
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 211
+        width: 62
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c3ee84ea7e3ded0800000000000000
+      internalID: -2390312241469703099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_9
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 195
+        width: 62
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be70384b32bb0b990800000000000000
+      internalID: -7372186827978766357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 147
+        width: 31
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bc9e0388a747c50800000000000000
+      internalID: 6662084474142575504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_11
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 147
+        width: 47
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22d4cbd2f418a140800000000000000
+      internalID: 4731054441854456364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_12
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 131
+        width: 78
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997aa569e68402450800000000000000
+      internalID: 6061924738246813593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_13
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 131
+        width: 78
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55492fc1cf275960800000000000000
+      internalID: 7590588206407042398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_14
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 83
+        width: 94
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0ced71c88b77740800000000000000
+      internalID: 5149787610756858101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 67
+        width: 78
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04581ef713acacee0800000000000000
+      internalID: -1239956433439455936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 51
+        width: 110
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0327b61d3ee2b2570800000000000000
+      internalID: 8442893482442060336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_17
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 35
+        width: 110
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba2688e506c0a560800000000000000
+      internalID: 7323070722782669488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_strobes_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 3
+        width: 110
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bb9572576cf8ae0800000000000000
+      internalID: -1544797940691125502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rocket_strobes_0: -4737726077162586633
+      rocket_strobes_1: -2632932673495204046
+      rocket_strobes_10: 6662084474142575504
+      rocket_strobes_11: 4731054441854456364
+      rocket_strobes_12: 6061924738246813593
+      rocket_strobes_13: 7590588206407042398
+      rocket_strobes_14: 5149787610756858101
+      rocket_strobes_15: -1239956433439455936
+      rocket_strobes_16: 8442893482442060336
+      rocket_strobes_17: 7323070722782669488
+      rocket_strobes_18: -1544797940691125502
+      rocket_strobes_2: 7321493220166953451
+      rocket_strobes_3: 1448919922921133594
+      rocket_strobes_4: -9188378632761919048
+      rocket_strobes_5: -970741746269197572
+      rocket_strobes_6: -7638428365147293834
+      rocket_strobes_7: -6891137715659556305
+      rocket_strobes_8: -2390312241469703099
+      rocket_strobes_9: -7372186827978766357
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: cd7ada2f3786dd349b3069dfa50fa4aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8441225497360919159
+    second: ARTICUNO_0
+  - first:
+      213: -6150081492209028931
+    second: ARTICUNO_1
+  - first:
+      213: -4487718457461543422
+    second: ARTICUNO_2
+  - first:
+      213: -8064563332166081899
+    second: ARTICUNO_3
+  - first:
+      213: -2839116123809566682
+    second: ARTICUNO_4
+  - first:
+      213: 8831829886876709865
+    second: ARTICUNO_5
+  - first:
+      213: -5303606354668690500
+    second: ARTICUNO_6
+  - first:
+      213: -9221550058033083081
+    second: ARTICUNO_7
+  - first:
+      213: -6663825404336794499
+    second: ARTICUNO_8
+  - first:
+      213: 9122759285378137725
+    second: ARTICUNO_9
+  - first:
+      213: -2095751109663434711
+    second: ARTICUNO_10
+  - first:
+      213: -4473314960143780983
+    second: ARTICUNO_11
+  - first:
+      213: 4176528166696843217
+    second: ARTICUNO_12
+  - first:
+      213: -4950260625182249960
+    second: ARTICUNO_13
+  - first:
+      213: -7845497061444811761
+    second: ARTICUNO_14
+  - first:
+      213: 4545676444810670338
+    second: ARTICUNO_15
+  - first:
+      213: -4161994790681678689
+    second: ARTICUNO_16
+  - first:
+      213: -1528376610246521329
+    second: ARTICUNO_17
+  - first:
+      213: 3198669514515406864
+    second: ARTICUNO_18
+  - first:
+      213: -7177544744373042003
+    second: ARTICUNO_19
+  - first:
+      213: 3134417312325439428
+    second: ARTICUNO_20
+  - first:
+      213: -8372708449296656245
+    second: ARTICUNO_21
+  - first:
+      213: 8726250062505928932
+    second: ARTICUNO_22
+  - first:
+      213: 4316995086079044416
+    second: ARTICUNO_23
+  - first:
+      213: -7063451664228392962
+    second: ARTICUNO_24
+  - first:
+      213: -2535822391703671586
+    second: ARTICUNO_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ARTICUNO_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 74
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77aea27cdd1452570800000000000000
+      internalID: 8441225497360919159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 0
+        width: 70
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db03d25a77586aaa0800000000000000
+      internalID: -6150081492209028931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_2
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e6a0307db68b1c0800000000000000
+      internalID: -4487718457461543422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_3
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592a995906ae41090800000000000000
+      internalID: -8064563332166081899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_4
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6203f3c7dee6998d0800000000000000
+      internalID: -2839116123809566682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_5
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 0
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3f6f33d76f09a70800000000000000
+      internalID: 8831829886876709865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_6
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 0
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3e771ce1ec566b0800000000000000
+      internalID: -5303606354668690500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_7
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 0
+        width: 74
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d84708419760080800000000000000
+      internalID: -9221550058033083081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_8
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 0
+        width: 74
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d741849e9165583a0800000000000000
+      internalID: -6663825404336794499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_9
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 0
+        width: 74
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e3c505c3d8a9e70800000000000000
+      internalID: 9122759285378137725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_10
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 0
+        width: 70
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92851e238756ae2e0800000000000000
+      internalID: -2095751109663434711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_11
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 0
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98370309eb79be1c0800000000000000
+      internalID: -4473314960143780983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_12
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 0
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7f06a4d3206f930800000000000000
+      internalID: 4176528166696843217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_13
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 0
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ca86260342d4bb0800000000000000
+      internalID: -4950260625182249960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_14
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 0
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0406366df13f1390800000000000000
+      internalID: -7845497061444811761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_15
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 0
+        width: 74
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201fccc74ac751f30800000000000000
+      internalID: 4545676444810670338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_16
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 0
+        width: 70
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c64600acf9d36c0800000000000000
+      internalID: -4161994790681678689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_17
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 0
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e8d37129d1acae0800000000000000
+      internalID: -1528376610246521329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_18
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 0
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010ef86e9f4f36c20800000000000000
+      internalID: 3198669514515406864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_19
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 0
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da44c20551d346c90800000000000000
+      internalID: -7177544744373042003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_20
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 0
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf0efe40ffaf7b20800000000000000
+      internalID: 3134417312325439428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_21
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 0
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88d2cf960a2ecb80800000000000000
+      internalID: -8372708449296656245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_22
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 0
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e865ecb23ed91970800000000000000
+      internalID: 8726250062505928932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_23
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 0
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b29da882c09eb30800000000000000
+      internalID: 4316995086079044416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_24
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 0
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff5689922499fd90800000000000000
+      internalID: -7063451664228392962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARTICUNO_25
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 0
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc650958f2feccd0800000000000000
+      internalID: -2535822391703671586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ARTICUNO_0: 8441225497360919159
+      ARTICUNO_1: -6150081492209028931
+      ARTICUNO_10: -2095751109663434711
+      ARTICUNO_11: -4473314960143780983
+      ARTICUNO_12: 4176528166696843217
+      ARTICUNO_13: -4950260625182249960
+      ARTICUNO_14: -7845497061444811761
+      ARTICUNO_15: 4545676444810670338
+      ARTICUNO_16: -4161994790681678689
+      ARTICUNO_17: -1528376610246521329
+      ARTICUNO_18: 3198669514515406864
+      ARTICUNO_19: -7177544744373042003
+      ARTICUNO_2: -4487718457461543422
+      ARTICUNO_20: 3134417312325439428
+      ARTICUNO_21: -8372708449296656245
+      ARTICUNO_22: 8726250062505928932
+      ARTICUNO_23: 4316995086079044416
+      ARTICUNO_24: -7063451664228392962
+      ARTICUNO_25: -2535822391703671586
+      ARTICUNO_3: -8064563332166081899
+      ARTICUNO_4: -2839116123809566682
+      ARTICUNO_5: 8831829886876709865
+      ARTICUNO_6: -5303606354668690500
+      ARTICUNO_7: -9221550058033083081
+      ARTICUNO_8: -6663825404336794499
+      ARTICUNO_9: 9122759285378137725
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

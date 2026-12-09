@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 0ee856c98127fdc4db024730e44e62c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4352327874880517015
+    second: MALAMAR_1_0
+  - first:
+      213: 6298856708342070053
+    second: MALAMAR_1_1
+  - first:
+      213: 6540537455339589507
+    second: MALAMAR_1_2
+  - first:
+      213: -3741573027678483126
+    second: MALAMAR_1_3
+  - first:
+      213: -1958430513355319937
+    second: MALAMAR_1_4
+  - first:
+      213: 8245543193664789230
+    second: MALAMAR_1_5
+  - first:
+      213: 7854568996393398840
+    second: MALAMAR_1_6
+  - first:
+      213: 4006761736133376225
+    second: MALAMAR_1_7
+  - first:
+      213: 4842603466160571967
+    second: MALAMAR_1_8
+  - first:
+      213: 1132841464988271354
+    second: MALAMAR_1_9
+  - first:
+      213: 2851105155206834474
+    second: MALAMAR_1_10
+  - first:
+      213: 8705881183780973367
+    second: MALAMAR_1_11
+  - first:
+      213: -5070685733031968999
+    second: MALAMAR_1_12
+  - first:
+      213: -9073090398690370002
+    second: MALAMAR_1_13
+  - first:
+      213: 6643758924826321556
+    second: MALAMAR_1_14
+  - first:
+      213: 6113791496862460545
+    second: MALAMAR_1_15
+  - first:
+      213: 8750805821568010816
+    second: MALAMAR_1_16
+  - first:
+      213: 8071910622193903211
+    second: MALAMAR_1_17
+  - first:
+      213: -755671081485535282
+    second: MALAMAR_1_18
+  - first:
+      213: -5957377045010492860
+    second: MALAMAR_1_19
+  - first:
+      213: -8340918200562092935
+    second: MALAMAR_1_20
+  - first:
+      213: 2836220242948840953
+    second: MALAMAR_1_21
+  - first:
+      213: 2404194164686965993
+    second: MALAMAR_1_22
+  - first:
+      213: 2285141738571860064
+    second: MALAMAR_1_23
+  - first:
+      213: 3880758408535760922
+    second: MALAMAR_1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MALAMAR_1_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 5
+        width: 75
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793b8408423966c30800000000000000
+      internalID: 4352327874880517015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_1
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 4
+        width: 74
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bb0dfadc80a6750800000000000000
+      internalID: 6298856708342070053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_2
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 3
+        width: 74
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f47a19928a4ca50800000000000000
+      internalID: 6540537455339589507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_3
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 3
+        width: 74
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d8a00b723431cc0800000000000000
+      internalID: -3741573027678483126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 2
+        width: 64
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f759b2603d142d4e0800000000000000
+      internalID: -1958430513355319937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_5
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea978e09dd0e6270800000000000000
+      internalID: 8245543193664789230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_6
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 0
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83233dd03e8010d60800000000000000
+      internalID: 7854568996393398840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 0
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e87bddf190ea9730800000000000000
+      internalID: 4006761736133376225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_8
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 0
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36839cf132643340800000000000000
+      internalID: 4842603466160571967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_9
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 1
+        width: 55
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af285737f49a8bf00800000000000000
+      internalID: 1132841464988271354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_10
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 2
+        width: 53
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2963696809219720800000000000000
+      internalID: 2851105155206834474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_11
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 3
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ba5089fc081d870800000000000000
+      internalID: 8705881183780973367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_12
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 4
+        width: 60
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ffcf2013e41a9b0800000000000000
+      internalID: -5070685733031968999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_13
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 4
+        width: 68
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e9d0b8a58e51280800000000000000
+      internalID: -9073090398690370002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_14
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 5
+        width: 73
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492aa9fba8f533c50800000000000000
+      internalID: 6643758924826321556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_15
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 6
+        width: 75
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a6a4169fc88d450800000000000000
+      internalID: 6113791496862460545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_16
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 6
+        width: 77
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a4bfce78b117970800000000000000
+      internalID: 8750805821568010816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_17
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 8
+        width: 78
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66e19ea1ff250070800000000000000
+      internalID: 8071910622193903211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_18
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 9
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7f405b7215385f0800000000000000
+      internalID: -755671081485535282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_19
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 10
+        width: 81
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442551f1425235da0800000000000000
+      internalID: -5957377045010492860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_20
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 9
+        width: 78
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974f7e2b61b1f3c80800000000000000
+      internalID: -8340918200562092935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_21
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 10
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fddcb5b8474c5720800000000000000
+      internalID: 2836220242948840953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_22
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 9
+        width: 74
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eccb35dad96d5120800000000000000
+      internalID: 2404194164686965993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_23
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 8
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0688ef4dd4476bf10800000000000000
+      internalID: 2285141738571860064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MALAMAR_1_24
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 6
+        width: 75
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1062ef16393bd530800000000000000
+      internalID: 3880758408535760922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MALAMAR_1_0: 4352327874880517015
+      MALAMAR_1_1: 6298856708342070053
+      MALAMAR_1_10: 2851105155206834474
+      MALAMAR_1_11: 8705881183780973367
+      MALAMAR_1_12: -5070685733031968999
+      MALAMAR_1_13: -9073090398690370002
+      MALAMAR_1_14: 6643758924826321556
+      MALAMAR_1_15: 6113791496862460545
+      MALAMAR_1_16: 8750805821568010816
+      MALAMAR_1_17: 8071910622193903211
+      MALAMAR_1_18: -755671081485535282
+      MALAMAR_1_19: -5957377045010492860
+      MALAMAR_1_2: 6540537455339589507
+      MALAMAR_1_20: -8340918200562092935
+      MALAMAR_1_21: 2836220242948840953
+      MALAMAR_1_22: 2404194164686965993
+      MALAMAR_1_23: 2285141738571860064
+      MALAMAR_1_24: 3880758408535760922
+      MALAMAR_1_3: -3741573027678483126
+      MALAMAR_1_4: -1958430513355319937
+      MALAMAR_1_5: 8245543193664789230
+      MALAMAR_1_6: 7854568996393398840
+      MALAMAR_1_7: 4006761736133376225
+      MALAMAR_1_8: 4842603466160571967
+      MALAMAR_1_9: 1132841464988271354
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

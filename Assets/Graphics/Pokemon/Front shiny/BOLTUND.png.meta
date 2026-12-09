@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: aa1d1387321e82d409857ab99cb5bb16
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3623255345077992009
+    second: BOLTUND_0
+  - first:
+      213: -4419212122410763825
+    second: BOLTUND_1
+  - first:
+      213: -4141518619432216911
+    second: BOLTUND_2
+  - first:
+      213: 8575926584937539459
+    second: BOLTUND_3
+  - first:
+      213: 3917232634320734182
+    second: BOLTUND_4
+  - first:
+      213: -1042734248672897402
+    second: BOLTUND_5
+  - first:
+      213: -8871447095842082518
+    second: BOLTUND_6
+  - first:
+      213: 8518603041586396982
+    second: BOLTUND_7
+  - first:
+      213: 7596480609780040357
+    second: BOLTUND_8
+  - first:
+      213: -2540196872482897886
+    second: BOLTUND_9
+  - first:
+      213: 4289135185715059347
+    second: BOLTUND_10
+  - first:
+      213: 596158039266651555
+    second: BOLTUND_11
+  - first:
+      213: 5107079535750761071
+    second: BOLTUND_12
+  - first:
+      213: 3996525475699452164
+    second: BOLTUND_13
+  - first:
+      213: 3931453159651485050
+    second: BOLTUND_14
+  - first:
+      213: -3664403197885787040
+    second: BOLTUND_15
+  - first:
+      213: -8364186255885266998
+    second: BOLTUND_16
+  - first:
+      213: 6888827143358964637
+    second: BOLTUND_17
+  - first:
+      213: -8157277738228644717
+    second: BOLTUND_18
+  - first:
+      213: -6180406068028365346
+    second: BOLTUND_19
+  - first:
+      213: -5954771022916236636
+    second: BOLTUND_20
+  - first:
+      213: -1273748785600158293
+    second: BOLTUND_21
+  - first:
+      213: -7046805558217518042
+    second: BOLTUND_22
+  - first:
+      213: 5737720437256127547
+    second: BOLTUND_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BOLTUND_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 11
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b54712e57c97bdc0800000000000000
+      internalID: -3623255345077992009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 11
+        width: 64
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc93b981dfdcba2c0800000000000000
+      internalID: -4419212122410763825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_2
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 11
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6931222ce5686c0800000000000000
+      internalID: -4141518619432216911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_3
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 11
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387e703bacfc30770800000000000000
+      internalID: 8575926584937539459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_4
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 11
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e74147935ecc5630800000000000000
+      internalID: 3917232634320734182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_5
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 11
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686d7b8b9b67781f0800000000000000
+      internalID: -1042734248672897402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_6
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 11
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2179a88ed942e480800000000000000
+      internalID: -8871447095842082518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_7
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 11
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fb1543558283670800000000000000
+      internalID: 8518603041586396982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_8
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 11
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a20511edde1c6960800000000000000
+      internalID: 7596480609780040357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_9
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 11
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220491c27686fbcd0800000000000000
+      internalID: -2540196872482897886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_10
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 11
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39adc220ab1168b30800000000000000
+      internalID: 4289135185715059347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_11
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 11
+        width: 64
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad6b70049af54800800000000000000
+      internalID: 596158039266651555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_12
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 11
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a471087cdffd640800000000000000
+      internalID: 5107079535750761071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_13
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 11
+        width: 64
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4096dd2eeb2867730800000000000000
+      internalID: 3996525475699452164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_14
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 11
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a752d18a1d35f8630800000000000000
+      internalID: 3931453159651485050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_15
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 11
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0645634d4bc652dc0800000000000000
+      internalID: -3664403197885787040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_16
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 11
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf01c66ae07ceb80800000000000000
+      internalID: -8364186255885266998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_17
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 11
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93eafec9c70a9f50800000000000000
+      internalID: 6888827143358964637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_18
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 11
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3940eaebd178bce80800000000000000
+      internalID: -8157277738228644717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_19
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 11
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed520832d69ca3aa0800000000000000
+      internalID: -6180406068028365346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_20
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 11
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aac94ced476c5da0800000000000000
+      internalID: -5954771022916236636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_21
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 11
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5a7356a3cb25ee0800000000000000
+      internalID: -1273748785600158293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_22
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 11
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624523d2ea7b43e90800000000000000
+      internalID: -7046805558217518042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BOLTUND_23
+      rect:
+        serializedVersion: 2
+        x: 2226
+        y: 11
+        width: 64
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b348623865a70af40800000000000000
+      internalID: 5737720437256127547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BOLTUND_0: -3623255345077992009
+      BOLTUND_1: -4419212122410763825
+      BOLTUND_10: 4289135185715059347
+      BOLTUND_11: 596158039266651555
+      BOLTUND_12: 5107079535750761071
+      BOLTUND_13: 3996525475699452164
+      BOLTUND_14: 3931453159651485050
+      BOLTUND_15: -3664403197885787040
+      BOLTUND_16: -8364186255885266998
+      BOLTUND_17: 6888827143358964637
+      BOLTUND_18: -8157277738228644717
+      BOLTUND_19: -6180406068028365346
+      BOLTUND_2: -4141518619432216911
+      BOLTUND_20: -5954771022916236636
+      BOLTUND_21: -1273748785600158293
+      BOLTUND_22: -7046805558217518042
+      BOLTUND_23: 5737720437256127547
+      BOLTUND_3: 8575926584937539459
+      BOLTUND_4: 3917232634320734182
+      BOLTUND_5: -1042734248672897402
+      BOLTUND_6: -8871447095842082518
+      BOLTUND_7: 8518603041586396982
+      BOLTUND_8: 7596480609780040357
+      BOLTUND_9: -2540196872482897886
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

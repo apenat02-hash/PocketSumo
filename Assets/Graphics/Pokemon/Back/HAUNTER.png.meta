@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: 9cec39916d21e8e4ea0576fb19ed3de4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1187936239844330004
+    second: HAUNTER_0
+  - first:
+      213: -5527521894330675250
+    second: HAUNTER_1
+  - first:
+      213: 6850448609788662482
+    second: HAUNTER_2
+  - first:
+      213: 7811182203670340397
+    second: HAUNTER_3
+  - first:
+      213: 8244601906583008624
+    second: HAUNTER_4
+  - first:
+      213: 6339054593255017733
+    second: HAUNTER_5
+  - first:
+      213: 2993077748890269850
+    second: HAUNTER_6
+  - first:
+      213: -45108008905259125
+    second: HAUNTER_7
+  - first:
+      213: 6086201192798564964
+    second: HAUNTER_8
+  - first:
+      213: -1067193431501163072
+    second: HAUNTER_9
+  - first:
+      213: -5575882680419250625
+    second: HAUNTER_10
+  - first:
+      213: -8448690933295804874
+    second: HAUNTER_11
+  - first:
+      213: 739514705366826764
+    second: HAUNTER_12
+  - first:
+      213: 2776514252377329813
+    second: HAUNTER_13
+  - first:
+      213: 2983953968153452852
+    second: HAUNTER_14
+  - first:
+      213: 7652283311489645707
+    second: HAUNTER_15
+  - first:
+      213: 3923267853164353387
+    second: HAUNTER_16
+  - first:
+      213: -1939734253607508048
+    second: HAUNTER_17
+  - first:
+      213: -4581230742937359055
+    second: HAUNTER_18
+  - first:
+      213: 5753792910340230403
+    second: HAUNTER_19
+  - first:
+      213: 266947128973440256
+    second: HAUNTER_20
+  - first:
+      213: -3379136714567436231
+    second: HAUNTER_21
+  - first:
+      213: -950146953937855420
+    second: HAUNTER_22
+  - first:
+      213: -8898863522835864425
+    second: HAUNTER_23
+  - first:
+      213: -2220860611459493288
+    second: HAUNTER_24
+  - first:
+      213: 8303024775409878564
+    second: HAUNTER_25
+  - first:
+      213: -1659139624081202699
+    second: HAUNTER_26
+  - first:
+      213: -712602122026132798
+    second: HAUNTER_27
+  - first:
+      213: -434106790885221193
+    second: HAUNTER_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HAUNTER_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 33
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a0cb757b56c7010800000000000000
+      internalID: 1187936239844330004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 33
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfc9388f1c4a43b0800000000000000
+      internalID: -5527521894330675250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 30
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2958227bea11f50800000000000000
+      internalID: 6850448609788662482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_3
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 28
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23af9d24d4e66c60800000000000000
+      internalID: 7811182203670340397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_4
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 24
+        width: 79
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075736490c5ba6270800000000000000
+      internalID: 8244601906583008624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_5
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 24
+        width: 79
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d06ca1198d8f750800000000000000
+      internalID: 6339054593255017733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_6
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 23
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98fab7ca5c898920800000000000000
+      internalID: 2993077748890269850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_7
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 22
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b874da0418ebf5ff0800000000000000
+      internalID: -45108008905259125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_8
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 20
+        width: 64
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46231502db7867450800000000000000
+      internalID: 6086201192798564964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_9
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 20
+        width: 64
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c53eb07a319031f0800000000000000
+      internalID: -1067193431501163072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_10
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 25
+        width: 57
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e8b549e3c7e92b0800000000000000
+      internalID: -5575882680419250625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_11
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 18
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e07d7fb5830ca80800000000000000
+      internalID: -8448690933295804874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_12
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 23
+        width: 57
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f3197d4b8434a00800000000000000
+      internalID: 739514705366826764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_13
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 16
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59092ce7009288620800000000000000
+      internalID: 2776514252377329813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_14
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 14
+        width: 78
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43167e90352296920800000000000000
+      internalID: 2983953968153452852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_15
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 14
+        width: 78
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c7df5d02f523a60800000000000000
+      internalID: 7652283311489645707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_16
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 16
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67129a735f327630800000000000000
+      internalID: 3923267853164353387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_17
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 18
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7211739fda415e0800000000000000
+      internalID: -1939734253607508048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_18
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 11
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13dae1569e23c60c0800000000000000
+      internalID: -4581230742937359055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_19
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 15
+        width: 78
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d8df3ca2499df40800000000000000
+      internalID: 5753792910340230403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_20
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 15
+        width: 78
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005b54cdff264b300800000000000000
+      internalID: 266947128973440256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_21
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 18
+        width: 74
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9383ab0cf05ea11d0800000000000000
+      internalID: -3379136714567436231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_22
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 19
+        width: 74
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c5d16216660d2f0800000000000000
+      internalID: -950146953937855420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_23
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 23
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794efa036c2e08480800000000000000
+      internalID: -8898863522835864425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_24
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 23
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852dc4e5a0bed21e0800000000000000
+      internalID: -2220860611459493288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_25
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 27
+        width: 67
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426c29bba054a3370800000000000000
+      internalID: 8303024775409878564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_26
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 28
+        width: 67
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f16dd96d4d89f8e0800000000000000
+      internalID: -1659139624081202699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_27
+      rect:
+        serializedVersion: 2
+        x: 2172
+        y: 31
+        width: 67
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca517245245c16f0800000000000000
+      internalID: -712602122026132798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HAUNTER_28
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 9
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc93b67c2eb9f9f0800000000000000
+      internalID: -434106790885221193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HAUNTER_0: 1187936239844330004
+      HAUNTER_1: -5527521894330675250
+      HAUNTER_10: -5575882680419250625
+      HAUNTER_11: -8448690933295804874
+      HAUNTER_12: 739514705366826764
+      HAUNTER_13: 2776514252377329813
+      HAUNTER_14: 2983953968153452852
+      HAUNTER_15: 7652283311489645707
+      HAUNTER_16: 3923267853164353387
+      HAUNTER_17: -1939734253607508048
+      HAUNTER_18: -4581230742937359055
+      HAUNTER_19: 5753792910340230403
+      HAUNTER_2: 6850448609788662482
+      HAUNTER_20: 266947128973440256
+      HAUNTER_21: -3379136714567436231
+      HAUNTER_22: -950146953937855420
+      HAUNTER_23: -8898863522835864425
+      HAUNTER_24: -2220860611459493288
+      HAUNTER_25: 8303024775409878564
+      HAUNTER_26: -1659139624081202699
+      HAUNTER_27: -712602122026132798
+      HAUNTER_28: -434106790885221193
+      HAUNTER_3: 7811182203670340397
+      HAUNTER_4: 8244601906583008624
+      HAUNTER_5: 6339054593255017733
+      HAUNTER_6: 2993077748890269850
+      HAUNTER_7: -45108008905259125
+      HAUNTER_8: 6086201192798564964
+      HAUNTER_9: -1067193431501163072
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 09bef64f5d164124780d1d459cbd857a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -537451865786571084
+    second: TATSUGIRI_4_0
+  - first:
+      213: -7480495549564269787
+    second: TATSUGIRI_4_1
+  - first:
+      213: 991730705148997075
+    second: TATSUGIRI_4_2
+  - first:
+      213: -8521610083400872606
+    second: TATSUGIRI_4_3
+  - first:
+      213: 1792779206117071481
+    second: TATSUGIRI_4_4
+  - first:
+      213: -4637789061136170944
+    second: TATSUGIRI_4_5
+  - first:
+      213: 5389170916662662649
+    second: TATSUGIRI_4_6
+  - first:
+      213: 3255456615271640833
+    second: TATSUGIRI_4_7
+  - first:
+      213: 7281823901167617316
+    second: TATSUGIRI_4_8
+  - first:
+      213: 2988112788133486044
+    second: TATSUGIRI_4_9
+  - first:
+      213: -3308937850341871769
+    second: TATSUGIRI_4_10
+  - first:
+      213: 6014893370593307598
+    second: TATSUGIRI_4_11
+  - first:
+      213: -5566261630945793755
+    second: TATSUGIRI_4_12
+  - first:
+      213: 6640087730992670766
+    second: TATSUGIRI_4_13
+  - first:
+      213: -6402190104586215819
+    second: TATSUGIRI_4_14
+  - first:
+      213: -1710358184967685605
+    second: TATSUGIRI_4_15
+  - first:
+      213: 2371322499143428542
+    second: TATSUGIRI_4_16
+  - first:
+      213: 3775928788520386265
+    second: TATSUGIRI_4_17
+  - first:
+      213: 3877747643476587369
+    second: TATSUGIRI_4_18
+  - first:
+      213: 8430589966224899919
+    second: TATSUGIRI_4_19
+  - first:
+      213: 2292977202537562934
+    second: TATSUGIRI_4_20
+  - first:
+      213: -2133711797809328254
+    second: TATSUGIRI_4_21
+  - first:
+      213: 2225844104189398637
+    second: TATSUGIRI_4_22
+  - first:
+      213: -4548153119555151436
+    second: TATSUGIRI_4_23
+  - first:
+      213: 3842997484126874419
+    second: TATSUGIRI_4_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TATSUGIRI_4_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 25
+        width: 99
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6abe720669a88f0800000000000000
+      internalID: -537451865786571084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_1
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 25
+        width: 100
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bc4585ee0ff2890800000000000000
+      internalID: -7480495549564269787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_2
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 26
+        width: 100
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dde04962d553cd00800000000000000
+      internalID: 991730705148997075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_3
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 26
+        width: 101
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d018057c82db980800000000000000
+      internalID: -8521610083400872606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_4
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 26
+        width: 101
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a905d703b31e810800000000000000
+      internalID: 1792779206117071481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_5
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 27
+        width: 103
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04049c3cb6343afb0800000000000000
+      internalID: -4637789061136170944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_6
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 27
+        width: 103
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f55b89456e2aca40800000000000000
+      internalID: 5389170916662662649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_7
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 27
+        width: 104
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f26fe1b84bd2d20800000000000000
+      internalID: 3255456615271640833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_8
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 27
+        width: 104
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4258b02e14c3e0560800000000000000
+      internalID: 7281823901167617316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_9
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 27
+        width: 104
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd9f75cfb8e77920800000000000000
+      internalID: 2988112788133486044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_10
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 27
+        width: 103
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f278e7e8a4412d0800000000000000
+      internalID: -3308937850341871769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_11
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 27
+        width: 103
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbe01cf6a1397350800000000000000
+      internalID: 6014893370593307598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_12
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 26
+        width: 101
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529e698b98aa0c2b0800000000000000
+      internalID: -5566261630945793755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_13
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 26
+        width: 101
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e286f335c94562c50800000000000000
+      internalID: 6640087730992670766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_14
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 26
+        width: 100
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e1e97250ad627a0800000000000000
+      internalID: -6402190104586215819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_15
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 26
+        width: 100
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ab15aea469348e0800000000000000
+      internalID: -1710358184967685605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_16
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 26
+        width: 101
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9e559cf31a8e020800000000000000
+      internalID: 2371322499143428542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_17
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 26
+        width: 103
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9debde83a3bc66430800000000000000
+      internalID: 3775928788520386265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_18
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 26
+        width: 104
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963b702cfe680d530800000000000000
+      internalID: 3877747643476587369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_19
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 26
+        width: 104
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fbec738e87ff470800000000000000
+      internalID: 8430589966224899919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_20
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 26
+        width: 104
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6330253fd9a42df10800000000000000
+      internalID: 2292977202537562934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_21
+      rect:
+        serializedVersion: 2
+        x: 2356
+        y: 25
+        width: 103
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fc38ebc688362e0800000000000000
+      internalID: -2133711797809328254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_22
+      rect:
+        serializedVersion: 2
+        x: 2468
+        y: 25
+        width: 103
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e4b937b69c3ee10800000000000000
+      internalID: 2225844104189398637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_23
+      rect:
+        serializedVersion: 2
+        x: 2581
+        y: 25
+        width: 101
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b994dcb5d6b1e0c0800000000000000
+      internalID: -4548153119555151436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TATSUGIRI_4_24
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 25
+        width: 100
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b2a1ac9d1155530800000000000000
+      internalID: 3842997484126874419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TATSUGIRI_4_0: -537451865786571084
+      TATSUGIRI_4_1: -7480495549564269787
+      TATSUGIRI_4_10: -3308937850341871769
+      TATSUGIRI_4_11: 6014893370593307598
+      TATSUGIRI_4_12: -5566261630945793755
+      TATSUGIRI_4_13: 6640087730992670766
+      TATSUGIRI_4_14: -6402190104586215819
+      TATSUGIRI_4_15: -1710358184967685605
+      TATSUGIRI_4_16: 2371322499143428542
+      TATSUGIRI_4_17: 3775928788520386265
+      TATSUGIRI_4_18: 3877747643476587369
+      TATSUGIRI_4_19: 8430589966224899919
+      TATSUGIRI_4_2: 991730705148997075
+      TATSUGIRI_4_20: 2292977202537562934
+      TATSUGIRI_4_21: -2133711797809328254
+      TATSUGIRI_4_22: 2225844104189398637
+      TATSUGIRI_4_23: -4548153119555151436
+      TATSUGIRI_4_24: 3842997484126874419
+      TATSUGIRI_4_3: -8521610083400872606
+      TATSUGIRI_4_4: 1792779206117071481
+      TATSUGIRI_4_5: -4637789061136170944
+      TATSUGIRI_4_6: 5389170916662662649
+      TATSUGIRI_4_7: 3255456615271640833
+      TATSUGIRI_4_8: 7281823901167617316
+      TATSUGIRI_4_9: 2988112788133486044
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

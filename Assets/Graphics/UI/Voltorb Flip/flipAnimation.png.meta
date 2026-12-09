@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 60589ff79410fcc4e9755786b7bf4ad3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8635836484665251803
+    second: flipAnimation_0
+  - first:
+      213: -6459485384218565082
+    second: flipAnimation_1
+  - first:
+      213: -6477680684009589676
+    second: flipAnimation_2
+  - first:
+      213: 79229779707078342
+    second: flipAnimation_3
+  - first:
+      213: 2381202916938568274
+    second: flipAnimation_4
+  - first:
+      213: 2251472513826830524
+    second: flipAnimation_5
+  - first:
+      213: 1645328480071165465
+    second: flipAnimation_6
+  - first:
+      213: 2706806714931149466
+    second: flipAnimation_7
+  - first:
+      213: -6010682849649061194
+    second: flipAnimation_8
+  - first:
+      213: -153962397648437368
+    second: flipAnimation_9
+  - first:
+      213: 588336480022438477
+    second: flipAnimation_10
+  - first:
+      213: 3588686869413054926
+    second: flipAnimation_11
+  - first:
+      213: 4481847324897856427
+    second: flipAnimation_12
+  - first:
+      213: -6160119192805108094
+    second: flipAnimation_13
+  - first:
+      213: -2113260945289305827
+    second: flipAnimation_14
+  - first:
+      213: 7054109907972841098
+    second: flipAnimation_15
+  - first:
+      213: -6778397467518705844
+    second: flipAnimation_16
+  - first:
+      213: 8604924076169761828
+    second: flipAnimation_17
+  - first:
+      213: -2733747597533293379
+    second: flipAnimation_18
+  - first:
+      213: -4948832189235967483
+    second: flipAnimation_19
+  - first:
+      213: -961567523819370417
+    second: flipAnimation_20
+  - first:
+      213: -4058936426244742526
+    second: flipAnimation_21
+  - first:
+      213: -1622547037073646752
+    second: flipAnimation_22
+  - first:
+      213: 9011302484973093443
+    second: flipAnimation_23
+  - first:
+      213: 5340327108381368017
+    second: flipAnimation_24
+  - first:
+      213: 7487903260316163695
+    second: flipAnimation_25
+  - first:
+      213: 294497263360452026
+    second: flipAnimation_26
+  - first:
+      213: -940780832866235758
+    second: flipAnimation_27
+  - first:
+      213: 2773489689530956795
+    second: flipAnimation_28
+  - first:
+      213: -3324471118277133997
+    second: flipAnimation_29
+  - first:
+      213: 3041449918187474174
+    second: flipAnimation_30
+  - first:
+      213: 1764225275528107015
+    second: flipAnimation_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flipAnimation_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 63
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd794d63787a8d770800000000000000
+      internalID: 8635836484665251803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 65
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62623d1544c4b56a0800000000000000
+      internalID: -6459485384218565082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 71
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454f235fcb7aa16a0800000000000000
+      internalID: -6477680684009589676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_3
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 65
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6a21b901b791100800000000000000
+      internalID: 79229779707078342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_4
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 73
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2525f32df6bbb0120800000000000000
+      internalID: 2381202916938568274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_5
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 79
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb834309256de3f10800000000000000
+      internalID: 2251472513826830524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_6
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 73
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916a979098165d610800000000000000
+      internalID: 1645328480071165465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_7
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 75
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9afc1fad52809520800000000000000
+      internalID: 2706806714931149466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_8
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 83
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b292215bc3c59ca0800000000000000
+      internalID: -6010682849649061194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_9
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 75
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fb56bd3040dddf0800000000000000
+      internalID: -153962397648437368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_10
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 57
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42242459e03a2800800000000000000
+      internalID: 588336480022438477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_11
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 57
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9497da1b39dc130800000000000000
+      internalID: 3588686869413054926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 41
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab421a6568b23e30800000000000000
+      internalID: 4481847324897856427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_13
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 41
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28619ca5b3cd28aa0800000000000000
+      internalID: -6160119192805108094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_14
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 43
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d112356ed503ca2e0800000000000000
+      internalID: -2113260945289305827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_15
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 43
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ed847469b35e160800000000000000
+      internalID: 7054109907972841098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_16
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 45
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fd322ba6b4ee1a0800000000000000
+      internalID: -6778397467518705844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_17
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 45
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4241e4f3bd4da6770800000000000000
+      internalID: 8604924076169761828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_18
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 45
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db453774b07cf0ad0800000000000000
+      internalID: -2733747597533293379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_19
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 45
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a429b0857325bb0800000000000000
+      internalID: -4948832189235967483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_20
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 17
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48c1338e63d7a2f0800000000000000
+      internalID: -961567523819370417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_21
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 11
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282e9c353d2cba7c0800000000000000
+      internalID: -4058936426244742526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_22
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 17
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bdcdff01e8b79e0800000000000000
+      internalID: -1622547037073646752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_23
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 13
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3428a6cbdd39e0d70800000000000000
+      internalID: 9011302484973093443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_24
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 7
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ded577f537ac1a40800000000000000
+      internalID: 5340327108381368017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_25
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 13
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e52a7b7506ae760800000000000000
+      internalID: 7487903260316163695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_26
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 11
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5ace163b3461400800000000000000
+      internalID: 294497263360452026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_27
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 3
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a038521dca1f2f0800000000000000
+      internalID: -940780832866235758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_28
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 11
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb73b49d2a6d7620800000000000000
+      internalID: 2773489689530956795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_29
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 9
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359bb09b12b1dd1d0800000000000000
+      internalID: -3324471118277133997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_30
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 9
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc84b71696653a20800000000000000
+      internalID: 3041449918187474174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flipAnimation_31
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 0
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7045e937a89cb7810800000000000000
+      internalID: 1764225275528107015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flipAnimation_0: 8635836484665251803
+      flipAnimation_1: -6459485384218565082
+      flipAnimation_10: 588336480022438477
+      flipAnimation_11: 3588686869413054926
+      flipAnimation_12: 4481847324897856427
+      flipAnimation_13: -6160119192805108094
+      flipAnimation_14: -2113260945289305827
+      flipAnimation_15: 7054109907972841098
+      flipAnimation_16: -6778397467518705844
+      flipAnimation_17: 8604924076169761828
+      flipAnimation_18: -2733747597533293379
+      flipAnimation_19: -4948832189235967483
+      flipAnimation_2: -6477680684009589676
+      flipAnimation_20: -961567523819370417
+      flipAnimation_21: -4058936426244742526
+      flipAnimation_22: -1622547037073646752
+      flipAnimation_23: 9011302484973093443
+      flipAnimation_24: 5340327108381368017
+      flipAnimation_25: 7487903260316163695
+      flipAnimation_26: 294497263360452026
+      flipAnimation_27: -940780832866235758
+      flipAnimation_28: 2773489689530956795
+      flipAnimation_29: -3324471118277133997
+      flipAnimation_3: 79229779707078342
+      flipAnimation_30: 3041449918187474174
+      flipAnimation_31: 1764225275528107015
+      flipAnimation_4: 2381202916938568274
+      flipAnimation_5: 2251472513826830524
+      flipAnimation_6: 1645328480071165465
+      flipAnimation_7: 2706806714931149466
+      flipAnimation_8: -6010682849649061194
+      flipAnimation_9: -153962397648437368
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

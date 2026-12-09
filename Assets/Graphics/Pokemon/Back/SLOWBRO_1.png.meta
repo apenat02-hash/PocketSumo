@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 1d2bfcd7901848249a5e11ec940b4cfa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1640529539690717323
+    second: SLOWBRO_1_0
+  - first:
+      213: 1935915454473167529
+    second: SLOWBRO_1_1
+  - first:
+      213: 6808048941947434171
+    second: SLOWBRO_1_2
+  - first:
+      213: -929564824912217078
+    second: SLOWBRO_1_3
+  - first:
+      213: -8139876026883401088
+    second: SLOWBRO_1_4
+  - first:
+      213: 5058121778033688153
+    second: SLOWBRO_1_5
+  - first:
+      213: 6254853405643918635
+    second: SLOWBRO_1_6
+  - first:
+      213: 5249398492996475528
+    second: SLOWBRO_1_7
+  - first:
+      213: 1674081878219950560
+    second: SLOWBRO_1_8
+  - first:
+      213: -3354951012081440786
+    second: SLOWBRO_1_9
+  - first:
+      213: -437607429925942948
+    second: SLOWBRO_1_10
+  - first:
+      213: 4678219770047303475
+    second: SLOWBRO_1_11
+  - first:
+      213: -4925359591525148686
+    second: SLOWBRO_1_12
+  - first:
+      213: -3578649808234826456
+    second: SLOWBRO_1_13
+  - first:
+      213: 2001964796578738569
+    second: SLOWBRO_1_14
+  - first:
+      213: -1662232772559215300
+    second: SLOWBRO_1_15
+  - first:
+      213: 1382784323122346174
+    second: SLOWBRO_1_16
+  - first:
+      213: -4458070360481887784
+    second: SLOWBRO_1_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SLOWBRO_1_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 6
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80ecc8ace454c610800000000000000
+      internalID: 1640529539690717323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 6
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2ef0359d0cdda10800000000000000
+      internalID: 1935915454473167529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 6
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4304e217c0b7e50800000000000000
+      internalID: 6808048941947434171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_3
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 6
+        width: 69
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cb86f77b58913f0800000000000000
+      internalID: -929564824912217078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_4
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 6
+        width: 69
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a95e561e9590f80800000000000000
+      internalID: -8139876026883401088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_5
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 6
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e7d5245fe023640800000000000000
+      internalID: 5058121778033688153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_6
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 6
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d4c856804bdc650800000000000000
+      internalID: 6254853405643918635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_7
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 6
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a968bed1c99d840800000000000000
+      internalID: 5249398492996475528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_8
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 6
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9083c39988b3710800000000000000
+      internalID: 1674081878219950560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_9
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 6
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee76c0e64d1d071d0800000000000000
+      internalID: -3354951012081440786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_10
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 6
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59413c6c5e4de9f0800000000000000
+      internalID: -437607429925942948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_11
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 6
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f01e638106ce040800000000000000
+      internalID: 4678219770047303475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_12
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 6
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f794141c8b95abb0800000000000000
+      internalID: -4925359591525148686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_13
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 6
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825b4acb5f4165ec0800000000000000
+      internalID: -3578649808234826456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_14
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 6
+        width: 69
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981b9e8206868cb10800000000000000
+      internalID: 2001964796578738569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_15
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 6
+        width: 69
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c356899a9109ee8e0800000000000000
+      internalID: -1662232772559215300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_16
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 6
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8bfacf303a03310800000000000000
+      internalID: 1382784323122346174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLOWBRO_1_17
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 6
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d987c380a0c122c0800000000000000
+      internalID: -4458070360481887784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SLOWBRO_1_0: 1640529539690717323
+      SLOWBRO_1_1: 1935915454473167529
+      SLOWBRO_1_10: -437607429925942948
+      SLOWBRO_1_11: 4678219770047303475
+      SLOWBRO_1_12: -4925359591525148686
+      SLOWBRO_1_13: -3578649808234826456
+      SLOWBRO_1_14: 2001964796578738569
+      SLOWBRO_1_15: -1662232772559215300
+      SLOWBRO_1_16: 1382784323122346174
+      SLOWBRO_1_17: -4458070360481887784
+      SLOWBRO_1_2: 6808048941947434171
+      SLOWBRO_1_3: -929564824912217078
+      SLOWBRO_1_4: -8139876026883401088
+      SLOWBRO_1_5: 5058121778033688153
+      SLOWBRO_1_6: 6254853405643918635
+      SLOWBRO_1_7: 5249398492996475528
+      SLOWBRO_1_8: 1674081878219950560
+      SLOWBRO_1_9: -3354951012081440786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

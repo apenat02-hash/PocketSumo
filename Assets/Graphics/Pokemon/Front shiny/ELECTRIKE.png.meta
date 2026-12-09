@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 54f386dac9e01c04c9d42af70117d422
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2703266713445248930
+    second: ELECTRIKE_0
+  - first:
+      213: -7615613767623559794
+    second: ELECTRIKE_1
+  - first:
+      213: 4523181281966347387
+    second: ELECTRIKE_2
+  - first:
+      213: 2464762372939244678
+    second: ELECTRIKE_3
+  - first:
+      213: -6184141742054934812
+    second: ELECTRIKE_4
+  - first:
+      213: -1636933183141754177
+    second: ELECTRIKE_5
+  - first:
+      213: 5890825032728064761
+    second: ELECTRIKE_6
+  - first:
+      213: -1248724445356228731
+    second: ELECTRIKE_7
+  - first:
+      213: -8301646367946072546
+    second: ELECTRIKE_8
+  - first:
+      213: 3646761913289071933
+    second: ELECTRIKE_9
+  - first:
+      213: 8794579837677597
+    second: ELECTRIKE_10
+  - first:
+      213: 30004426448776818
+    second: ELECTRIKE_11
+  - first:
+      213: -5085245933816951460
+    second: ELECTRIKE_12
+  - first:
+      213: -3057857208386703871
+    second: ELECTRIKE_13
+  - first:
+      213: 1168525420122032492
+    second: ELECTRIKE_14
+  - first:
+      213: 5413763809935666689
+    second: ELECTRIKE_15
+  - first:
+      213: -4761221815358970386
+    second: ELECTRIKE_16
+  - first:
+      213: 4814403187099470979
+    second: ELECTRIKE_17
+  - first:
+      213: 889821885963164560
+    second: ELECTRIKE_18
+  - first:
+      213: 4247480723436601635
+    second: ELECTRIKE_19
+  - first:
+      213: 2189796268369449451
+    second: ELECTRIKE_20
+  - first:
+      213: 4953571246567480334
+    second: ELECTRIKE_21
+  - first:
+      213: 6703148532597659382
+    second: ELECTRIKE_22
+  - first:
+      213: -7542756254145215106
+    second: ELECTRIKE_23
+  - first:
+      213: -4686536190205196804
+    second: ELECTRIKE_24
+  - first:
+      213: 4612902444924396401
+    second: ELECTRIKE_25
+  - first:
+      213: -73496881966298442
+    second: ELECTRIKE_26
+  - first:
+      213: 3889650941960651020
+    second: ELECTRIKE_27
+  - first:
+      213: -6095879666316366391
+    second: ELECTRIKE_28
+  - first:
+      213: -8964165280336751217
+    second: ELECTRIKE_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ELECTRIKE_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afaa0cd0cee38520800000000000000
+      internalID: 2703266713445248930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85393aa0a7ef4690800000000000000
+      internalID: -7615613767623559794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74dc4e396195ce30800000000000000
+      internalID: 4523181281966347387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684eaceb158943220800000000000000
+      internalID: 2464762372939244678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_4
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 6
+        width: 151
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e67620c9d38d2aa0800000000000000
+      internalID: -6184141742054934812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_5
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 6
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba49c951f17849e0800000000000000
+      internalID: -1636933183141754177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_6
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f23cb5082a60c150800000000000000
+      internalID: 5890825032728064761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_7
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ff134abb3abaee0800000000000000
+      internalID: -1248724445356228731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_8
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e99a3cc90aacc80800000000000000
+      internalID: -8301646367946072546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_9
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 6
+        width: 151
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dd40683a6eb9230800000000000000
+      internalID: 3646761913289071933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_10
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 6
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d107c2faf9e3f1000800000000000000
+      internalID: 8794579837677597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_11
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e2b2cedd89a6000800000000000000
+      internalID: 30004426448776818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_12
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d475714c39d69b0800000000000000
+      internalID: -5085245933816951460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_13
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e2e38f11f4095d0800000000000000
+      internalID: -3057857208386703871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_14
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 6
+        width: 151
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c694361bdaf673010800000000000000
+      internalID: 1168525420122032492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_15
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 6
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ea415708d812b40800000000000000
+      internalID: 5413763809935666689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_16
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee520b62cfdbcedb0800000000000000
+      internalID: -4761221815358970386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_17
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c829cd03230d240800000000000000
+      internalID: 4814403187099470979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_18
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bd3327a48495c00800000000000000
+      internalID: 889821885963164560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_19
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 6
+        width: 151
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32102ceb63512fa30800000000000000
+      internalID: 4247480723436601635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_20
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 6
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be113a2aa18b36e10800000000000000
+      internalID: 2189796268369449451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_21
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c5e39bdce9eb440800000000000000
+      internalID: 4953571246567480334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_22
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f61a2a531e560d50800000000000000
+      internalID: 6703148532597659382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_23
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75815c662fb25790800000000000000
+      internalID: -7542756254145215106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_24
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 6
+        width: 151
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf58ec35a2416feb0800000000000000
+      internalID: -4686536190205196804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_25
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 6
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173ef3d5552540040800000000000000
+      internalID: 4612902444924396401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_26
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bacc4aa9f2eafef0800000000000000
+      internalID: -73496881966298442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_27
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0104d76ce0daf530800000000000000
+      internalID: 3889650941960651020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_28
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 6
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdafa7adb5176ba0800000000000000
+      internalID: -6095879666316366391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ELECTRIKE_29
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 6
+        width: 100
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8553a5fb23e89380800000000000000
+      internalID: -8964165280336751217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ELECTRIKE_0: 2703266713445248930
+      ELECTRIKE_1: -7615613767623559794
+      ELECTRIKE_10: 8794579837677597
+      ELECTRIKE_11: 30004426448776818
+      ELECTRIKE_12: -5085245933816951460
+      ELECTRIKE_13: -3057857208386703871
+      ELECTRIKE_14: 1168525420122032492
+      ELECTRIKE_15: 5413763809935666689
+      ELECTRIKE_16: -4761221815358970386
+      ELECTRIKE_17: 4814403187099470979
+      ELECTRIKE_18: 889821885963164560
+      ELECTRIKE_19: 4247480723436601635
+      ELECTRIKE_2: 4523181281966347387
+      ELECTRIKE_20: 2189796268369449451
+      ELECTRIKE_21: 4953571246567480334
+      ELECTRIKE_22: 6703148532597659382
+      ELECTRIKE_23: -7542756254145215106
+      ELECTRIKE_24: -4686536190205196804
+      ELECTRIKE_25: 4612902444924396401
+      ELECTRIKE_26: -73496881966298442
+      ELECTRIKE_27: 3889650941960651020
+      ELECTRIKE_28: -6095879666316366391
+      ELECTRIKE_29: -8964165280336751217
+      ELECTRIKE_3: 2464762372939244678
+      ELECTRIKE_4: -6184141742054934812
+      ELECTRIKE_5: -1636933183141754177
+      ELECTRIKE_6: 5890825032728064761
+      ELECTRIKE_7: -1248724445356228731
+      ELECTRIKE_8: -8301646367946072546
+      ELECTRIKE_9: 3646761913289071933
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

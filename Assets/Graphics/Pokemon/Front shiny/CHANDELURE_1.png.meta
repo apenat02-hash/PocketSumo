@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 2fc0b71173c087f488c475f007946c6d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1885290029971762391
+    second: CHANDELURE_1_0
+  - first:
+      213: 6750319347822037014
+    second: CHANDELURE_1_1
+  - first:
+      213: 4343548731755590524
+    second: CHANDELURE_1_2
+  - first:
+      213: 5329132976548318090
+    second: CHANDELURE_1_3
+  - first:
+      213: 7521877091475565442
+    second: CHANDELURE_1_4
+  - first:
+      213: 8145797247350064205
+    second: CHANDELURE_1_5
+  - first:
+      213: -3743045263541353093
+    second: CHANDELURE_1_6
+  - first:
+      213: 5581501239638209137
+    second: CHANDELURE_1_7
+  - first:
+      213: -7413330773523246
+    second: CHANDELURE_1_8
+  - first:
+      213: -5643276047697858975
+    second: CHANDELURE_1_9
+  - first:
+      213: -4004391333457714190
+    second: CHANDELURE_1_10
+  - first:
+      213: -9166980188298794500
+    second: CHANDELURE_1_11
+  - first:
+      213: 7969748274771672545
+    second: CHANDELURE_1_12
+  - first:
+      213: 37967560332635879
+    second: CHANDELURE_1_13
+  - first:
+      213: 6849258324768859243
+    second: CHANDELURE_1_14
+  - first:
+      213: 1175569839964112729
+    second: CHANDELURE_1_15
+  - first:
+      213: -7801337487317007414
+    second: CHANDELURE_1_16
+  - first:
+      213: -7308938298539454178
+    second: CHANDELURE_1_17
+  - first:
+      213: 3194576050321159046
+    second: CHANDELURE_1_18
+  - first:
+      213: -1395824054612564425
+    second: CHANDELURE_1_19
+  - first:
+      213: 6194039690735600470
+    second: CHANDELURE_1_20
+  - first:
+      213: -2711118316739025311
+    second: CHANDELURE_1_21
+  - first:
+      213: 1040257414771397425
+    second: CHANDELURE_1_22
+  - first:
+      213: -790281891116149379
+    second: CHANDELURE_1_23
+  - first:
+      213: 3569694502974254203
+    second: CHANDELURE_1_24
+  - first:
+      213: -6097201748044165603
+    second: CHANDELURE_1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CHANDELURE_1_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 74
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc6d072b45e92a10800000000000000
+      internalID: 1885290029971762391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 74
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618016f9ea3fdad50800000000000000
+      internalID: 6750319347822037014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73f3e4fe82674c30800000000000000
+      internalID: 4343548731755590524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b8bfb0532e4f940800000000000000
+      internalID: 5329132976548318090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_4
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1
+        width: 73
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bac81bc53136860800000000000000
+      internalID: 7521877091475565442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_5
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1
+        width: 73
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44c7ac207fab0170800000000000000
+      internalID: 8145797247350064205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 2
+        width: 73
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75c8601a280e0cc0800000000000000
+      internalID: -3743045263541353093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_7
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 2
+        width: 73
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172b90e2ec9757d40800000000000000
+      internalID: 5581501239638209137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_8
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 2
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d444ac6d99a5eff0800000000000000
+      internalID: -7413330773523246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_9
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 2
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16eaf7f755e0fa1b0800000000000000
+      internalID: -5643276047697858975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_10
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 3
+        width: 67
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3a9936c4b8d68c0800000000000000
+      internalID: -4004391333457714190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_11
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 3
+        width: 67
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf92865661858c080800000000000000
+      internalID: -9166980188298794500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_12
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 3
+        width: 67
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed3c0394db3a9e60800000000000000
+      internalID: 7969748274771672545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_13
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 5
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee6d928b43e68000800000000000000
+      internalID: 37967560332635879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_14
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 5
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b642cbe48247d0f50800000000000000
+      internalID: 6849258324768859243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_15
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 6
+        width: 60
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95749bf7a86705010800000000000000
+      internalID: 1175569839964112729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_16
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 6
+        width: 60
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3088773e41cb390800000000000000
+      internalID: -7801337487317007414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_17
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 3
+        width: 67
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11de46875f619a90800000000000000
+      internalID: -7308938298539454178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_18
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 3
+        width: 67
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683fc5ffdf9655c20800000000000000
+      internalID: 3194576050321159046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_19
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 2
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7366fdfea6901ace0800000000000000
+      internalID: -1395824054612564425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_20
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 2
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65347f20846a5f550800000000000000
+      internalID: 6194039690735600470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_21
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 2
+        width: 73
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16627ba414c206ad0800000000000000
+      internalID: -2711118316739025311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_22
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 2
+        width: 73
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1335a627b9cbf6e00800000000000000
+      internalID: 1040257414771397425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_23
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 1
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75199f9eca5805f0800000000000000
+      internalID: -790281891116149379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_24
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 1
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ce176cc3a1a8130800000000000000
+      internalID: 3569694502974254203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHANDELURE_1_25
+      rect:
+        serializedVersion: 2
+        x: 2413
+        y: 0
+        width: 73
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ecfe38053626ba0800000000000000
+      internalID: -6097201748044165603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CHANDELURE_1_0: 1885290029971762391
+      CHANDELURE_1_1: 6750319347822037014
+      CHANDELURE_1_10: -4004391333457714190
+      CHANDELURE_1_11: -9166980188298794500
+      CHANDELURE_1_12: 7969748274771672545
+      CHANDELURE_1_13: 37967560332635879
+      CHANDELURE_1_14: 6849258324768859243
+      CHANDELURE_1_15: 1175569839964112729
+      CHANDELURE_1_16: -7801337487317007414
+      CHANDELURE_1_17: -7308938298539454178
+      CHANDELURE_1_18: 3194576050321159046
+      CHANDELURE_1_19: -1395824054612564425
+      CHANDELURE_1_2: 4343548731755590524
+      CHANDELURE_1_20: 6194039690735600470
+      CHANDELURE_1_21: -2711118316739025311
+      CHANDELURE_1_22: 1040257414771397425
+      CHANDELURE_1_23: -790281891116149379
+      CHANDELURE_1_24: 3569694502974254203
+      CHANDELURE_1_25: -6097201748044165603
+      CHANDELURE_1_3: 5329132976548318090
+      CHANDELURE_1_4: 7521877091475565442
+      CHANDELURE_1_5: 8145797247350064205
+      CHANDELURE_1_6: -3743045263541353093
+      CHANDELURE_1_7: 5581501239638209137
+      CHANDELURE_1_8: -7413330773523246
+      CHANDELURE_1_9: -5643276047697858975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

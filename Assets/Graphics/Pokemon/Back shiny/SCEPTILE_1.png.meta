@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: c37ac397c8d8f0f489a1ae312769b533
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1953352541352376508
+    second: SCEPTILE_1_0
+  - first:
+      213: -1229930023707097349
+    second: SCEPTILE_1_1
+  - first:
+      213: -4633691660730479349
+    second: SCEPTILE_1_2
+  - first:
+      213: -2578413870146905395
+    second: SCEPTILE_1_3
+  - first:
+      213: -3636279041298640619
+    second: SCEPTILE_1_4
+  - first:
+      213: 2225520039284387489
+    second: SCEPTILE_1_5
+  - first:
+      213: -340486218140923297
+    second: SCEPTILE_1_6
+  - first:
+      213: -1900889944746271885
+    second: SCEPTILE_1_7
+  - first:
+      213: -9106892238920192863
+    second: SCEPTILE_1_8
+  - first:
+      213: -6745800370450088935
+    second: SCEPTILE_1_9
+  - first:
+      213: 3525835506684624136
+    second: SCEPTILE_1_10
+  - first:
+      213: -3064000295328121423
+    second: SCEPTILE_1_11
+  - first:
+      213: 6946169654800187114
+    second: SCEPTILE_1_12
+  - first:
+      213: -3530915083542571150
+    second: SCEPTILE_1_13
+  - first:
+      213: -3883288801167048020
+    second: SCEPTILE_1_14
+  - first:
+      213: -3053557829166888197
+    second: SCEPTILE_1_15
+  - first:
+      213: 9093329168893396881
+    second: SCEPTILE_1_16
+  - first:
+      213: -7779931549450708256
+    second: SCEPTILE_1_17
+  - first:
+      213: -6486902261811174345
+    second: SCEPTILE_1_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SCEPTILE_1_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 6
+        width: 98
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447c593863c44e4e0800000000000000
+      internalID: -1953352541352376508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 6
+        width: 96
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6c95ee8296eeee0800000000000000
+      internalID: -1229930023707097349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_2
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 6
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d48732cf1d1bfb0800000000000000
+      internalID: -4633691660730479349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_3
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 6
+        width: 96
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca14f10f32a73cd0800000000000000
+      internalID: -2578413870146905395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_4
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 6
+        width: 98
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511523f4a77598dc0800000000000000
+      internalID: -3636279041298640619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_5
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 6
+        width: 96
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae2f063fa2a2ee10800000000000000
+      internalID: 2225520039284387489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_6
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 6
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a4bcca699564bf0800000000000000
+      internalID: -340486218140923297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_7
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 6
+        width: 96
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b5946aaaeae95e0800000000000000
+      internalID: -1900889944746271885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_8
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 6
+        width: 98
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac666352c1dd9180800000000000000
+      internalID: -9106892238920192863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_9
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 6
+        width: 96
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cbf99cd4a1262a0800000000000000
+      internalID: -6745800370450088935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_10
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 6
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d756076b84ee030800000000000000
+      internalID: 3525835506684624136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_11
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 6
+        width: 96
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd764517fb7a75d0800000000000000
+      internalID: -3064000295328121423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_12
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 6
+        width: 98
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee76f7af70c56060800000000000000
+      internalID: 6946169654800187114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_13
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 6
+        width: 95
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2775069607baffec0800000000000000
+      internalID: -3530915083542571150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_14
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 6
+        width: 94
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca28f2ee869cb1ac0800000000000000
+      internalID: -3883288801167048020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_15
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 6
+        width: 95
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa056335559f95d0800000000000000
+      internalID: -3053557829166888197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_16
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 6
+        width: 97
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197c69953bef13e70800000000000000
+      internalID: 9093329168893396881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_17
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 6
+        width: 95
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ead222c971280490800000000000000
+      internalID: -7779931549450708256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SCEPTILE_1_18
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 6
+        width: 96
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734211013c4e9f5a0800000000000000
+      internalID: -6486902261811174345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SCEPTILE_1_0: -1953352541352376508
+      SCEPTILE_1_1: -1229930023707097349
+      SCEPTILE_1_10: 3525835506684624136
+      SCEPTILE_1_11: -3064000295328121423
+      SCEPTILE_1_12: 6946169654800187114
+      SCEPTILE_1_13: -3530915083542571150
+      SCEPTILE_1_14: -3883288801167048020
+      SCEPTILE_1_15: -3053557829166888197
+      SCEPTILE_1_16: 9093329168893396881
+      SCEPTILE_1_17: -7779931549450708256
+      SCEPTILE_1_18: -6486902261811174345
+      SCEPTILE_1_2: -4633691660730479349
+      SCEPTILE_1_3: -2578413870146905395
+      SCEPTILE_1_4: -3636279041298640619
+      SCEPTILE_1_5: 2225520039284387489
+      SCEPTILE_1_6: -340486218140923297
+      SCEPTILE_1_7: -1900889944746271885
+      SCEPTILE_1_8: -9106892238920192863
+      SCEPTILE_1_9: -6745800370450088935
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: 06bca83d5b946fe4485852e5a4cc4b30
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8113406426950088327
+    second: MISMAGIUS_0
+  - first:
+      213: -7352055210854282286
+    second: MISMAGIUS_1
+  - first:
+      213: -3596777624442723472
+    second: MISMAGIUS_2
+  - first:
+      213: -3152297214698285911
+    second: MISMAGIUS_3
+  - first:
+      213: 7274057810417846819
+    second: MISMAGIUS_4
+  - first:
+      213: -6848544823040105949
+    second: MISMAGIUS_5
+  - first:
+      213: -7675743261291764337
+    second: MISMAGIUS_6
+  - first:
+      213: -4763226585379500068
+    second: MISMAGIUS_7
+  - first:
+      213: -1400417924336433004
+    second: MISMAGIUS_8
+  - first:
+      213: -8328412636036792187
+    second: MISMAGIUS_9
+  - first:
+      213: 4927951246138145362
+    second: MISMAGIUS_10
+  - first:
+      213: -9181073778999423240
+    second: MISMAGIUS_11
+  - first:
+      213: 2551109331435558069
+    second: MISMAGIUS_12
+  - first:
+      213: 7399221457730272167
+    second: MISMAGIUS_13
+  - first:
+      213: 1734447430812156043
+    second: MISMAGIUS_14
+  - first:
+      213: -7291039063958887171
+    second: MISMAGIUS_15
+  - first:
+      213: 2558845857224046374
+    second: MISMAGIUS_16
+  - first:
+      213: -1972967856617604538
+    second: MISMAGIUS_17
+  - first:
+      213: -245062020048236051
+    second: MISMAGIUS_18
+  - first:
+      213: -2487735355975853221
+    second: MISMAGIUS_19
+  - first:
+      213: -2241293130585576462
+    second: MISMAGIUS_20
+  - first:
+      213: 3650039072514545989
+    second: MISMAGIUS_21
+  - first:
+      213: -4013890848745972792
+    second: MISMAGIUS_22
+  - first:
+      213: -5953991143423564288
+    second: MISMAGIUS_23
+  - first:
+      213: 7012050773939177467
+    second: MISMAGIUS_24
+  - first:
+      213: 6007285869628303446
+    second: MISMAGIUS_25
+  - first:
+      213: 3043693678042286855
+    second: MISMAGIUS_26
+  - first:
+      213: 5021803815889292010
+    second: MISMAGIUS_27
+  - first:
+      213: -6054294924860367857
+    second: MISMAGIUS_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MISMAGIUS_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 9
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979c44367d3676f80800000000000000
+      internalID: -8113406426950088327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 9
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db88f31db048f990800000000000000
+      internalID: -7352055210854282286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_2
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 7
+        width: 57
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073a40f9ecda51ec0800000000000000
+      internalID: -3596777624442723472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_3
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 7
+        width: 57
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a49473826ac044d0800000000000000
+      internalID: -3152297214698285911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_4
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 5
+        width: 59
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a8c99f905a2f460800000000000000
+      internalID: 7274057810417846819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_5
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 5
+        width: 59
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322aa52c4c415f0a0800000000000000
+      internalID: -6848544823040105949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_6
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 3
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f852b93fb284a7590800000000000000
+      internalID: -7675743261291764337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_7
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 3
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf02c148ae95edb0800000000000000
+      internalID: -4763226585379500068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_8
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 2
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49846da4157b09ce0800000000000000
+      internalID: -1400417924336433004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_9
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 2
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580072655d88b6c80800000000000000
+      internalID: -8328412636036792187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_10
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 0
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25af1888c89936440800000000000000
+      internalID: 4927951246138145362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_11
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 0
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe061a9a06469080800000000000000
+      internalID: -9181073778999423240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_12
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 1
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4966bab6c576320800000000000000
+      internalID: 2551109331435558069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_13
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abf57a86b05fa660800000000000000
+      internalID: 7399221457730272167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_14
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 4
+        width: 53
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80c523bfbef11810800000000000000
+      internalID: 1734447430812156043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_15
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 4
+        width: 53
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4eb35d99601da90800000000000000
+      internalID: -7291039063958887171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_16
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 8
+        width: 50
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627b1d2ffb8d28320800000000000000
+      internalID: 2558845857224046374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_17
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 8
+        width: 50
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a3b09003c9e94e0800000000000000
+      internalID: -1972967856617604538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_18
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 9
+        width: 53
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1d513246d599cf0800000000000000
+      internalID: -245062020048236051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_19
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 9
+        width: 53
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b11e3dfd9c97dd0800000000000000
+      internalID: -2487735355975853221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_20
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 10
+        width: 57
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb6ce9c5c355e0e0800000000000000
+      internalID: -2241293130585576462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_21
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 10
+        width: 57
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549968d923b87a230800000000000000
+      internalID: 3650039072514545989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_22
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 10
+        width: 60
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb1e412a8bcb48c0800000000000000
+      internalID: -4013890848745972792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_23
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 10
+        width: 60
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006aa64c99c2f5da0800000000000000
+      internalID: -5953991143423564288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_24
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 8
+        width: 59
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7c5a7070fcf4160800000000000000
+      internalID: 7012050773939177467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_25
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 8
+        width: 59
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6582b63abaa2e5350800000000000000
+      internalID: 6007285869628303446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_26
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 8
+        width: 57
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b00d4264f5d3a20800000000000000
+      internalID: 3043693678042286855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_27
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 8
+        width: 57
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea48c1c6f701b540800000000000000
+      internalID: 5021803815889292010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MISMAGIUS_28
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 8
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c5f36c7d2dafba0800000000000000
+      internalID: -6054294924860367857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MISMAGIUS_0: -8113406426950088327
+      MISMAGIUS_1: -7352055210854282286
+      MISMAGIUS_10: 4927951246138145362
+      MISMAGIUS_11: -9181073778999423240
+      MISMAGIUS_12: 2551109331435558069
+      MISMAGIUS_13: 7399221457730272167
+      MISMAGIUS_14: 1734447430812156043
+      MISMAGIUS_15: -7291039063958887171
+      MISMAGIUS_16: 2558845857224046374
+      MISMAGIUS_17: -1972967856617604538
+      MISMAGIUS_18: -245062020048236051
+      MISMAGIUS_19: -2487735355975853221
+      MISMAGIUS_2: -3596777624442723472
+      MISMAGIUS_20: -2241293130585576462
+      MISMAGIUS_21: 3650039072514545989
+      MISMAGIUS_22: -4013890848745972792
+      MISMAGIUS_23: -5953991143423564288
+      MISMAGIUS_24: 7012050773939177467
+      MISMAGIUS_25: 6007285869628303446
+      MISMAGIUS_26: 3043693678042286855
+      MISMAGIUS_27: 5021803815889292010
+      MISMAGIUS_28: -6054294924860367857
+      MISMAGIUS_3: -3152297214698285911
+      MISMAGIUS_4: 7274057810417846819
+      MISMAGIUS_5: -6848544823040105949
+      MISMAGIUS_6: -7675743261291764337
+      MISMAGIUS_7: -4763226585379500068
+      MISMAGIUS_8: -1400417924336433004
+      MISMAGIUS_9: -8328412636036792187
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

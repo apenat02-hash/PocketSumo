@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: e73e4d6475cb2814ea6cdb73cbd82940
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3424236248476006880
+    second: SEEL_0
+  - first:
+      213: 1285929077167389192
+    second: SEEL_1
+  - first:
+      213: 4392421889124653936
+    second: SEEL_2
+  - first:
+      213: 7007246719138762097
+    second: SEEL_3
+  - first:
+      213: 5586265853792865872
+    second: SEEL_4
+  - first:
+      213: 2491070835703980394
+    second: SEEL_5
+  - first:
+      213: 665622944674760449
+    second: SEEL_6
+  - first:
+      213: 6252942122494087649
+    second: SEEL_7
+  - first:
+      213: 1842505041449325062
+    second: SEEL_8
+  - first:
+      213: -9206978199078466042
+    second: SEEL_9
+  - first:
+      213: 3504014146747517257
+    second: SEEL_10
+  - first:
+      213: 4763483396171391037
+    second: SEEL_11
+  - first:
+      213: 612431840405457421
+    second: SEEL_12
+  - first:
+      213: -1227033946208190103
+    second: SEEL_13
+  - first:
+      213: 3788749252141072479
+    second: SEEL_14
+  - first:
+      213: -4133156792434277200
+    second: SEEL_15
+  - first:
+      213: 7049441013902429834
+    second: SEEL_16
+  - first:
+      213: -7984797735431184948
+    second: SEEL_17
+  - first:
+      213: -8099865504544476801
+    second: SEEL_18
+  - first:
+      213: -4274440940156603559
+    second: SEEL_19
+  - first:
+      213: -2900763159944868749
+    second: SEEL_20
+  - first:
+      213: 4638822128608165517
+    second: SEEL_21
+  - first:
+      213: -89104134150816651
+    second: SEEL_22
+  - first:
+      213: -4463417821123870816
+    second: SEEL_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SEEL_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 59
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9bd61c9b4558f20800000000000000
+      internalID: 3424236248476006880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 8
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a78eabea988d110800000000000000
+      internalID: 1285929077167389192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_2
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 9
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bdce4af6405fc30800000000000000
+      internalID: 4392421889124653936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_3
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 9
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d89cbd3cdbe3160800000000000000
+      internalID: 7007246719138762097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_4
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 9
+        width: 62
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ec73c5237668d40800000000000000
+      internalID: 5586265853792865872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_5
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 9
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61a8701abf029220800000000000000
+      internalID: 2491070835703980394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_6
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 9
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10740b3aa84cc3900800000000000000
+      internalID: 665622944674760449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_7
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 8
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1565c1bb9e6c650800000000000000
+      internalID: 6252942122494087649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_8
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 8
+        width: 60
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602147cb294e19910800000000000000
+      internalID: 1842505041449325062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_9
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 8
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e892dcb1e3a3080800000000000000
+      internalID: -9206978199078466042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_10
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 9
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94944d82d42c0a030800000000000000
+      internalID: 3504014146747517257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_11
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 9
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30644a29ea4b1240800000000000000
+      internalID: 4763483396171391037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_12
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 9
+        width: 62
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a8188938bcf7800800000000000000
+      internalID: 612431840405457421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_13
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 9
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9614ae48023b8fee0800000000000000
+      internalID: -1227033946208190103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_14
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 9
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5045e40f57549430800000000000000
+      internalID: 3788749252141072479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_15
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 8
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b446f1bbc314a6c0800000000000000
+      internalID: -4133156792434277200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_16
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 8
+        width: 60
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e49baa045a4d160800000000000000
+      internalID: 7049441013902429834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_17
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 8
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdd740d3cc403190800000000000000
+      internalID: -7984797735431184948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_18
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 9
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71bf211d3f779f80800000000000000
+      internalID: -8099865504544476801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_19
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 9
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9533494ac922ea4c0800000000000000
+      internalID: -4274440940156603559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_20
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 9
+        width: 62
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c42f1664b6eb7d0800000000000000
+      internalID: -2900763159944868749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_21
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 9
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e39eff528606040800000000000000
+      internalID: 4638822128608165517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_22
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 9
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cfbe7134073cef0800000000000000
+      internalID: -89104134150816651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SEEL_23
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 8
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af73cfc321ce02c0800000000000000
+      internalID: -4463417821123870816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SEEL_0: 3424236248476006880
+      SEEL_1: 1285929077167389192
+      SEEL_10: 3504014146747517257
+      SEEL_11: 4763483396171391037
+      SEEL_12: 612431840405457421
+      SEEL_13: -1227033946208190103
+      SEEL_14: 3788749252141072479
+      SEEL_15: -4133156792434277200
+      SEEL_16: 7049441013902429834
+      SEEL_17: -7984797735431184948
+      SEEL_18: -8099865504544476801
+      SEEL_19: -4274440940156603559
+      SEEL_2: 4392421889124653936
+      SEEL_20: -2900763159944868749
+      SEEL_21: 4638822128608165517
+      SEEL_22: -89104134150816651
+      SEEL_23: -4463417821123870816
+      SEEL_3: 7007246719138762097
+      SEEL_4: 5586265853792865872
+      SEEL_5: 2491070835703980394
+      SEEL_6: 665622944674760449
+      SEEL_7: 6252942122494087649
+      SEEL_8: 1842505041449325062
+      SEEL_9: -9206978199078466042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: d85c398fa52e65847b0abdf60d142593
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3832311082134814532
+    second: WHISMUR_0
+  - first:
+      213: -4034345478635022376
+    second: WHISMUR_1
+  - first:
+      213: -406076600132128725
+    second: WHISMUR_2
+  - first:
+      213: 2791027622990868803
+    second: WHISMUR_3
+  - first:
+      213: 5476815863138407393
+    second: WHISMUR_4
+  - first:
+      213: -7452314792342071539
+    second: WHISMUR_5
+  - first:
+      213: 8275440026013011259
+    second: WHISMUR_6
+  - first:
+      213: -4139773881838115734
+    second: WHISMUR_7
+  - first:
+      213: -5114001825803460382
+    second: WHISMUR_8
+  - first:
+      213: 2949612826046573880
+    second: WHISMUR_9
+  - first:
+      213: 1248232758427773574
+    second: WHISMUR_10
+  - first:
+      213: -4353376357024684943
+    second: WHISMUR_11
+  - first:
+      213: -4098481266342836101
+    second: WHISMUR_12
+  - first:
+      213: 7965688473868831319
+    second: WHISMUR_13
+  - first:
+      213: 7434693992126172082
+    second: WHISMUR_14
+  - first:
+      213: -4591381089546925528
+    second: WHISMUR_15
+  - first:
+      213: -2189228198839944879
+    second: WHISMUR_16
+  - first:
+      213: -2656133589907572901
+    second: WHISMUR_17
+  - first:
+      213: 550657865381309766
+    second: WHISMUR_18
+  - first:
+      213: -5197178120828032249
+    second: WHISMUR_19
+  - first:
+      213: -5774629449794120474
+    second: WHISMUR_20
+  - first:
+      213: -938016947129445613
+    second: WHISMUR_21
+  - first:
+      213: 1671873639209874586
+    second: WHISMUR_22
+  - first:
+      213: 794897065784942605
+    second: WHISMUR_23
+  - first:
+      213: -1068152159189942938
+    second: WHISMUR_24
+  - first:
+      213: -1557598590682492969
+    second: WHISMUR_25
+  - first:
+      213: -5111802311944700638
+    second: WHISMUR_26
+  - first:
+      213: 6770173357319072222
+    second: WHISMUR_27
+  - first:
+      213: 8949640879809802914
+    second: WHISMUR_28
+  - first:
+      213: -6853676241979157117
+    second: WHISMUR_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WHISMUR_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f307fef9a1f2530800000000000000
+      internalID: 3832311082134814532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d791cc79202308c0800000000000000
+      internalID: -4034345478635022376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_2
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20b681db735d5af0800000000000000
+      internalID: -406076600132128725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3417caae5d8bbb620800000000000000
+      internalID: 2791027622990868803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_4
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 0
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3d696920f810c40800000000000000
+      internalID: 5476815863138407393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07df003e2f049890800000000000000
+      internalID: -7452314792342071539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 0
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d0e86cbd448d270800000000000000
+      internalID: 8275440026013011259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_7
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 0
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64699286919c86c0800000000000000
+      internalID: -4139773881838115734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_8
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e029404f6a6709b0800000000000000
+      internalID: -5114001825803460382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_9
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 0
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d2171dc312fe820800000000000000
+      internalID: 2949612826046573880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 1
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ae713941d925110800000000000000
+      internalID: 1248232758427773574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_11
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 0
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174a5f9b443b593c0800000000000000
+      internalID: -4353376357024684943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_12
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 0
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78ca01c0054f17c0800000000000000
+      internalID: -4098481266342836101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_13
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a0064867fcb8e60800000000000000
+      internalID: 7965688473868831319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_14
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb496e8bc65d2760800000000000000
+      internalID: 7434693992126172082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_15
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a0c19a9332840c0800000000000000
+      internalID: -4591381089546925528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_16
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 0
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15970eb5d8c4e91e0800000000000000
+      internalID: -2189228198839944879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_17
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b577391a294832bd0800000000000000
+      internalID: -2656133589907572901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_18
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64de3da396454a700800000000000000
+      internalID: 550657865381309766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_19
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 0
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bec91f80aefd7b0800000000000000
+      internalID: -5197178120828032249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_20
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e413875c156cdfa0800000000000000
+      internalID: -5774629449794120474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_21
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 0
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3139d017e8e7bf2f0800000000000000
+      internalID: -938016947129445613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_22
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94b1768730b33710800000000000000
+      internalID: 1671873639209874586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_23
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 0
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00ac177baa080b00800000000000000
+      internalID: 794897065784942605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_24
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dba6145492d21f0800000000000000
+      internalID: -1068152159189942938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_25
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 0
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df88b3955c426ae0800000000000000
+      internalID: -1557598590682492969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_26
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22df38a71ea3f09b0800000000000000
+      internalID: -5111802311944700638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_27
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 0
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed921de6ccc74fd50800000000000000
+      internalID: 6770173357319072222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_28
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 0
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2b06486f2833c70800000000000000
+      internalID: 8949640879809802914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WHISMUR_29
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3855c4f25c9d2e0a0800000000000000
+      internalID: -6853676241979157117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WHISMUR_0: 3832311082134814532
+      WHISMUR_1: -4034345478635022376
+      WHISMUR_10: 1248232758427773574
+      WHISMUR_11: -4353376357024684943
+      WHISMUR_12: -4098481266342836101
+      WHISMUR_13: 7965688473868831319
+      WHISMUR_14: 7434693992126172082
+      WHISMUR_15: -4591381089546925528
+      WHISMUR_16: -2189228198839944879
+      WHISMUR_17: -2656133589907572901
+      WHISMUR_18: 550657865381309766
+      WHISMUR_19: -5197178120828032249
+      WHISMUR_2: -406076600132128725
+      WHISMUR_20: -5774629449794120474
+      WHISMUR_21: -938016947129445613
+      WHISMUR_22: 1671873639209874586
+      WHISMUR_23: 794897065784942605
+      WHISMUR_24: -1068152159189942938
+      WHISMUR_25: -1557598590682492969
+      WHISMUR_26: -5111802311944700638
+      WHISMUR_27: 6770173357319072222
+      WHISMUR_28: 8949640879809802914
+      WHISMUR_29: -6853676241979157117
+      WHISMUR_3: 2791027622990868803
+      WHISMUR_4: 5476815863138407393
+      WHISMUR_5: -7452314792342071539
+      WHISMUR_6: 8275440026013011259
+      WHISMUR_7: -4139773881838115734
+      WHISMUR_8: -5114001825803460382
+      WHISMUR_9: 2949612826046573880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

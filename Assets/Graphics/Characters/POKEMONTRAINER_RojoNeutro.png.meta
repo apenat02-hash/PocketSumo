@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 4cde4d37619a1874f902b08d661e55b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 20978710680955033
+    second: POKEMONTRAINER_RojoNeutro_0
+  - first:
+      213: -2754596288277541993
+    second: POKEMONTRAINER_RojoNeutro_1
+  - first:
+      213: -6673839257648521954
+    second: POKEMONTRAINER_RojoNeutro_2
+  - first:
+      213: -31689014883654027
+    second: POKEMONTRAINER_RojoNeutro_3
+  - first:
+      213: 13389118331028782
+    second: POKEMONTRAINER_RojoNeutro_4
+  - first:
+      213: 2400921062365557456
+    second: POKEMONTRAINER_RojoNeutro_5
+  - first:
+      213: -1252025963458718157
+    second: POKEMONTRAINER_RojoNeutro_6
+  - first:
+      213: 7969810953992139349
+    second: POKEMONTRAINER_RojoNeutro_7
+  - first:
+      213: -5070415719523368355
+    second: POKEMONTRAINER_RojoNeutro_8
+  - first:
+      213: 8894406829595883264
+    second: POKEMONTRAINER_RojoNeutro_9
+  - first:
+      213: 4352007602020694651
+    second: POKEMONTRAINER_RojoNeutro_10
+  - first:
+      213: 2754836774742654699
+    second: POKEMONTRAINER_RojoNeutro_11
+  - first:
+      213: -4800559417496989168
+    second: POKEMONTRAINER_RojoNeutro_12
+  - first:
+      213: -5358308713689574416
+    second: POKEMONTRAINER_RojoNeutro_13
+  - first:
+      213: -8297243721574081510
+    second: POKEMONTRAINER_RojoNeutro_14
+  - first:
+      213: 3713818343057758744
+    second: POKEMONTRAINER_RojoNeutro_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 195
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998ebf5b6088a4000800000000000000
+      internalID: 20978710680955033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 195
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b8b913545b5c9d0800000000000000
+      internalID: -2754596288277541993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 195
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d9dcffd82c163a0800000000000000
+      internalID: -6673839257648521954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 195
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576e394420b6f8ff0800000000000000
+      internalID: -31689014883654027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_4
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 131
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e250af905519f2000800000000000000
+      internalID: 13389118331028782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_5
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 131
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d27d005cf8c15120800000000000000
+      internalID: 2400921062365557456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_6
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 131
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3361a7e0509ef9ee0800000000000000
+      internalID: -1252025963458718157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 131
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552f7b736d47a9e60800000000000000
+      internalID: 7969810953992139349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 67
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52c04e64c342a9b0800000000000000
+      internalID: -5070415719523368355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_9
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 67
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007fedd03e74f6b70800000000000000
+      internalID: 8894406829595883264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_10
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 67
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a3e3a2bdf656c30800000000000000
+      internalID: 4352007602020694651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_11
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 67
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beef7bc63752b3620800000000000000
+      internalID: 2754836774742654699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0129fece4acf06db0800000000000000
+      internalID: -4800559417496989168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_13
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 3
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f317ab4d9673a5b0800000000000000
+      internalID: -5358308713689574416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_14
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 3
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c9cb0cbc44adc80800000000000000
+      internalID: -8297243721574081510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_RojoNeutro_15
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 3
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a994a3b122a8330800000000000000
+      internalID: 3713818343057758744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      POKEMONTRAINER_RojoNeutro_0: 20978710680955033
+      POKEMONTRAINER_RojoNeutro_1: -2754596288277541993
+      POKEMONTRAINER_RojoNeutro_10: 4352007602020694651
+      POKEMONTRAINER_RojoNeutro_11: 2754836774742654699
+      POKEMONTRAINER_RojoNeutro_12: -4800559417496989168
+      POKEMONTRAINER_RojoNeutro_13: -5358308713689574416
+      POKEMONTRAINER_RojoNeutro_14: -8297243721574081510
+      POKEMONTRAINER_RojoNeutro_15: 3713818343057758744
+      POKEMONTRAINER_RojoNeutro_2: -6673839257648521954
+      POKEMONTRAINER_RojoNeutro_3: -31689014883654027
+      POKEMONTRAINER_RojoNeutro_4: 13389118331028782
+      POKEMONTRAINER_RojoNeutro_5: 2400921062365557456
+      POKEMONTRAINER_RojoNeutro_6: -1252025963458718157
+      POKEMONTRAINER_RojoNeutro_7: 7969810953992139349
+      POKEMONTRAINER_RojoNeutro_8: -5070415719523368355
+      POKEMONTRAINER_RojoNeutro_9: 8894406829595883264
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

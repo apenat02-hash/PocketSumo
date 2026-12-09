@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 11689b72735f837488fa8194f90033d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1756523006673881789
+    second: SMOLIV_0
+  - first:
+      213: 7213383955758956547
+    second: SMOLIV_1
+  - first:
+      213: 3576799660563981305
+    second: SMOLIV_2
+  - first:
+      213: 5221801609529423833
+    second: SMOLIV_3
+  - first:
+      213: 1724725353593537693
+    second: SMOLIV_4
+  - first:
+      213: -2687550953443256775
+    second: SMOLIV_5
+  - first:
+      213: -4694524787509423400
+    second: SMOLIV_6
+  - first:
+      213: 1299583712536893193
+    second: SMOLIV_7
+  - first:
+      213: 5621424419118010660
+    second: SMOLIV_8
+  - first:
+      213: -6653156926884212294
+    second: SMOLIV_9
+  - first:
+      213: -7368969110981772142
+    second: SMOLIV_10
+  - first:
+      213: 8798707854274139732
+    second: SMOLIV_11
+  - first:
+      213: 9002667829564015084
+    second: SMOLIV_12
+  - first:
+      213: 815436592601321003
+    second: SMOLIV_13
+  - first:
+      213: 3573171861906778000
+    second: SMOLIV_14
+  - first:
+      213: -5103762355051528823
+    second: SMOLIV_15
+  - first:
+      213: 2909296442348159115
+    second: SMOLIV_16
+  - first:
+      213: 3635750786185750058
+    second: SMOLIV_17
+  - first:
+      213: 3543308761775929437
+    second: SMOLIV_18
+  - first:
+      213: -321850545015350870
+    second: SMOLIV_19
+  - first:
+      213: -6046488625460863539
+    second: SMOLIV_20
+  - first:
+      213: -8472944409902810161
+    second: SMOLIV_21
+  - first:
+      213: -3488108229001363933
+    second: SMOLIV_22
+  - first:
+      213: 5668771684420491772
+    second: SMOLIV_23
+  - first:
+      213: 4961673844541329742
+    second: SMOLIV_24
+  - first:
+      213: 5270398064720025042
+    second: SMOLIV_25
+  - first:
+      213: -5774712526004118942
+    second: SMOLIV_26
+  - first:
+      213: -5997754272591700148
+    second: SMOLIV_27
+  - first:
+      213: -8676909317901951365
+    second: SMOLIV_28
+  - first:
+      213: -9171192993023800231
+    second: SMOLIV_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SMOLIV_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 11
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345f663c1a39f97e0800000000000000
+      internalID: -1756523006673881789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 11
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300c3875d761b1460800000000000000
+      internalID: 7213383955758956547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_2
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 10
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f367a0375853a130800000000000000
+      internalID: 3576799660563981305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_3
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 9
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d77097c5e0977840800000000000000
+      internalID: 5221801609529423833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 8
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d948d0432947fe710800000000000000
+      internalID: 1724725353593537693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_5
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 7
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9369048a5a6e3bad0800000000000000
+      internalID: -2687550953443256775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_6
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 6
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d21c331492b9deb0800000000000000
+      internalID: -4694524787509423400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_7
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 6
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90715a5408c090210800000000000000
+      internalID: 1299583712536893193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_8
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 6
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4215c31c9bf430e40800000000000000
+      internalID: 5621424419118010660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_9
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 6
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab11322660d3ba3a0800000000000000
+      internalID: -6653156926884212294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_10
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 6
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cfa13d2a92cb990800000000000000
+      internalID: -7368969110981772142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_11
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 7
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45613780d2a4b1a70800000000000000
+      internalID: 8798707854274139732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_12
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 9
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1000c51b6efec70800000000000000
+      internalID: 9002667829564015084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_13
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 11
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e4bd6b243015b00800000000000000
+      internalID: 815436592601321003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_14
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 11
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097ef5e70e4769130800000000000000
+      internalID: 3573171861906778000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_15
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 11
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d7421dd2bcb29b0800000000000000
+      internalID: -5103762355051528823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_16
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 10
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80487043b5ef5820800000000000000
+      internalID: 2909296442348159115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_17
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 9
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26e276b318c47230800000000000000
+      internalID: 3635750786185750058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_18
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 8
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58fe2bab8c5c2130800000000000000
+      internalID: 3543308761775929437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_19
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 7
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9189172ae888bf0800000000000000
+      internalID: -321850545015350870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_20
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 6
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd17fc71ae861ca0800000000000000
+      internalID: -6046488625460863539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_21
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 5
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb7c1663fd0a6a80800000000000000
+      internalID: -8472944409902810161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_22
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 5
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eb148eb00c79fc0800000000000000
+      internalID: -3488108229001363933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_23
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 5
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf91da200d58bae40800000000000000
+      internalID: 5668771684420491772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_24
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 5
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e419b33d2186bd440800000000000000
+      internalID: 4961673844541329742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_25
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 6
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d51b88bd17342940800000000000000
+      internalID: 5270398064720025042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_26
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 7
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a9687ad891cdfa0800000000000000
+      internalID: -5774712526004118942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_27
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 9
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f171c3442b3cca0800000000000000
+      internalID: -5997754272591700148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_28
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 11
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e5d2692fc659780800000000000000
+      internalID: -8676909317901951365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SMOLIV_29
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 11
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cc34c509069b080800000000000000
+      internalID: -9171192993023800231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SMOLIV_0: -1756523006673881789
+      SMOLIV_1: 7213383955758956547
+      SMOLIV_10: -7368969110981772142
+      SMOLIV_11: 8798707854274139732
+      SMOLIV_12: 9002667829564015084
+      SMOLIV_13: 815436592601321003
+      SMOLIV_14: 3573171861906778000
+      SMOLIV_15: -5103762355051528823
+      SMOLIV_16: 2909296442348159115
+      SMOLIV_17: 3635750786185750058
+      SMOLIV_18: 3543308761775929437
+      SMOLIV_19: -321850545015350870
+      SMOLIV_2: 3576799660563981305
+      SMOLIV_20: -6046488625460863539
+      SMOLIV_21: -8472944409902810161
+      SMOLIV_22: -3488108229001363933
+      SMOLIV_23: 5668771684420491772
+      SMOLIV_24: 4961673844541329742
+      SMOLIV_25: 5270398064720025042
+      SMOLIV_26: -5774712526004118942
+      SMOLIV_27: -5997754272591700148
+      SMOLIV_28: -8676909317901951365
+      SMOLIV_29: -9171192993023800231
+      SMOLIV_3: 5221801609529423833
+      SMOLIV_4: 1724725353593537693
+      SMOLIV_5: -2687550953443256775
+      SMOLIV_6: -4694524787509423400
+      SMOLIV_7: 1299583712536893193
+      SMOLIV_8: 5621424419118010660
+      SMOLIV_9: -6653156926884212294
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 71310a1ecd8df9047b3fad86b7fac686
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6854294045094795159
+    second: MEWTWO_2_0
+  - first:
+      213: -2971374064106356036
+    second: MEWTWO_2_1
+  - first:
+      213: 7284013219662079819
+    second: MEWTWO_2_2
+  - first:
+      213: -4032118678952067182
+    second: MEWTWO_2_3
+  - first:
+      213: 4570895070892127227
+    second: MEWTWO_2_4
+  - first:
+      213: -883272011735486032
+    second: MEWTWO_2_5
+  - first:
+      213: 6036732736165841452
+    second: MEWTWO_2_6
+  - first:
+      213: -6673584903452659437
+    second: MEWTWO_2_7
+  - first:
+      213: -6272811517811260436
+    second: MEWTWO_2_8
+  - first:
+      213: 7396037345922986823
+    second: MEWTWO_2_9
+  - first:
+      213: 1895686870531742948
+    second: MEWTWO_2_10
+  - first:
+      213: 6379215494062355388
+    second: MEWTWO_2_11
+  - first:
+      213: 8135644439106802212
+    second: MEWTWO_2_12
+  - first:
+      213: -1647133852829093170
+    second: MEWTWO_2_13
+  - first:
+      213: 197898749701156240
+    second: MEWTWO_2_14
+  - first:
+      213: 6354488601409051039
+    second: MEWTWO_2_15
+  - first:
+      213: -1141184786489100400
+    second: MEWTWO_2_16
+  - first:
+      213: 7894628744416840517
+    second: MEWTWO_2_17
+  - first:
+      213: 4544648896789725977
+    second: MEWTWO_2_18
+  - first:
+      213: -8750904228464547320
+    second: MEWTWO_2_19
+  - first:
+      213: -5070349645095199517
+    second: MEWTWO_2_20
+  - first:
+      213: 4108771964652258188
+    second: MEWTWO_2_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MEWTWO_2_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 12
+        width: 55
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968ac00b1e7a0e0a0800000000000000
+      internalID: -6854294045094795159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_1
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 11
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2c12e180f83c6d0800000000000000
+      internalID: -2971374064106356036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 11
+        width: 53
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4725315e63061560800000000000000
+      internalID: 7284013219662079819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_3
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 10
+        width: 53
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f38d0bc690b08c0800000000000000
+      internalID: -4032118678952067182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_4
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 8
+        width: 53
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3fb1e69d41f6f30800000000000000
+      internalID: 4570895070892127227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_5
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 7
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1367cf8ccfdb3f0800000000000000
+      internalID: -883272011735486032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_6
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 8
+        width: 53
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a03278078c6c350800000000000000
+      internalID: 6036732736165841452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_7
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 10
+        width: 53
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3117b4373e9a263a0800000000000000
+      internalID: -6673584903452659437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_8
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 11
+        width: 53
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce381e9c82f72f8a0800000000000000
+      internalID: -6272811517811260436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_9
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 11
+        width: 54
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743334db7c004a660800000000000000
+      internalID: 7396037345922986823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_10
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 12
+        width: 55
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec9a6b3a25de4a10800000000000000
+      internalID: 1895686870531742948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_11
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 15
+        width: 57
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3314d71b6878850800000000000000
+      internalID: 6379215494062355388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_12
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 13
+        width: 61
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422d7db438d97e070800000000000000
+      internalID: 8135644439106802212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_13
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 12
+        width: 62
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2f99cdc743429e0800000000000000
+      internalID: -1647133852829093170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_14
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 11
+        width: 61
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d6e654dd31fb200800000000000000
+      internalID: 197898749701156240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_15
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 11
+        width: 61
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99514827bdaf2850800000000000000
+      internalID: 6354488601409051039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_16
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 11
+        width: 62
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097bc32ab72b920f0800000000000000
+      internalID: -1141184786489100400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_17
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 11
+        width: 61
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bcd88f30b5f8d60800000000000000
+      internalID: 7894628744416840517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_18
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 11
+        width: 61
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913c502d716d11f30800000000000000
+      internalID: 4544648896789725977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_19
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 12
+        width: 62
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a28eee7fa8e8680800000000000000
+      internalID: -8750904228464547320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_20
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 13
+        width: 61
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec92159cdf72a9b0800000000000000
+      internalID: -5070349645095199517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MEWTWO_2_21
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 15
+        width: 57
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c838e28255a450930800000000000000
+      internalID: 4108771964652258188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MEWTWO_2_0: -6854294045094795159
+      MEWTWO_2_1: -2971374064106356036
+      MEWTWO_2_10: 1895686870531742948
+      MEWTWO_2_11: 6379215494062355388
+      MEWTWO_2_12: 8135644439106802212
+      MEWTWO_2_13: -1647133852829093170
+      MEWTWO_2_14: 197898749701156240
+      MEWTWO_2_15: 6354488601409051039
+      MEWTWO_2_16: -1141184786489100400
+      MEWTWO_2_17: 7894628744416840517
+      MEWTWO_2_18: 4544648896789725977
+      MEWTWO_2_19: -8750904228464547320
+      MEWTWO_2_2: 7284013219662079819
+      MEWTWO_2_20: -5070349645095199517
+      MEWTWO_2_21: 4108771964652258188
+      MEWTWO_2_3: -4032118678952067182
+      MEWTWO_2_4: 4570895070892127227
+      MEWTWO_2_5: -883272011735486032
+      MEWTWO_2_6: 6036732736165841452
+      MEWTWO_2_7: -6673584903452659437
+      MEWTWO_2_8: -6272811517811260436
+      MEWTWO_2_9: 7396037345922986823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

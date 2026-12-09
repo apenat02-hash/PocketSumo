@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: ece2f7777dea1a54a9d74cde7b3c4c73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3451336579005027976
+    second: MAGMAR_0
+  - first:
+      213: 6586158767849378879
+    second: MAGMAR_1
+  - first:
+      213: 4387178882623056166
+    second: MAGMAR_2
+  - first:
+      213: -331067458304523556
+    second: MAGMAR_3
+  - first:
+      213: 5528002118403514397
+    second: MAGMAR_4
+  - first:
+      213: 8292834877211292033
+    second: MAGMAR_5
+  - first:
+      213: 3577507243408511393
+    second: MAGMAR_6
+  - first:
+      213: -4203779403450975616
+    second: MAGMAR_7
+  - first:
+      213: 7793765620998669057
+    second: MAGMAR_8
+  - first:
+      213: 3509865807124530533
+    second: MAGMAR_9
+  - first:
+      213: -1673198142549467557
+    second: MAGMAR_10
+  - first:
+      213: -1552893349663733870
+    second: MAGMAR_11
+  - first:
+      213: -3073793932699473682
+    second: MAGMAR_12
+  - first:
+      213: -4297050422986410947
+    second: MAGMAR_13
+  - first:
+      213: -7763961363710481362
+    second: MAGMAR_14
+  - first:
+      213: 3107511458274092064
+    second: MAGMAR_15
+  - first:
+      213: 8672497163021376577
+    second: MAGMAR_16
+  - first:
+      213: 7914763894926408917
+    second: MAGMAR_17
+  - first:
+      213: -7480942234654592373
+    second: MAGMAR_18
+  - first:
+      213: -4169831304127821754
+    second: MAGMAR_19
+  - first:
+      213: 6782729266667588659
+    second: MAGMAR_20
+  - first:
+      213: 2112134902127478124
+    second: MAGMAR_21
+  - first:
+      213: -1509257846923286629
+    second: MAGMAR_22
+  - first:
+      213: -7562037062562438512
+    second: MAGMAR_23
+  - first:
+      213: -92312377051578420
+    second: MAGMAR_24
+  - first:
+      213: 5757524628876722728
+    second: MAGMAR_25
+  - first:
+      213: -856835759154132214
+    second: MAGMAR_26
+  - first:
+      213: -5984362360044208497
+    second: MAGMAR_27
+  - first:
+      213: -9021203948166332928
+    second: MAGMAR_28
+  - first:
+      213: 8561127996281487193
+    second: MAGMAR_29
+  - first:
+      213: -6424403484172440999
+    second: MAGMAR_30
+  - first:
+      213: -3439256962531378836
+    second: MAGMAR_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MAGMAR_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879e718daa36a10d0800000000000000
+      internalID: -3451336579005027976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 5
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f349cff118cb66b50800000000000000
+      internalID: 6586158767849378879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 5
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629a7d013f362ec30800000000000000
+      internalID: 4387178882623056166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_3
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 5
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2411796efc76bf0800000000000000
+      internalID: -331067458304523556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_4
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 5
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d106c0953a867bc40800000000000000
+      internalID: 5528002118403514397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_5
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 5
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181362d2261161370800000000000000
+      internalID: 8292834877211292033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_6
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 5
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a150c822ebd5a130800000000000000
+      internalID: 3577507243408511393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_7
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 5
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a7337b7ec29a5c0800000000000000
+      internalID: -4203779403450975616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_8
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 5
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10307460a84092c60800000000000000
+      internalID: 7793765620998669057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_9
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 5
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56582f20b5c85b030800000000000000
+      internalID: 3509865807124530533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_10
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 5
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ede72872b97c8e0800000000000000
+      internalID: -1673198142549467557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_11
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 5
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2970a3fd9b3037ae0800000000000000
+      internalID: -1552893349663733870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_12
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 5
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee862b034b0b755d0800000000000000
+      internalID: -3073793932699473682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_13
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 5
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34f3f3386fcd54c0800000000000000
+      internalID: -4297050422986410947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_14
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 5
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ced22664ed04490800000000000000
+      internalID: -7763961363710481362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_15
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 5
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02422edf439102b20800000000000000
+      internalID: 3107511458274092064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_16
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 5
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cd87d8836ea5870800000000000000
+      internalID: 8672497163021376577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_17
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 5
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcfc2604d3e6dd60800000000000000
+      internalID: 7914763894926408917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_18
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 5
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82323e5caa5e2890800000000000000
+      internalID: -7480942234654592373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_19
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 5
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64848288588c126c0800000000000000
+      internalID: -4169831304127821754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_20
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 5
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c0e53e458112e50800000000000000
+      internalID: 6782729266667588659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_21
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 5
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65430fb08fcf4d10800000000000000
+      internalID: 2112134902127478124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_22
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 5
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97aaaf0cf90e0be0800000000000000
+      internalID: -1509257846923286629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_23
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 5
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092a0a36b5f3e0790800000000000000
+      internalID: -7562037062562438512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_24
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 5
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccff775d16a08bef0800000000000000
+      internalID: -92312377051578420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_25
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 5
+        width: 67
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82282c13526d6ef40800000000000000
+      internalID: 5757524628876722728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_26
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 5
+        width: 67
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b04c0ba68eb14f0800000000000000
+      internalID: -856835759154132214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_27
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 5
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eb85ad32643fca0800000000000000
+      internalID: -5984362360044208497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_28
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 5
+        width: 68
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00eb1373ece3ec280800000000000000
+      internalID: -9021203948166332928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_29
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 5
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f7207cd8c3fc670800000000000000
+      internalID: 8561127996281487193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_30
+      rect:
+        serializedVersion: 2
+        x: 2101
+        y: 5
+        width: 70
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95aae10b11fe7d6a0800000000000000
+      internalID: -6424403484172440999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAGMAR_31
+      rect:
+        serializedVersion: 2
+        x: 2173
+        y: 5
+        width: 66
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c693709b30e4540d0800000000000000
+      internalID: -3439256962531378836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MAGMAR_0: -3451336579005027976
+      MAGMAR_1: 6586158767849378879
+      MAGMAR_10: -1673198142549467557
+      MAGMAR_11: -1552893349663733870
+      MAGMAR_12: -3073793932699473682
+      MAGMAR_13: -4297050422986410947
+      MAGMAR_14: -7763961363710481362
+      MAGMAR_15: 3107511458274092064
+      MAGMAR_16: 8672497163021376577
+      MAGMAR_17: 7914763894926408917
+      MAGMAR_18: -7480942234654592373
+      MAGMAR_19: -4169831304127821754
+      MAGMAR_2: 4387178882623056166
+      MAGMAR_20: 6782729266667588659
+      MAGMAR_21: 2112134902127478124
+      MAGMAR_22: -1509257846923286629
+      MAGMAR_23: -7562037062562438512
+      MAGMAR_24: -92312377051578420
+      MAGMAR_25: 5757524628876722728
+      MAGMAR_26: -856835759154132214
+      MAGMAR_27: -5984362360044208497
+      MAGMAR_28: -9021203948166332928
+      MAGMAR_29: 8561127996281487193
+      MAGMAR_3: -331067458304523556
+      MAGMAR_30: -6424403484172440999
+      MAGMAR_31: -3439256962531378836
+      MAGMAR_4: 5528002118403514397
+      MAGMAR_5: 8292834877211292033
+      MAGMAR_6: 3577507243408511393
+      MAGMAR_7: -4203779403450975616
+      MAGMAR_8: 7793765620998669057
+      MAGMAR_9: 3509865807124530533
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
