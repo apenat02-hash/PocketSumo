@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 848b320b558217941a514eada49de6c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6182257246986392895
+    second: RATICATE_female_0
+  - first:
+      213: 7776855603148979489
+    second: RATICATE_female_1
+  - first:
+      213: -4170248801857676946
+    second: RATICATE_female_2
+  - first:
+      213: 4587966138619322598
+    second: RATICATE_female_3
+  - first:
+      213: -3604812411027864134
+    second: RATICATE_female_4
+  - first:
+      213: -5407024960952995819
+    second: RATICATE_female_5
+  - first:
+      213: -3034732968646862932
+    second: RATICATE_female_6
+  - first:
+      213: -2048620306296747685
+    second: RATICATE_female_7
+  - first:
+      213: 246064196651350594
+    second: RATICATE_female_8
+  - first:
+      213: -4379871844320907457
+    second: RATICATE_female_9
+  - first:
+      213: 7373785172536494958
+    second: RATICATE_female_10
+  - first:
+      213: 2734708976850525962
+    second: RATICATE_female_11
+  - first:
+      213: -9176298770775520176
+    second: RATICATE_female_12
+  - first:
+      213: 6104477559802899277
+    second: RATICATE_female_13
+  - first:
+      213: 8078744767551475827
+    second: RATICATE_female_14
+  - first:
+      213: -5025894021593092578
+    second: RATICATE_female_15
+  - first:
+      213: -4750644499870756550
+    second: RATICATE_female_16
+  - first:
+      213: -6820056216811156170
+    second: RATICATE_female_17
+  - first:
+      213: 5972973099993556677
+    second: RATICATE_female_18
+  - first:
+      213: -8360347646950905917
+    second: RATICATE_female_19
+  - first:
+      213: -7268963979519804126
+    second: RATICATE_female_20
+  - first:
+      213: 7649991628527109556
+    second: RATICATE_female_21
+  - first:
+      213: 2232001632563982260
+    second: RATICATE_female_22
+  - first:
+      213: -7005379050116421236
+    second: RATICATE_female_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RATICATE_female_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 4
+        width: 59
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1caaa43f9c5343aa0800000000000000
+      internalID: -6182257246986392895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 4
+        width: 59
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d733fa7f0fceb60800000000000000
+      internalID: 7776855603148979489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 4
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6956444fcc4026c0800000000000000
+      internalID: -4170248801857676946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_3
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 4
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0eced15eabbaf30800000000000000
+      internalID: 4587966138619322598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_4
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 4
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5c3c6163229fdc0800000000000000
+      internalID: -3604812411027864134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_5
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 4
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510f9b6127366f4b0800000000000000
+      internalID: -5407024960952995819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 4
+        width: 57
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca713a7917672e5d0800000000000000
+      internalID: -3034732968646862932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_7
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 4
+        width: 57
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59c78b7fa6d193e0800000000000000
+      internalID: -2048620306296747685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_8
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 4
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a785945123a6300800000000000000
+      internalID: 246064196651350594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_9
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 4
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f648d53c19733c0800000000000000
+      internalID: -4379871844320907457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_10
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 4
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b8413eb82f45660800000000000000
+      internalID: 7373785172536494958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_11
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 4
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f5f394353a3f520800000000000000
+      internalID: 2734708976850525962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_12
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 4
+        width: 60
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c4217d2ec37a080800000000000000
+      internalID: -9176298770775520176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_13
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 4
+        width: 60
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b256b6ff577b450800000000000000
+      internalID: 6104477559802899277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_14
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 4
+        width: 62
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37093f420977d1070800000000000000
+      internalID: 8078744767551475827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_15
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 4
+        width: 62
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e2f240400704ab0800000000000000
+      internalID: -5025894021593092578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_16
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 4
+        width: 65
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a315a035ff1521eb0800000000000000
+      internalID: -4750644499870756550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_17
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 4
+        width: 65
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dc6c8410b4a51a0800000000000000
+      internalID: -6820056216811156170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_18
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 4
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c66416636344e250800000000000000
+      internalID: 5972973099993556677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_19
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 4
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7e7b03c141afb80800000000000000
+      internalID: -8360347646950905917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_20
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 4
+        width: 63
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22dbc93f5c37f1b90800000000000000
+      internalID: -7268963979519804126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_21
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 4
+        width: 63
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b50211dada3a2a60800000000000000
+      internalID: 7649991628527109556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_22
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 4
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf611fb8a9a9fe10800000000000000
+      internalID: 2232001632563982260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RATICATE_female_23
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 4
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89e8d8bed4e7ce90800000000000000
+      internalID: -7005379050116421236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RATICATE_female_0: -6182257246986392895
+      RATICATE_female_1: 7776855603148979489
+      RATICATE_female_10: 7373785172536494958
+      RATICATE_female_11: 2734708976850525962
+      RATICATE_female_12: -9176298770775520176
+      RATICATE_female_13: 6104477559802899277
+      RATICATE_female_14: 8078744767551475827
+      RATICATE_female_15: -5025894021593092578
+      RATICATE_female_16: -4750644499870756550
+      RATICATE_female_17: -6820056216811156170
+      RATICATE_female_18: 5972973099993556677
+      RATICATE_female_19: -8360347646950905917
+      RATICATE_female_2: -4170248801857676946
+      RATICATE_female_20: -7268963979519804126
+      RATICATE_female_21: 7649991628527109556
+      RATICATE_female_22: 2232001632563982260
+      RATICATE_female_23: -7005379050116421236
+      RATICATE_female_3: 4587966138619322598
+      RATICATE_female_4: -3604812411027864134
+      RATICATE_female_5: -5407024960952995819
+      RATICATE_female_6: -3034732968646862932
+      RATICATE_female_7: -2048620306296747685
+      RATICATE_female_8: 246064196651350594
+      RATICATE_female_9: -4379871844320907457
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

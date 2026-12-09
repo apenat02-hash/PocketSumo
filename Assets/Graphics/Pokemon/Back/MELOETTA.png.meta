@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 81faab3907c6aec439da246292e5a014
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4848460975458151681
+    second: MELOETTA_0
+  - first:
+      213: 296285780202537511
+    second: MELOETTA_1
+  - first:
+      213: 1879044245794915761
+    second: MELOETTA_2
+  - first:
+      213: 9045976372451194132
+    second: MELOETTA_3
+  - first:
+      213: 3802510501918416070
+    second: MELOETTA_4
+  - first:
+      213: -8572817001073680633
+    second: MELOETTA_5
+  - first:
+      213: -5383660974405365382
+    second: MELOETTA_6
+  - first:
+      213: -8099623636823812007
+    second: MELOETTA_7
+  - first:
+      213: -6631422557609185328
+    second: MELOETTA_8
+  - first:
+      213: -5425424063686894767
+    second: MELOETTA_9
+  - first:
+      213: 1920089375364537198
+    second: MELOETTA_10
+  - first:
+      213: -4702549891376961103
+    second: MELOETTA_11
+  - first:
+      213: 1258183913563298358
+    second: MELOETTA_12
+  - first:
+      213: -7874075748025025578
+    second: MELOETTA_13
+  - first:
+      213: -5668554667881622041
+    second: MELOETTA_14
+  - first:
+      213: -3370457678950239247
+    second: MELOETTA_15
+  - first:
+      213: 1922518723891764832
+    second: MELOETTA_16
+  - first:
+      213: -3141969453157101493
+    second: MELOETTA_17
+  - first:
+      213: -3587594418926515759
+    second: MELOETTA_18
+  - first:
+      213: 2854338577256005369
+    second: MELOETTA_19
+  - first:
+      213: -4831544779611439401
+    second: MELOETTA_20
+  - first:
+      213: 1317078386096017935
+    second: MELOETTA_21
+  - first:
+      213: 3749216228591191544
+    second: MELOETTA_22
+  - first:
+      213: -4260829188334587502
+    second: MELOETTA_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MELOETTA_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 5
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2197a5e6ec6bcb0800000000000000
+      internalID: -4848460975458151681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 6
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722c8f8e85e9c1400800000000000000
+      internalID: 296285780202537511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_2
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 4
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b509d339c4b31a10800000000000000
+      internalID: 1879044245794915761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_3
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 4
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415b7864593c98d70800000000000000
+      internalID: 9045976372451194132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_4
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 3
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc1a89a72b35c430800000000000000
+      internalID: 3802510501918416070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_5
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 3
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fd296bb5c370980800000000000000
+      internalID: -8572817001073680633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_6
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a715f6d1ed46945b0800000000000000
+      internalID: -5383660974405365382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_7
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 2
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95852c8473b589f80800000000000000
+      internalID: -8099623636823812007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_8
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df2132915478f3a0800000000000000
+      internalID: -6631422557609185328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_9
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 0
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b16182f8505b4b0800000000000000
+      internalID: -5425424063686894767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_10
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 0
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bda932d1785aa10800000000000000
+      internalID: 1920089375364537198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_11
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 0
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9ace9f9cf2dbeb0800000000000000
+      internalID: -4702549891376961103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_12
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 0
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a1d0e6a97f57110800000000000000
+      internalID: 1258183913563298358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_13
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db337863d9a9b290800000000000000
+      internalID: -7874075748025025578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e59807109f3551b0800000000000000
+      internalID: -5668554667881622041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_15
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 3
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3fea3399ab931d0800000000000000
+      internalID: -3370457678950239247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_16
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e1b9be7982eaa10800000000000000
+      internalID: 1922518723891764832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_17
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 0
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b405171ed6b7564d0800000000000000
+      internalID: -3141969453157101493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_18
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 0
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d906b542ed463ec0800000000000000
+      internalID: -3587594418926515759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_19
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 0
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feb90620d5ac9720800000000000000
+      internalID: 2854338577256005369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_20
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 0
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7defdde1f97e2fcb0800000000000000
+      internalID: -4831544779611439401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_21
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 0
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02199060d3374210800000000000000
+      internalID: 1317078386096017935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_22
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5ce43bb44e70430800000000000000
+      internalID: 3749216228591191544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELOETTA_23
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 2
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29173b49d6e7ed4c0800000000000000
+      internalID: -4260829188334587502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MELOETTA_0: -4848460975458151681
+      MELOETTA_1: 296285780202537511
+      MELOETTA_10: 1920089375364537198
+      MELOETTA_11: -4702549891376961103
+      MELOETTA_12: 1258183913563298358
+      MELOETTA_13: -7874075748025025578
+      MELOETTA_14: -5668554667881622041
+      MELOETTA_15: -3370457678950239247
+      MELOETTA_16: 1922518723891764832
+      MELOETTA_17: -3141969453157101493
+      MELOETTA_18: -3587594418926515759
+      MELOETTA_19: 2854338577256005369
+      MELOETTA_2: 1879044245794915761
+      MELOETTA_20: -4831544779611439401
+      MELOETTA_21: 1317078386096017935
+      MELOETTA_22: 3749216228591191544
+      MELOETTA_23: -4260829188334587502
+      MELOETTA_3: 9045976372451194132
+      MELOETTA_4: 3802510501918416070
+      MELOETTA_5: -8572817001073680633
+      MELOETTA_6: -5383660974405365382
+      MELOETTA_7: -8099623636823812007
+      MELOETTA_8: -6631422557609185328
+      MELOETTA_9: -5425424063686894767
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

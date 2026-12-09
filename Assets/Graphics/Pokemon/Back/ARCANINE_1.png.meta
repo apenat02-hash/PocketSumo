@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 7261fcd0c28e31d40b0d2c31fd67c63e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3569715849483332632
+    second: ARCANINE_1_0
+  - first:
+      213: 3834484078209078546
+    second: ARCANINE_1_1
+  - first:
+      213: 3059846161878674068
+    second: ARCANINE_1_2
+  - first:
+      213: -7858356154513093922
+    second: ARCANINE_1_3
+  - first:
+      213: 7881744283979395587
+    second: ARCANINE_1_4
+  - first:
+      213: -3047649527882181878
+    second: ARCANINE_1_5
+  - first:
+      213: -5422793210157589493
+    second: ARCANINE_1_6
+  - first:
+      213: -8650929072680751315
+    second: ARCANINE_1_7
+  - first:
+      213: 1795278020719088734
+    second: ARCANINE_1_8
+  - first:
+      213: -2723123928733167454
+    second: ARCANINE_1_9
+  - first:
+      213: -786035944139587419
+    second: ARCANINE_1_10
+  - first:
+      213: 9030042072277784207
+    second: ARCANINE_1_11
+  - first:
+      213: -7747488339445750121
+    second: ARCANINE_1_12
+  - first:
+      213: 1949126927191154029
+    second: ARCANINE_1_13
+  - first:
+      213: 6137215239796083835
+    second: ARCANINE_1_14
+  - first:
+      213: 574746283065394057
+    second: ARCANINE_1_15
+  - first:
+      213: 2882663571097855558
+    second: ARCANINE_1_16
+  - first:
+      213: 6020103529200380676
+    second: ARCANINE_1_17
+  - first:
+      213: -1864746018314270013
+    second: ARCANINE_1_18
+  - first:
+      213: -7345598064248103894
+    second: ARCANINE_1_19
+  - first:
+      213: 860368103514539409
+    second: ARCANINE_1_20
+  - first:
+      213: -1317572601283180406
+    second: ARCANINE_1_21
+  - first:
+      213: -6118866972257627357
+    second: ARCANINE_1_22
+  - first:
+      213: -2263838163709378654
+    second: ARCANINE_1_23
+  - first:
+      213: 2891404801815310732
+    second: ARCANINE_1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ARCANINE_1_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 8
+        width: 88
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3d67a1952d57ec0800000000000000
+      internalID: -3569715849483332632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 8
+        width: 88
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2151b8204f2d63530800000000000000
+      internalID: 3834484078209078546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 8
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49aee1a5fd1c67a20800000000000000
+      internalID: 3059846161878674068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_3
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 8
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda0ebb76b281f290800000000000000
+      internalID: -7858356154513093922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 8
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302be01caa4916d60800000000000000
+      internalID: 7881744283979395587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_5
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 8
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0312bac6e294b5d0800000000000000
+      internalID: -3047649527882181878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 8
+        width: 81
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c182a7e4e5eb4b0800000000000000
+      internalID: -5422793210157589493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 8
+        width: 81
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fa3cdc7d9b1f780800000000000000
+      internalID: -8650929072680751315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_8
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 8
+        width: 81
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54170a19db1ae810800000000000000
+      internalID: 1795278020719088734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_9
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 8
+        width: 81
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a05e7ce635853ad0800000000000000
+      internalID: -2723123928733167454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_10
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 8
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a00fd039707715f0800000000000000
+      internalID: -786035944139587419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_11
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 8
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8613f8eb67215d70800000000000000
+      internalID: 9030042072277784207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_12
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 8
+        width: 78
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796ead937646b7490800000000000000
+      internalID: -7747488339445750121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_13
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 8
+        width: 78
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d90650d90bc0b10800000000000000
+      internalID: 1949126927191154029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_14
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 8
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cc8268eb4cb2550800000000000000
+      internalID: 6137215239796083835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_15
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 8
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983c61603b8e9f700800000000000000
+      internalID: 574746283065394057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_16
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 8
+        width: 81
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6462f32be37410820800000000000000
+      internalID: 2882663571097855558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_17
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 8
+        width: 81
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b60119344bb8350800000000000000
+      internalID: 6020103529200380676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_18
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 8
+        width: 81
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cacd0e40671f16e0800000000000000
+      internalID: -1864746018314270013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_19
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 8
+        width: 81
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cd1bdaa713f0a90800000000000000
+      internalID: -7345598064248103894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_20
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 8
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1958f025b34a0fb00800000000000000
+      internalID: 860368103514539409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_21
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 8
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a888abe23ba07bde0800000000000000
+      internalID: -1317572601283180406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_22
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 8
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323d6ba68ea651ba0800000000000000
+      internalID: -6118866972257627357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_23
+      rect:
+        serializedVersion: 2
+        x: 2212
+        y: 8
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af31273f2b3590e0800000000000000
+      internalID: -2263838163709378654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ARCANINE_1_24
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 8
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c817f021955502820800000000000000
+      internalID: 2891404801815310732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ARCANINE_1_0: -3569715849483332632
+      ARCANINE_1_1: 3834484078209078546
+      ARCANINE_1_10: -786035944139587419
+      ARCANINE_1_11: 9030042072277784207
+      ARCANINE_1_12: -7747488339445750121
+      ARCANINE_1_13: 1949126927191154029
+      ARCANINE_1_14: 6137215239796083835
+      ARCANINE_1_15: 574746283065394057
+      ARCANINE_1_16: 2882663571097855558
+      ARCANINE_1_17: 6020103529200380676
+      ARCANINE_1_18: -1864746018314270013
+      ARCANINE_1_19: -7345598064248103894
+      ARCANINE_1_2: 3059846161878674068
+      ARCANINE_1_20: 860368103514539409
+      ARCANINE_1_21: -1317572601283180406
+      ARCANINE_1_22: -6118866972257627357
+      ARCANINE_1_23: -2263838163709378654
+      ARCANINE_1_24: 2891404801815310732
+      ARCANINE_1_3: -7858356154513093922
+      ARCANINE_1_4: 7881744283979395587
+      ARCANINE_1_5: -3047649527882181878
+      ARCANINE_1_6: -5422793210157589493
+      ARCANINE_1_7: -8650929072680751315
+      ARCANINE_1_8: 1795278020719088734
+      ARCANINE_1_9: -2723123928733167454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

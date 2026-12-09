@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 498ab56ad2f667b49adebfd05cccd141
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8347867238722754790
+    second: ABSOL_2_0
+  - first:
+      213: -2932360435606248190
+    second: ABSOL_2_1
+  - first:
+      213: -5346353551888006404
+    second: ABSOL_2_2
+  - first:
+      213: 4852311912571375978
+    second: ABSOL_2_3
+  - first:
+      213: -6045093214811971062
+    second: ABSOL_2_4
+  - first:
+      213: -8331673539893121462
+    second: ABSOL_2_5
+  - first:
+      213: 8278969524670788812
+    second: ABSOL_2_6
+  - first:
+      213: -5664768948086856506
+    second: ABSOL_2_7
+  - first:
+      213: -8377062195792871947
+    second: ABSOL_2_8
+  - first:
+      213: -5559971275026545934
+    second: ABSOL_2_9
+  - first:
+      213: -5678067335553881518
+    second: ABSOL_2_10
+  - first:
+      213: -4270493087955233866
+    second: ABSOL_2_11
+  - first:
+      213: 52945725494293785
+    second: ABSOL_2_12
+  - first:
+      213: 752694269816252435
+    second: ABSOL_2_13
+  - first:
+      213: -4773645116067014047
+    second: ABSOL_2_14
+  - first:
+      213: 728685208521699713
+    second: ABSOL_2_15
+  - first:
+      213: 5935709167196349164
+    second: ABSOL_2_16
+  - first:
+      213: 1469501956097386623
+    second: ABSOL_2_17
+  - first:
+      213: 100247208114039633
+    second: ABSOL_2_18
+  - first:
+      213: 6638054445419284325
+    second: ABSOL_2_19
+  - first:
+      213: -7915667377834036749
+    second: ABSOL_2_20
+  - first:
+      213: -1827511494519201617
+    second: ABSOL_2_21
+  - first:
+      213: 963268023048674662
+    second: ABSOL_2_22
+  - first:
+      213: -6186819773449123867
+    second: ABSOL_2_23
+  - first:
+      213: 8688088142301608583
+    second: ABSOL_2_24
+  - first:
+      213: -4718183570049101671
+    second: ABSOL_2_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ABSOL_2_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 9
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a172fcba9fa662c80800000000000000
+      internalID: -8347867238722754790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 9
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205a74a58b92e47d0800000000000000
+      internalID: -2932360435606248190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 9
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2411055cfedc5b0800000000000000
+      internalID: -5346353551888006404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_3
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 9
+        width: 75
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a619630d9ffd65340800000000000000
+      internalID: 4852311912571375978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 9
+        width: 75
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a022209dfb38b1ca0800000000000000
+      internalID: -6045093214811971062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_5
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 9
+        width: 76
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e262efe03ff5c80800000000000000
+      internalID: -8331673539893121462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 9
+        width: 78
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc479483beec4e270800000000000000
+      internalID: 8278969524670788812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_7
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 9
+        width: 78
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4ae9aa7a2b261b0800000000000000
+      internalID: -5664768948086856506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_8
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 9
+        width: 79
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd79660152bebb80800000000000000
+      internalID: -8377062195792871947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_9
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 9
+        width: 79
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2caa6559307d2b0800000000000000
+      internalID: -5559971275026545934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_10
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 9
+        width: 79
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25aef8d87d37331b0800000000000000
+      internalID: -5678067335553881518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_11
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 9
+        width: 77
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3daac99292cb4c0800000000000000
+      internalID: -4270493087955233866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_12
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 9
+        width: 77
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91576785bd91cb000800000000000000
+      internalID: 52945725494293785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_13
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 9
+        width: 79
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318aed0537b127a00800000000000000
+      internalID: 752694269816252435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_14
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 9
+        width: 79
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a1c0d0f0b90cdb0800000000000000
+      internalID: -4773645116067014047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_15
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 9
+        width: 79
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181740f165fcc1a00800000000000000
+      internalID: 728685208521699713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_16
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 9
+        width: 79
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2a4c0f900ef5250800000000000000
+      internalID: 5935709167196349164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_17
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 9
+        width: 79
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f782de94e38b46410800000000000000
+      internalID: 1469501956097386623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_18
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 9
+        width: 78
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bac5dfd46246100800000000000000
+      internalID: 100247208114039633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_19
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 9
+        width: 78
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5674be2295b1f1c50800000000000000
+      internalID: 6638054445419284325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_20
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 9
+        width: 76
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1fd087576e52290800000000000000
+      internalID: -7915667377834036749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_21
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 9
+        width: 75
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa06d327aff53a6e0800000000000000
+      internalID: -1827511494519201617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_22
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 9
+        width: 75
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d1f41d9273e5d00800000000000000
+      internalID: 963268023048674662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_23
+      rect:
+        serializedVersion: 2
+        x: 2216
+        y: 9
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7c33af130042aa0800000000000000
+      internalID: -6186819773449123867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_24
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 9
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78abb2b422a429870800000000000000
+      internalID: 8688088142301608583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABSOL_2_25
+      rect:
+        serializedVersion: 2
+        x: 2409
+        y: 9
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99093228a05a58eb0800000000000000
+      internalID: -4718183570049101671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ABSOL_2_0: -8347867238722754790
+      ABSOL_2_1: -2932360435606248190
+      ABSOL_2_10: -5678067335553881518
+      ABSOL_2_11: -4270493087955233866
+      ABSOL_2_12: 52945725494293785
+      ABSOL_2_13: 752694269816252435
+      ABSOL_2_14: -4773645116067014047
+      ABSOL_2_15: 728685208521699713
+      ABSOL_2_16: 5935709167196349164
+      ABSOL_2_17: 1469501956097386623
+      ABSOL_2_18: 100247208114039633
+      ABSOL_2_19: 6638054445419284325
+      ABSOL_2_2: -5346353551888006404
+      ABSOL_2_20: -7915667377834036749
+      ABSOL_2_21: -1827511494519201617
+      ABSOL_2_22: 963268023048674662
+      ABSOL_2_23: -6186819773449123867
+      ABSOL_2_24: 8688088142301608583
+      ABSOL_2_25: -4718183570049101671
+      ABSOL_2_3: 4852311912571375978
+      ABSOL_2_4: -6045093214811971062
+      ABSOL_2_5: -8331673539893121462
+      ABSOL_2_6: 8278969524670788812
+      ABSOL_2_7: -5664768948086856506
+      ABSOL_2_8: -8377062195792871947
+      ABSOL_2_9: -5559971275026545934
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

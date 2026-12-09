@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: ad69c1b6c003eaa46a5e467c915a1db7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7014172142510004468
+    second: GRAVELER_0
+  - first:
+      213: 1475335746174611440
+    second: GRAVELER_1
+  - first:
+      213: -809630509381734151
+    second: GRAVELER_2
+  - first:
+      213: 3068413724850833166
+    second: GRAVELER_3
+  - first:
+      213: -2333574205646223905
+    second: GRAVELER_4
+  - first:
+      213: -7976895914295235334
+    second: GRAVELER_5
+  - first:
+      213: 991351691972124842
+    second: GRAVELER_6
+  - first:
+      213: -7709843961281315336
+    second: GRAVELER_7
+  - first:
+      213: 6002976643254449756
+    second: GRAVELER_8
+  - first:
+      213: 8945645079647277835
+    second: GRAVELER_9
+  - first:
+      213: 5927067909835808187
+    second: GRAVELER_10
+  - first:
+      213: -4965097234038674021
+    second: GRAVELER_11
+  - first:
+      213: -5630150820299396491
+    second: GRAVELER_12
+  - first:
+      213: 644135149754693688
+    second: GRAVELER_13
+  - first:
+      213: -4685140430654597270
+    second: GRAVELER_14
+  - first:
+      213: 1887756201964405705
+    second: GRAVELER_15
+  - first:
+      213: 6508042838019465368
+    second: GRAVELER_16
+  - first:
+      213: -4518203532132496696
+    second: GRAVELER_17
+  - first:
+      213: -1613623842946819541
+    second: GRAVELER_18
+  - first:
+      213: -7862176037141207285
+    second: GRAVELER_19
+  - first:
+      213: -287103390585772487
+    second: GRAVELER_20
+  - first:
+      213: -2479909211333211642
+    second: GRAVELER_21
+  - first:
+      213: 4864485103804788072
+    second: GRAVELER_22
+  - first:
+      213: 6552596492679160042
+    second: GRAVELER_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GRAVELER_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 68
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07204c5997a8ae90800000000000000
+      internalID: -7014172142510004468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 13
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff6c236b02797410800000000000000
+      internalID: 1475335746174611440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 13
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0bbf0675d93c4f0800000000000000
+      internalID: -809630509381734151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_3
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 13
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07caad8602359a20800000000000000
+      internalID: 3068413724850833166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_4
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 13
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5417faf9a7d9fd0800000000000000
+      internalID: -2333574205646223905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_5
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 13
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afcea2aed6f5c4190800000000000000
+      internalID: -7976895914295235334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_6
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 13
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa02b778c1df1cd00800000000000000
+      internalID: 991351691972124842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_7
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 13
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdf22604c1210590800000000000000
+      internalID: -7709843961281315336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_8
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 13
+        width: 69
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56f520b37bde4350800000000000000
+      internalID: 6002976643254449756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_9
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 13
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03d81bcdc0552c70800000000000000
+      internalID: 8945645079647277835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_10
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 13
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd516d6cdc214250800000000000000
+      internalID: 5927067909835808187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_11
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 13
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9da9d13f5e681bb0800000000000000
+      internalID: -4965097234038674021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_12
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 13
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a2e24a8afadd1b0800000000000000
+      internalID: -5630150820299396491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_13
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 13
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838b874818d60f800800000000000000
+      internalID: 644135149754693688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_14
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 13
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67130ce9990bfeb0800000000000000
+      internalID: -4685140430654597270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_15
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 13
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c301a09348a23a10800000000000000
+      internalID: 1887756201964405705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_16
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 13
+        width: 69
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890ec27ea76315a50800000000000000
+      internalID: 6508042838019465368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_17
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 13
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cac35473dd1c41c0800000000000000
+      internalID: -4518203532132496696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_18
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 13
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2add080aa14b99e0800000000000000
+      internalID: -1613623842946819541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_19
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 13
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b072c90cc80f3e290800000000000000
+      internalID: -7862176037141207285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_20
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 13
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9362356ccf0040cf0800000000000000
+      internalID: -287103390585772487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_21
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 13
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ac34f16b7959dd0800000000000000
+      internalID: -2479909211333211642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_22
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 13
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86da673cd6f128340800000000000000
+      internalID: 4864485103804788072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GRAVELER_23
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 13
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0ac9efacf7fea50800000000000000
+      internalID: 6552596492679160042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GRAVELER_0: -7014172142510004468
+      GRAVELER_1: 1475335746174611440
+      GRAVELER_10: 5927067909835808187
+      GRAVELER_11: -4965097234038674021
+      GRAVELER_12: -5630150820299396491
+      GRAVELER_13: 644135149754693688
+      GRAVELER_14: -4685140430654597270
+      GRAVELER_15: 1887756201964405705
+      GRAVELER_16: 6508042838019465368
+      GRAVELER_17: -4518203532132496696
+      GRAVELER_18: -1613623842946819541
+      GRAVELER_19: -7862176037141207285
+      GRAVELER_2: -809630509381734151
+      GRAVELER_20: -287103390585772487
+      GRAVELER_21: -2479909211333211642
+      GRAVELER_22: 4864485103804788072
+      GRAVELER_23: 6552596492679160042
+      GRAVELER_3: 3068413724850833166
+      GRAVELER_4: -2333574205646223905
+      GRAVELER_5: -7976895914295235334
+      GRAVELER_6: 991351691972124842
+      GRAVELER_7: -7709843961281315336
+      GRAVELER_8: 6002976643254449756
+      GRAVELER_9: 8945645079647277835
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

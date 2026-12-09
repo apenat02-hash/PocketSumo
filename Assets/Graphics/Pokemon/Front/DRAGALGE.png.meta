@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 9b8110e9ed14eca48a597b84ff78cc72
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7134158036426949462
+    second: DRAGALGE_0
+  - first:
+      213: 6037054627202202191
+    second: DRAGALGE_1
+  - first:
+      213: -6310208334030406430
+    second: DRAGALGE_2
+  - first:
+      213: -2267940656158941329
+    second: DRAGALGE_3
+  - first:
+      213: 7547764490492032640
+    second: DRAGALGE_4
+  - first:
+      213: 4906047112484234180
+    second: DRAGALGE_5
+  - first:
+      213: 7511635842942022000
+    second: DRAGALGE_6
+  - first:
+      213: 1167741274064745650
+    second: DRAGALGE_7
+  - first:
+      213: 8793224027772777147
+    second: DRAGALGE_8
+  - first:
+      213: -6676453144049309357
+    second: DRAGALGE_9
+  - first:
+      213: -4239010849402660268
+    second: DRAGALGE_10
+  - first:
+      213: -3672723434735047045
+    second: DRAGALGE_11
+  - first:
+      213: 1152322591916789342
+    second: DRAGALGE_12
+  - first:
+      213: 1563396884339321878
+    second: DRAGALGE_13
+  - first:
+      213: -3334649675209838568
+    second: DRAGALGE_14
+  - first:
+      213: -3451176765693236060
+    second: DRAGALGE_15
+  - first:
+      213: -3120849283262200815
+    second: DRAGALGE_16
+  - first:
+      213: 8412506009632756200
+    second: DRAGALGE_17
+  - first:
+      213: -7067085196210892150
+    second: DRAGALGE_18
+  - first:
+      213: -4805554290272459610
+    second: DRAGALGE_19
+  - first:
+      213: -4292683108086849171
+    second: DRAGALGE_20
+  - first:
+      213: 369682594581990780
+    second: DRAGALGE_21
+  - first:
+      213: -8116263325470056171
+    second: DRAGALGE_22
+  - first:
+      213: 6499825113293073894
+    second: DRAGALGE_23
+  - first:
+      213: -8686633711553406389
+    second: DRAGALGE_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DRAGALGE_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 95
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacf54370116efc90800000000000000
+      internalID: -7134158036426949462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 2
+        width: 95
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4af300a23de7c350800000000000000
+      internalID: 6037054627202202191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_2
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 5
+        width: 94
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec786ff3f2ad68a0800000000000000
+      internalID: -6310208334030406430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_3
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 6
+        width: 93
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fdaf14df7a680e0800000000000000
+      internalID: -2267940656158941329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_4
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 8
+        width: 92
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086b51870db0fb860800000000000000
+      internalID: 7547764490492032640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_5
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 10
+        width: 90
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c324fefad7c51440800000000000000
+      internalID: 4906047112484234180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 12
+        width: 93
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071b6a43001be3860800000000000000
+      internalID: 7511635842942022000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_7
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 13
+        width: 94
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4f0367086a43010800000000000000
+      internalID: 1167741274064745650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_8
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 14
+        width: 95
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb273dd2aaec70a70800000000000000
+      internalID: 8793224027772777147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_9
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 12
+        width: 95
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359a6652d397853a0800000000000000
+      internalID: -6676453144049309357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_10
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 10
+        width: 96
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ad35a77120c25c0800000000000000
+      internalID: -4239010849402660268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_11
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 8
+        width: 97
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e6d5abe7dd70dc0800000000000000
+      internalID: -3672723434735047045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_12
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 9
+        width: 197
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e8bd5ca4fddff00800000000000000
+      internalID: 1152322591916789342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_13
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 11
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c6ffdde2d42b510800000000000000
+      internalID: 1563396884339321878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_14
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 11
+        width: 97
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810feb2c9c1f8b1d0800000000000000
+      internalID: -3334649675209838568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_15
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 10
+        width: 95
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ace5c74405fa10d0800000000000000
+      internalID: -3451176765693236060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_16
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 9
+        width: 94
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114cf91ac1480b4d0800000000000000
+      internalID: -3120849283262200815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_17
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 7
+        width: 92
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1dff6f4a93fb470800000000000000
+      internalID: 8412506009632756200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_18
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 4
+        width: 92
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a829d62057baced90800000000000000
+      internalID: -7067085196210892150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_19
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 1
+        width: 92
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4a47b75dd3f4db0800000000000000
+      internalID: -4805554290272459610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_20
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 0
+        width: 94
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61e921f4735d64c0800000000000000
+      internalID: -4292683108086849171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_21
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 0
+        width: 96
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d44b17c50612500800000000000000
+      internalID: 369682594581990780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_22
+      rect:
+        serializedVersion: 2
+        x: 2254
+        y: 0
+        width: 98
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511a3ddd18d3d5f80800000000000000
+      internalID: -8116263325470056171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_23
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 0
+        width: 98
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed2ff3c084043a50800000000000000
+      internalID: 6499825113293073894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DRAGALGE_24
+      rect:
+        serializedVersion: 2
+        x: 2450
+        y: 1
+        width: 97
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a1de0c9a0e27780800000000000000
+      internalID: -8686633711553406389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DRAGALGE_0: -7134158036426949462
+      DRAGALGE_1: 6037054627202202191
+      DRAGALGE_10: -4239010849402660268
+      DRAGALGE_11: -3672723434735047045
+      DRAGALGE_12: 1152322591916789342
+      DRAGALGE_13: 1563396884339321878
+      DRAGALGE_14: -3334649675209838568
+      DRAGALGE_15: -3451176765693236060
+      DRAGALGE_16: -3120849283262200815
+      DRAGALGE_17: 8412506009632756200
+      DRAGALGE_18: -7067085196210892150
+      DRAGALGE_19: -4805554290272459610
+      DRAGALGE_2: -6310208334030406430
+      DRAGALGE_20: -4292683108086849171
+      DRAGALGE_21: 369682594581990780
+      DRAGALGE_22: -8116263325470056171
+      DRAGALGE_23: 6499825113293073894
+      DRAGALGE_24: -8686633711553406389
+      DRAGALGE_3: -2267940656158941329
+      DRAGALGE_4: 7547764490492032640
+      DRAGALGE_5: 4906047112484234180
+      DRAGALGE_6: 7511635842942022000
+      DRAGALGE_7: 1167741274064745650
+      DRAGALGE_8: 8793224027772777147
+      DRAGALGE_9: -6676453144049309357
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

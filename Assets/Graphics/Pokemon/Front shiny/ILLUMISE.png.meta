@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 1ac634d9792cf23459fe92ffeb064c1e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6711346300577523063
+    second: ILLUMISE_0
+  - first:
+      213: 1824866522643394700
+    second: ILLUMISE_1
+  - first:
+      213: 5507219715282522797
+    second: ILLUMISE_2
+  - first:
+      213: -2962245739831268103
+    second: ILLUMISE_3
+  - first:
+      213: -6465268340100093264
+    second: ILLUMISE_4
+  - first:
+      213: 2479845467921342858
+    second: ILLUMISE_5
+  - first:
+      213: 2608652262244959482
+    second: ILLUMISE_6
+  - first:
+      213: -3592261283956904521
+    second: ILLUMISE_7
+  - first:
+      213: -6909742504380180099
+    second: ILLUMISE_8
+  - first:
+      213: 1774098545601000421
+    second: ILLUMISE_9
+  - first:
+      213: 301777997480484689
+    second: ILLUMISE_10
+  - first:
+      213: -2453623022274075425
+    second: ILLUMISE_11
+  - first:
+      213: -236262990832693189
+    second: ILLUMISE_12
+  - first:
+      213: -657215417983531560
+    second: ILLUMISE_13
+  - first:
+      213: -7000018076530656204
+    second: ILLUMISE_14
+  - first:
+      213: -1001043965351336637
+    second: ILLUMISE_15
+  - first:
+      213: 851381176353027321
+    second: ILLUMISE_16
+  - first:
+      213: 5032460283261319622
+    second: ILLUMISE_17
+  - first:
+      213: 6042447134571266888
+    second: ILLUMISE_18
+  - first:
+      213: -5080770742443836549
+    second: ILLUMISE_19
+  - first:
+      213: -5672588411062720437
+    second: ILLUMISE_20
+  - first:
+      213: -8983747141569864167
+    second: ILLUMISE_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ILLUMISE_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 7
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7752e82f6ed732d50800000000000000
+      internalID: 6711346300577523063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 6
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8079ac0f6a335910800000000000000
+      internalID: 1824866522643394700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_2
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 4
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2517d07239d6c40800000000000000
+      internalID: 5507219715282522797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_3
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 2
+        width: 38
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc61fbb13df3e6d0800000000000000
+      internalID: -2962245739831268103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_4
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba21caf2b0c646a0800000000000000
+      internalID: -6465268340100093264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_5
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 0
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a816055705e2a6220800000000000000
+      internalID: 2479845467921342858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_6
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 0
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af441a9496bc33420800000000000000
+      internalID: 2608652262244959482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_7
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 0
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd2c551569b52ec0800000000000000
+      internalID: -3592261283956904521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_8
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7950093dc9ab10a0800000000000000
+      internalID: -6909742504380180099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_9
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 2
+        width: 38
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3b5174a3dde9810800000000000000
+      internalID: 1774098545601000421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_10
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 4
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f5ad46d71203400800000000000000
+      internalID: 301777997480484689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_11
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 6
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd422a07cdaf2fdd0800000000000000
+      internalID: -2453623022274075425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_12
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 7
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3098d5cf00a8bcf0800000000000000
+      internalID: -236262990832693189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_13
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 7
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d58e263f0a11e6f0800000000000000
+      internalID: -657215417983531560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 6
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cb317a5a0fade90800000000000000
+      internalID: -7000018076530656204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_15
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 5
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3456fa831d39b12f0800000000000000
+      internalID: -1001043965351336637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_16
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 4
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4f9f84ba6b0db00800000000000000
+      internalID: 851381176353027321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_17
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 3
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c97d0ae6f3e6d540800000000000000
+      internalID: 5032460283261319622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_18
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 3
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843823697a51bd350800000000000000
+      internalID: 6042447134571266888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_19
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 3
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bff67cde97d79b0800000000000000
+      internalID: -5080770742443836549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_20
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 4
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48eb9115eae641b0800000000000000
+      internalID: -5672588411062720437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ILLUMISE_21
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 5
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e1cca9291535380800000000000000
+      internalID: -8983747141569864167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ILLUMISE_0: 6711346300577523063
+      ILLUMISE_1: 1824866522643394700
+      ILLUMISE_10: 301777997480484689
+      ILLUMISE_11: -2453623022274075425
+      ILLUMISE_12: -236262990832693189
+      ILLUMISE_13: -657215417983531560
+      ILLUMISE_14: -7000018076530656204
+      ILLUMISE_15: -1001043965351336637
+      ILLUMISE_16: 851381176353027321
+      ILLUMISE_17: 5032460283261319622
+      ILLUMISE_18: 6042447134571266888
+      ILLUMISE_19: -5080770742443836549
+      ILLUMISE_2: 5507219715282522797
+      ILLUMISE_20: -5672588411062720437
+      ILLUMISE_21: -8983747141569864167
+      ILLUMISE_3: -2962245739831268103
+      ILLUMISE_4: -6465268340100093264
+      ILLUMISE_5: 2479845467921342858
+      ILLUMISE_6: 2608652262244959482
+      ILLUMISE_7: -3592261283956904521
+      ILLUMISE_8: -6909742504380180099
+      ILLUMISE_9: 1774098545601000421
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

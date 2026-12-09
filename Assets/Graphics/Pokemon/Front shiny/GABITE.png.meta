@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: 951b8af4c910c5c4a92e20bdd6fec5a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7666909035081880390
+    second: GABITE_0
+  - first:
+      213: 2199072287896127775
+    second: GABITE_1
+  - first:
+      213: 5674078748484544508
+    second: GABITE_2
+  - first:
+      213: 127340642587472112
+    second: GABITE_3
+  - first:
+      213: -7146428194563845354
+    second: GABITE_4
+  - first:
+      213: 1888204642506799527
+    second: GABITE_5
+  - first:
+      213: 1743822030456822974
+    second: GABITE_6
+  - first:
+      213: -1647982126597145531
+    second: GABITE_7
+  - first:
+      213: -4157990354862259712
+    second: GABITE_8
+  - first:
+      213: 3116655150291858795
+    second: GABITE_9
+  - first:
+      213: 3102850857351897931
+    second: GABITE_10
+  - first:
+      213: 1256021867443968441
+    second: GABITE_11
+  - first:
+      213: 7317830339193362786
+    second: GABITE_12
+  - first:
+      213: 6602516240206659599
+    second: GABITE_13
+  - first:
+      213: -3496196143740317688
+    second: GABITE_14
+  - first:
+      213: -4970385860305118229
+    second: GABITE_15
+  - first:
+      213: -5890427296641664067
+    second: GABITE_16
+  - first:
+      213: -6957385295159487606
+    second: GABITE_17
+  - first:
+      213: -1401376868875821993
+    second: GABITE_18
+  - first:
+      213: 8370286080278430187
+    second: GABITE_19
+  - first:
+      213: 3301700320463427202
+    second: GABITE_20
+  - first:
+      213: -5432733051964132623
+    second: GABITE_21
+  - first:
+      213: 6843221634117969958
+    second: GABITE_22
+  - first:
+      213: 4332971069151201227
+    second: GABITE_23
+  - first:
+      213: 1716703827745034977
+    second: GABITE_24
+  - first:
+      213: -8236548809432686925
+    second: GABITE_25
+  - first:
+      213: -4917676182637862754
+    second: GABITE_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GABITE_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 4
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc26b68adaa99590800000000000000
+      internalID: -7666909035081880390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 4
+        width: 67
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19447b389ca48e10800000000000000
+      internalID: 2199072287896127775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 4
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7a3072f806ebe40800000000000000
+      internalID: 5674078748484544508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_3
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 4
+        width: 66
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f075e6c3a764c100800000000000000
+      internalID: 127340642587472112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_4
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 4
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6139f22ab69c2dc90800000000000000
+      internalID: -7146428194563845354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_5
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 4
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a97cd34e10443a10800000000000000
+      internalID: 1888204642506799527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_6
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 4
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc11e4c5ec433810800000000000000
+      internalID: 1743822030456822974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_7
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 4
+        width: 67
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cfbfbbcf03129e0800000000000000
+      internalID: -1647982126597145531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_8
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 4
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0024fee5dc9db46c0800000000000000
+      internalID: -4157990354862259712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_9
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 4
+        width: 66
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65b980b855904b20800000000000000
+      internalID: 3116655150291858795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_10
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 4
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43e9774a6a8f0b20800000000000000
+      internalID: 3102850857351897931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_11
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 4
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9de17db394e6110800000000000000
+      internalID: 1256021867443968441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_12
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 4
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26952360ce72e8560800000000000000
+      internalID: 7317830339193362786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_13
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 4
+        width: 67
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f000441f989d0ab50800000000000000
+      internalID: 6602516240206659599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_14
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 4
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800944381240b7fc0800000000000000
+      internalID: -3496196143740317688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_15
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 4
+        width: 66
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb93efe464a50bb0800000000000000
+      internalID: -4970385860305118229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_16
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 4
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbb860259ff04ea0800000000000000
+      internalID: -5890427296641664067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_17
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 4
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a831e749fe6627f90800000000000000
+      internalID: -6957385295159487606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_18
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 4
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c153e992f4d8ce0800000000000000
+      internalID: -1401376868875821993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_19
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 4
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be18463a7da392470800000000000000
+      internalID: 8370286080278430187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_20
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 4
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2861404c2fef1dd20800000000000000
+      internalID: 3301700320463427202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_21
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 4
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f27726b21e0b94b0800000000000000
+      internalID: -5432733051964132623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_22
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 4
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628aedcb1d108fe50800000000000000
+      internalID: 6843221634117969958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_23
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 4
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc74dc6fa3ec12c30800000000000000
+      internalID: 4332971069151201227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_24
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 4
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2db4d2905f2d710800000000000000
+      internalID: 1716703827745034977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_25
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 4
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be19963f76e1bd80800000000000000
+      internalID: -8236548809432686925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GABITE_26
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 4
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90a87d1197e0cbb0800000000000000
+      internalID: -4917676182637862754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GABITE_0: -7666909035081880390
+      GABITE_1: 2199072287896127775
+      GABITE_10: 3102850857351897931
+      GABITE_11: 1256021867443968441
+      GABITE_12: 7317830339193362786
+      GABITE_13: 6602516240206659599
+      GABITE_14: -3496196143740317688
+      GABITE_15: -4970385860305118229
+      GABITE_16: -5890427296641664067
+      GABITE_17: -6957385295159487606
+      GABITE_18: -1401376868875821993
+      GABITE_19: 8370286080278430187
+      GABITE_2: 5674078748484544508
+      GABITE_20: 3301700320463427202
+      GABITE_21: -5432733051964132623
+      GABITE_22: 6843221634117969958
+      GABITE_23: 4332971069151201227
+      GABITE_24: 1716703827745034977
+      GABITE_25: -8236548809432686925
+      GABITE_26: -4917676182637862754
+      GABITE_3: 127340642587472112
+      GABITE_4: -7146428194563845354
+      GABITE_5: 1888204642506799527
+      GABITE_6: 1743822030456822974
+      GABITE_7: -1647982126597145531
+      GABITE_8: -4157990354862259712
+      GABITE_9: 3116655150291858795
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

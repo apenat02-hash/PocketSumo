@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 97b172c8176b5504caacc88329c54d68
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4182420820920344345
+    second: KUBFU_0
+  - first:
+      213: -4581348008835170401
+    second: KUBFU_1
+  - first:
+      213: -8156769164287886655
+    second: KUBFU_2
+  - first:
+      213: 3114194324934822936
+    second: KUBFU_3
+  - first:
+      213: 5988766003645379679
+    second: KUBFU_4
+  - first:
+      213: -4448542378573440306
+    second: KUBFU_5
+  - first:
+      213: 6123886319603275636
+    second: KUBFU_6
+  - first:
+      213: -3947727144344340263
+    second: KUBFU_7
+  - first:
+      213: 8169168959838527025
+    second: KUBFU_8
+  - first:
+      213: -6716327987487173409
+    second: KUBFU_9
+  - first:
+      213: 5048957491029754582
+    second: KUBFU_10
+  - first:
+      213: -5362201463657808324
+    second: KUBFU_11
+  - first:
+      213: -3144912543121838816
+    second: KUBFU_12
+  - first:
+      213: -6914338868982057407
+    second: KUBFU_13
+  - first:
+      213: 8087833743569991706
+    second: KUBFU_14
+  - first:
+      213: -6878432545130092632
+    second: KUBFU_15
+  - first:
+      213: 929368001393072405
+    second: KUBFU_16
+  - first:
+      213: -742348069303115407
+    second: KUBFU_17
+  - first:
+      213: -3000597486385181608
+    second: KUBFU_18
+  - first:
+      213: -4340562035556171878
+    second: KUBFU_19
+  - first:
+      213: 1021955334805052488
+    second: KUBFU_20
+  - first:
+      213: 6349528230215394618
+    second: KUBFU_21
+  - first:
+      213: -542758714658794833
+    second: KUBFU_22
+  - first:
+      213: 7925890728766679836
+    second: KUBFU_23
+  - first:
+      213: 7844125290474406606
+    second: KUBFU_24
+  - first:
+      213: 5915031820578959026
+    second: KUBFU_25
+  - first:
+      213: -2204860799683227752
+    second: KUBFU_26
+  - first:
+      213: -2034724132797590195
+    second: KUBFU_27
+  - first:
+      213: 2053703044126287844
+    second: KUBFU_28
+  - first:
+      213: 6829227312848425756
+    second: KUBFU_29
+  - first:
+      213: 8218003195994146511
+    second: KUBFU_30
+  - first:
+      213: -6772878124369882599
+    second: KUBFU_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KUBFU_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 20
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e068db3c6e05f5c0800000000000000
+      internalID: -4182420820920344345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_1
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 20
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fbfec4248cb60c0800000000000000
+      internalID: -4581348008835170401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_2
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 20
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cab2c759a55dce80800000000000000
+      internalID: -8156769164287886655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_3
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 20
+        width: 42
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c07432d37d73b20800000000000000
+      internalID: 3114194324934822936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_4
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 20
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54f73253fe5c1350800000000000000
+      internalID: 5988766003645379679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_5
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 20
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecadbdca64a9342c0800000000000000
+      internalID: -4448542378573440306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_6
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 20
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477d3d4792a6cf450800000000000000
+      internalID: 6123886319603275636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_7
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 20
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d83033041bd639c0800000000000000
+      internalID: -3947727144344340263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_8
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 20
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e925903e7be5170800000000000000
+      internalID: 8169168959838527025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_9
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 20
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd410dea74fcac2a0800000000000000
+      internalID: -6716327987487173409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_10
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 20
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d240ea6610811640800000000000000
+      internalID: 5048957491029754582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_11
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 20
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3eb890dd22a595b0800000000000000
+      internalID: -5362201463657808324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_12
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 20
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d6d8954b60b54d0800000000000000
+      internalID: -3144912543121838816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_13
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 20
+        width: 42
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146f5a1be655b00a0800000000000000
+      internalID: -6914338868982057407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_14
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 20
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1838e740f1cd3070800000000000000
+      internalID: 8087833743569991706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_15
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 20
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7e8003b06ea80a0800000000000000
+      internalID: -6878432545130092632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_16
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 20
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51916a4f547c5ec00800000000000000
+      internalID: 929368001393072405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_17
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 20
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171ad753d56a2b5f0800000000000000
+      internalID: -742348069303115407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_18
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 20
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cc416eb7cbb56d0800000000000000
+      internalID: -3000597486385181608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_19
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 20
+        width: 42
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fb02173d933c3c0800000000000000
+      internalID: -4340562035556171878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_20
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 20
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cde5366f6be2e00800000000000000
+      internalID: 1021955334805052488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_21
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 20
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35ad4db84e0e1850800000000000000
+      internalID: 6349528230215394618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_22
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 20
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2d30e13dbb778f0800000000000000
+      internalID: -542758714658794833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_23
+      rect:
+        serializedVersion: 2
+        x: 2237
+        y: 20
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b23b8ef9b6efd60800000000000000
+      internalID: 7925890728766679836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_24
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 20
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec28268446eebdc60800000000000000
+      internalID: 7844125290474406606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_25
+      rect:
+        serializedVersion: 2
+        x: 2429
+        y: 20
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2beadb40a1a661250800000000000000
+      internalID: 5915031820578959026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_26
+      rect:
+        serializedVersion: 2
+        x: 2523
+        y: 20
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f82b7d8c2c661e0800000000000000
+      internalID: -2204860799683227752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_27
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 20
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d455fa08e2533c3e0800000000000000
+      internalID: -2034724132797590195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_28
+      rect:
+        serializedVersion: 2
+        x: 2714
+        y: 20
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e72943a908308c10800000000000000
+      internalID: 2053703044126287844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_29
+      rect:
+        serializedVersion: 2
+        x: 2810
+        y: 20
+        width: 42
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13d9b8ee0a46ce50800000000000000
+      internalID: 6829227312848425756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_30
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 20
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6814cad563c0270800000000000000
+      internalID: 8218003195994146511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KUBFU_31
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 20
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9125be9ea37e102a0800000000000000
+      internalID: -6772878124369882599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KUBFU_0: -4182420820920344345
+      KUBFU_1: -4581348008835170401
+      KUBFU_10: 5048957491029754582
+      KUBFU_11: -5362201463657808324
+      KUBFU_12: -3144912543121838816
+      KUBFU_13: -6914338868982057407
+      KUBFU_14: 8087833743569991706
+      KUBFU_15: -6878432545130092632
+      KUBFU_16: 929368001393072405
+      KUBFU_17: -742348069303115407
+      KUBFU_18: -3000597486385181608
+      KUBFU_19: -4340562035556171878
+      KUBFU_2: -8156769164287886655
+      KUBFU_20: 1021955334805052488
+      KUBFU_21: 6349528230215394618
+      KUBFU_22: -542758714658794833
+      KUBFU_23: 7925890728766679836
+      KUBFU_24: 7844125290474406606
+      KUBFU_25: 5915031820578959026
+      KUBFU_26: -2204860799683227752
+      KUBFU_27: -2034724132797590195
+      KUBFU_28: 2053703044126287844
+      KUBFU_29: 6829227312848425756
+      KUBFU_3: 3114194324934822936
+      KUBFU_30: 8218003195994146511
+      KUBFU_31: -6772878124369882599
+      KUBFU_4: 5988766003645379679
+      KUBFU_5: -4448542378573440306
+      KUBFU_6: 6123886319603275636
+      KUBFU_7: -3947727144344340263
+      KUBFU_8: 8169168959838527025
+      KUBFU_9: -6716327987487173409
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

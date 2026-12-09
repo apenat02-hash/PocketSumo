@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: cbfb0dea27b64d64daed99936c8455fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3230706143501112596
+    second: JOLTIK_0
+  - first:
+      213: -6319644444014910396
+    second: JOLTIK_1
+  - first:
+      213: -3541137030907261724
+    second: JOLTIK_2
+  - first:
+      213: 6950360415621675128
+    second: JOLTIK_3
+  - first:
+      213: -7417251362268592430
+    second: JOLTIK_4
+  - first:
+      213: 8864189318159175917
+    second: JOLTIK_5
+  - first:
+      213: 797620529528052072
+    second: JOLTIK_6
+  - first:
+      213: -5380287023051283456
+    second: JOLTIK_7
+  - first:
+      213: 7527958779514895385
+    second: JOLTIK_8
+  - first:
+      213: -2703669998245633683
+    second: JOLTIK_9
+  - first:
+      213: -5486978170506814692
+    second: JOLTIK_10
+  - first:
+      213: 166787723478365195
+    second: JOLTIK_11
+  - first:
+      213: 8133234589467254804
+    second: JOLTIK_12
+  - first:
+      213: 9023963128890049526
+    second: JOLTIK_13
+  - first:
+      213: 3973361787275207609
+    second: JOLTIK_14
+  - first:
+      213: -2497588569433344987
+    second: JOLTIK_15
+  - first:
+      213: -7002540403985810406
+    second: JOLTIK_16
+  - first:
+      213: 1362943800794139198
+    second: JOLTIK_17
+  - first:
+      213: -5114264601503125194
+    second: JOLTIK_18
+  - first:
+      213: 7792793631969617857
+    second: JOLTIK_19
+  - first:
+      213: -7537857575832911445
+    second: JOLTIK_20
+  - first:
+      213: -2541562675821848322
+    second: JOLTIK_21
+  - first:
+      213: 7086643504809508882
+    second: JOLTIK_22
+  - first:
+      213: -2242755861945383837
+    second: JOLTIK_23
+  - first:
+      213: -3136195816313155797
+    second: JOLTIK_24
+  - first:
+      213: 6140638369531997889
+    second: JOLTIK_25
+  - first:
+      213: -6651713797142400748
+    second: JOLTIK_26
+  - first:
+      213: -4344862398160423492
+    second: JOLTIK_27
+  - first:
+      213: 1065861765820259991
+    second: JOLTIK_28
+  - first:
+      213: -4940593396373142921
+    second: JOLTIK_29
+  - first:
+      213: 4369446952956013808
+    second: JOLTIK_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JOLTIK_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaa1f621e93a23d0800000000000000
+      internalID: -3230706143501112596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 3
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44468bf6cdc1c48a0800000000000000
+      internalID: -6319644444014910396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec8ac3d1aa5bdec0800000000000000
+      internalID: -3541137030907261724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_3
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 8
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878f01239f3a47060800000000000000
+      internalID: 6950360415621675128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_4
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 6
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6c23e2f21a01990800000000000000
+      internalID: -7417251362268592430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_5
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 4
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de090ba683de30b70800000000000000
+      internalID: 8864189318159175917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_6
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869141845a7b11b00800000000000000
+      internalID: 797620529528052072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_7
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 3
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004626165716555b0800000000000000
+      internalID: -5380287023051283456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_8
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cb4c800aea87860800000000000000
+      internalID: 7527958779514895385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_9
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 8
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6120b41672aa7ad0800000000000000
+      internalID: -2703669998245633683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_10
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 6
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b5e98dc665ad3b0800000000000000
+      internalID: -5486978170506814692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_11
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 4
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04f2d20d8c805200800000000000000
+      internalID: 166787723478365195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_12
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410ad1474cd0fd070800000000000000
+      internalID: 8133234589467254804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_13
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 3
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3c6bb97ae8b3d70800000000000000
+      internalID: 9023963128890049526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_14
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b366a66e77342730800000000000000
+      internalID: 3973361787275207609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_15
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 8
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52479dbcd68c65dd0800000000000000
+      internalID: -2497588569433344987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_16
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 6
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cfa178a9af1de90800000000000000
+      internalID: -7002540403985810406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_17
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 4
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ac7276a262ae210800000000000000
+      internalID: 1362943800794139198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_18
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6313d04017b7609b0800000000000000
+      internalID: -5114264601503125194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_19
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7a9713580952c60800000000000000
+      internalID: 7792793631969617857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_20
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba10ef8d876246790800000000000000
+      internalID: -7537857575832911445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_21
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef85f3d463e8abcd0800000000000000
+      internalID: -2541562675821848322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_22
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210000298b0d85260800000000000000
+      internalID: 7086643504809508882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_23
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36402da1d6120e0e0800000000000000
+      internalID: -2242755861945383837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_24
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f8696758ef974d0800000000000000
+      internalID: -3136195816313155797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_25
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cea616001ee73550800000000000000
+      internalID: 6140638369531997889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_26
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41133c53b8d50b3a0800000000000000
+      internalID: -6651713797142400748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_27
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb532bf3ba2f3b3c0800000000000000
+      internalID: -4344862398160423492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_28
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e136bf0a3bace00800000000000000
+      internalID: 1065861765820259991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_29
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772c98d7b7c7f6bb0800000000000000
+      internalID: -4940593396373142921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JOLTIK_30
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 4
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc2bd77ad463ac30800000000000000
+      internalID: 4369446952956013808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      JOLTIK_0: -3230706143501112596
+      JOLTIK_1: -6319644444014910396
+      JOLTIK_10: -5486978170506814692
+      JOLTIK_11: 166787723478365195
+      JOLTIK_12: 8133234589467254804
+      JOLTIK_13: 9023963128890049526
+      JOLTIK_14: 3973361787275207609
+      JOLTIK_15: -2497588569433344987
+      JOLTIK_16: -7002540403985810406
+      JOLTIK_17: 1362943800794139198
+      JOLTIK_18: -5114264601503125194
+      JOLTIK_19: 7792793631969617857
+      JOLTIK_2: -3541137030907261724
+      JOLTIK_20: -7537857575832911445
+      JOLTIK_21: -2541562675821848322
+      JOLTIK_22: 7086643504809508882
+      JOLTIK_23: -2242755861945383837
+      JOLTIK_24: -3136195816313155797
+      JOLTIK_25: 6140638369531997889
+      JOLTIK_26: -6651713797142400748
+      JOLTIK_27: -4344862398160423492
+      JOLTIK_28: 1065861765820259991
+      JOLTIK_29: -4940593396373142921
+      JOLTIK_3: 6950360415621675128
+      JOLTIK_30: 4369446952956013808
+      JOLTIK_4: -7417251362268592430
+      JOLTIK_5: 8864189318159175917
+      JOLTIK_6: 797620529528052072
+      JOLTIK_7: -5380287023051283456
+      JOLTIK_8: 7527958779514895385
+      JOLTIK_9: -2703669998245633683
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: f685197d98bcd5b42bbffbe7840638d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8886140683237160482
+    second: FROSLASS_1_0
+  - first:
+      213: 4949930051988013145
+    second: FROSLASS_1_1
+  - first:
+      213: 6195023994563805985
+    second: FROSLASS_1_2
+  - first:
+      213: 2878691738879700581
+    second: FROSLASS_1_3
+  - first:
+      213: 2900886023798817580
+    second: FROSLASS_1_4
+  - first:
+      213: 5874080680721552407
+    second: FROSLASS_1_5
+  - first:
+      213: 1798506817440406382
+    second: FROSLASS_1_6
+  - first:
+      213: 4146994434769014728
+    second: FROSLASS_1_7
+  - first:
+      213: -5174755673450200284
+    second: FROSLASS_1_8
+  - first:
+      213: -7245113539735641581
+    second: FROSLASS_1_9
+  - first:
+      213: 8699121708704288631
+    second: FROSLASS_1_10
+  - first:
+      213: -5334389440397380317
+    second: FROSLASS_1_11
+  - first:
+      213: -282941697772327938
+    second: FROSLASS_1_12
+  - first:
+      213: -1264516904140339280
+    second: FROSLASS_1_13
+  - first:
+      213: -7924993680574677956
+    second: FROSLASS_1_14
+  - first:
+      213: -7430850530642054220
+    second: FROSLASS_1_15
+  - first:
+      213: 6100278391123284570
+    second: FROSLASS_1_16
+  - first:
+      213: 8518352294652898382
+    second: FROSLASS_1_17
+  - first:
+      213: -3752785326413397192
+    second: FROSLASS_1_18
+  - first:
+      213: -3695370555345256671
+    second: FROSLASS_1_19
+  - first:
+      213: -3265725659068489335
+    second: FROSLASS_1_20
+  - first:
+      213: -635266079185859217
+    second: FROSLASS_1_21
+  - first:
+      213: -409131889759604153
+    second: FROSLASS_1_22
+  - first:
+      213: -2131124405136181383
+    second: FROSLASS_1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FROSLASS_1_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 14
+        width: 72
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2267f70eed9e15b70800000000000000
+      internalID: 8886140683237160482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 14
+        width: 73
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950c6cb082fa1b440800000000000000
+      internalID: 4949930051988013145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_2
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 14
+        width: 73
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1234ffa108529f550800000000000000
+      internalID: 6195023994563805985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_3
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 14
+        width: 77
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ea6c172ea23f720800000000000000
+      internalID: 2878691738879700581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_4
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 14
+        width: 80
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c238c661874024820800000000000000
+      internalID: 2900886023798817580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_5
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 14
+        width: 80
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7149464c14de48150800000000000000
+      internalID: 5874080680721552407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_6
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 15
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b57abeb6495f810800000000000000
+      internalID: 1798506817440406382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_7
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 15
+        width: 76
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfcde977751d8930800000000000000
+      internalID: 4146994434769014728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_8
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 16
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423409cc1239f28b0800000000000000
+      internalID: -5174755673450200284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_9
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 14
+        width: 73
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3122fa23f9f247b90800000000000000
+      internalID: -7245113539735641581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_10
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 14
+        width: 72
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f4539aa1d79b870800000000000000
+      internalID: 8699121708704288631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_11
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 14
+        width: 72
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325f487111178f5b0800000000000000
+      internalID: -5334389440397380317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_12
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 15
+        width: 72
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb6224660ac21cf0800000000000000
+      internalID: -282941697772327938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_13
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 16
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b70d3c4398837ee0800000000000000
+      internalID: -1264516904140339280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_14
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 16
+        width: 78
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c71266c34c40290800000000000000
+      internalID: -7924993680574677956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_15
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 14
+        width: 80
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3be0e00d050e890800000000000000
+      internalID: -7430850530642054220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_16
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 14
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5215e540ea88a450800000000000000
+      internalID: 6100278391123284570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_17
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 14
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c6b62a744473670800000000000000
+      internalID: 8518352294652898382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_18
+      rect:
+        serializedVersion: 2
+        x: 2189
+        y: 14
+        width: 76
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833c4d4f0ad6bebc0800000000000000
+      internalID: -3752785326413397192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_19
+      rect:
+        serializedVersion: 2
+        x: 2309
+        y: 16
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f353f0f0867bcc0800000000000000
+      internalID: -3695370555345256671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_20
+      rect:
+        serializedVersion: 2
+        x: 2429
+        y: 16
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981285dc0dfcda2d0800000000000000
+      internalID: -3265725659068489335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_21
+      rect:
+        serializedVersion: 2
+        x: 2549
+        y: 16
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d8544edd41f27f0800000000000000
+      internalID: -635266079185859217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_22
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 14
+        width: 72
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7423894c6b8725af0800000000000000
+      internalID: -409131889759604153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FROSLASS_1_23
+      rect:
+        serializedVersion: 2
+        x: 2789
+        y: 14
+        width: 72
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97731bb05a9bc62e0800000000000000
+      internalID: -2131124405136181383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FROSLASS_1_0: 8886140683237160482
+      FROSLASS_1_1: 4949930051988013145
+      FROSLASS_1_10: 8699121708704288631
+      FROSLASS_1_11: -5334389440397380317
+      FROSLASS_1_12: -282941697772327938
+      FROSLASS_1_13: -1264516904140339280
+      FROSLASS_1_14: -7924993680574677956
+      FROSLASS_1_15: -7430850530642054220
+      FROSLASS_1_16: 6100278391123284570
+      FROSLASS_1_17: 8518352294652898382
+      FROSLASS_1_18: -3752785326413397192
+      FROSLASS_1_19: -3695370555345256671
+      FROSLASS_1_2: 6195023994563805985
+      FROSLASS_1_20: -3265725659068489335
+      FROSLASS_1_21: -635266079185859217
+      FROSLASS_1_22: -409131889759604153
+      FROSLASS_1_23: -2131124405136181383
+      FROSLASS_1_3: 2878691738879700581
+      FROSLASS_1_4: 2900886023798817580
+      FROSLASS_1_5: 5874080680721552407
+      FROSLASS_1_6: 1798506817440406382
+      FROSLASS_1_7: 4146994434769014728
+      FROSLASS_1_8: -5174755673450200284
+      FROSLASS_1_9: -7245113539735641581
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 262ef0b610da72e419c7fb1fb57ff04e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3412098515966648383
+    second: PURRLOIN_0
+  - first:
+      213: 3908311248291579490
+    second: PURRLOIN_1
+  - first:
+      213: -6239318353739701467
+    second: PURRLOIN_2
+  - first:
+      213: -1593409176539310403
+    second: PURRLOIN_3
+  - first:
+      213: -9121902469124093175
+    second: PURRLOIN_4
+  - first:
+      213: 444109350401932939
+    second: PURRLOIN_5
+  - first:
+      213: 7158107927158959240
+    second: PURRLOIN_6
+  - first:
+      213: -7438352205497515428
+    second: PURRLOIN_7
+  - first:
+      213: 3008466981056934280
+    second: PURRLOIN_8
+  - first:
+      213: 5197980090513260792
+    second: PURRLOIN_9
+  - first:
+      213: -2279660907520001582
+    second: PURRLOIN_10
+  - first:
+      213: -6856675233650747726
+    second: PURRLOIN_11
+  - first:
+      213: -8504289714508957285
+    second: PURRLOIN_12
+  - first:
+      213: -9169409285111934011
+    second: PURRLOIN_13
+  - first:
+      213: -7368343822491486906
+    second: PURRLOIN_14
+  - first:
+      213: -8716990310879811574
+    second: PURRLOIN_15
+  - first:
+      213: -2677470525358321737
+    second: PURRLOIN_16
+  - first:
+      213: -2338683753198380645
+    second: PURRLOIN_17
+  - first:
+      213: 2380886709448869884
+    second: PURRLOIN_18
+  - first:
+      213: 8087667224802590581
+    second: PURRLOIN_19
+  - first:
+      213: -7060688978742508334
+    second: PURRLOIN_20
+  - first:
+      213: -7164647297909060474
+    second: PURRLOIN_21
+  - first:
+      213: -3760448763897089618
+    second: PURRLOIN_22
+  - first:
+      213: 6985788291752940901
+    second: PURRLOIN_23
+  - first:
+      213: -6660086261522049046
+    second: PURRLOIN_24
+  - first:
+      213: 8282495520935774282
+    second: PURRLOIN_25
+  - first:
+      213: -5912900912487521633
+    second: PURRLOIN_26
+  - first:
+      213: -8136016771119228492
+    second: PURRLOIN_27
+  - first:
+      213: 1561859126452290337
+    second: PURRLOIN_28
+  - first:
+      213: -5523213231520717738
+    second: PURRLOIN_29
+  - first:
+      213: 39263495534665218
+    second: PURRLOIN_30
+  - first:
+      213: 1287648688601055685
+    second: PURRLOIN_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PURRLOIN_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf9b215a7ac5a0d0800000000000000
+      internalID: -3412098515966648383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266451a8f5c1d3630800000000000000
+      internalID: 3908311248291579490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_2
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52325ccb30d7969a0800000000000000
+      internalID: -6239318353739701467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_3
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6d682dbc213e9e0800000000000000
+      internalID: -1593409176539310403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_4
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 1
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b8914c80e786180800000000000000
+      internalID: -9121902469124093175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_5
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ef228e91bc92600800000000000000
+      internalID: 444109350401932939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_6
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ca7360c35b65360800000000000000
+      internalID: 7158107927158959240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_7
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52c315441aa5c890800000000000000
+      internalID: -7438352205497515428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_8
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881f36c97c830c920800000000000000
+      internalID: 3008466981056934280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_9
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0889c2a5fe22840800000000000000
+      internalID: 5197980090513260792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_10
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9fce69b740d50e0800000000000000
+      internalID: -2279660907520001582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_11
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b65706043238d0a0800000000000000
+      internalID: -6856675233650747726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_12
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 1
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b997fa3ff81baf980800000000000000
+      internalID: -8504289714508957285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_13
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c31cb836d6bfb080800000000000000
+      internalID: -9169409285111934011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_14
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645737525526eb990800000000000000
+      internalID: -7368343822491486906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_15
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08ac713f77070780800000000000000
+      internalID: -8716990310879811574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_16
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf40773eb6b7dad0800000000000000
+      internalID: -2677470525358321737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_17
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9912a074835b8fd0800000000000000
+      internalID: -2338683753198380645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_18
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7062709db9a0120800000000000000
+      internalID: 2380886709448869884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_19
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f7deb9d7a2d3070800000000000000
+      internalID: 8087667224802590581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_20
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4898078c4630e90800000000000000
+      internalID: -7060688978742508334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_21
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 1
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c0b231e3f029c90800000000000000
+      internalID: -7164647297909060474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_22
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea17bdfd5c330dbc0800000000000000
+      internalID: -3760448763897089618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_23
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 1
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5655406607182f060800000000000000
+      internalID: 6985788291752940901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_24
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1
+        width: 56
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7d480f4de9293a0800000000000000
+      internalID: -6660086261522049046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_25
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4804233bc551f270800000000000000
+      internalID: 8282495520935774282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_26
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 1
+        width: 60
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92291fa2f721fda0800000000000000
+      internalID: -5912900912487521633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_27
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 1
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b951d66adf071f80800000000000000
+      internalID: -8136016771119228492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_28
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1
+        width: 56
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1230465b996dca510800000000000000
+      internalID: 1561859126452290337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_29
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 1
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654687444da9953b0800000000000000
+      internalID: -5523213231520717738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_30
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20edbffe0fd7b8000800000000000000
+      internalID: 39263495534665218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PURRLOIN_31
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 1
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c14097f8a5aed110800000000000000
+      internalID: 1287648688601055685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PURRLOIN_0: -3412098515966648383
+      PURRLOIN_1: 3908311248291579490
+      PURRLOIN_10: -2279660907520001582
+      PURRLOIN_11: -6856675233650747726
+      PURRLOIN_12: -8504289714508957285
+      PURRLOIN_13: -9169409285111934011
+      PURRLOIN_14: -7368343822491486906
+      PURRLOIN_15: -8716990310879811574
+      PURRLOIN_16: -2677470525358321737
+      PURRLOIN_17: -2338683753198380645
+      PURRLOIN_18: 2380886709448869884
+      PURRLOIN_19: 8087667224802590581
+      PURRLOIN_2: -6239318353739701467
+      PURRLOIN_20: -7060688978742508334
+      PURRLOIN_21: -7164647297909060474
+      PURRLOIN_22: -3760448763897089618
+      PURRLOIN_23: 6985788291752940901
+      PURRLOIN_24: -6660086261522049046
+      PURRLOIN_25: 8282495520935774282
+      PURRLOIN_26: -5912900912487521633
+      PURRLOIN_27: -8136016771119228492
+      PURRLOIN_28: 1561859126452290337
+      PURRLOIN_29: -5523213231520717738
+      PURRLOIN_3: -1593409176539310403
+      PURRLOIN_30: 39263495534665218
+      PURRLOIN_31: 1287648688601055685
+      PURRLOIN_4: -9121902469124093175
+      PURRLOIN_5: 444109350401932939
+      PURRLOIN_6: 7158107927158959240
+      PURRLOIN_7: -7438352205497515428
+      PURRLOIN_8: 3008466981056934280
+      PURRLOIN_9: 5197980090513260792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

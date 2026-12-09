@@ -691,6 +691,7 @@ GameObject:
   - component: {fileID: 519420031}
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
+  - component: {fileID: 519420033}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -785,7 +786,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 3
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -810,12 +811,26 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.69, y: -0.17, z: -10}
+  m_LocalPosition: {x: -0.69, y: 1.35, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &519420033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbf26c00fb3fecc40a31c3ce03959bb0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
+  objetivo: {fileID: 1217181829}
+  mapaRenderer: {fileID: 419759203}
 --- !u!1 &566010406
 GameObject:
   m_ObjectHideFlags: 0
@@ -1454,6 +1469,9 @@ GameObject:
   - component: {fileID: 1217181827}
   - component: {fileID: 1217181830}
   - component: {fileID: 1217181832}
+  - component: {fileID: 1217181835}
+  - component: {fileID: 1217181834}
+  - component: {fileID: 1217181833}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1613,6 +1631,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   velocidad: 2.5
+  multiplicadorSprint: 1.8
 --- !u!95 &1217181832
 Animator:
   serializedVersion: 7
@@ -1635,6 +1654,129 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1217181833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217181826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc2150a0bd945dc4880a313de21c5dc1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PokemonAnil.UI.MenuPausaVista
+  menu: {fileID: 0}
+  estadoJugador: {fileID: 0}
+  bgTop: {fileID: 21300000, guid: cdf81feb0a20e4343a11b5af813df5b2, type: 3}
+  bgMid: {fileID: 21300000, guid: c7ba9c52b1530124880fe1e9d657731c, type: 3}
+  bgBtm: {fileID: 21300000, guid: 989ffbd33ba625b4db67295d65542a2b, type: 3}
+  selector: {fileID: 21300000, guid: 69ce19ca39bc797458804355b152941a, type: 3}
+  iconos:
+  - opcion: 0
+    normal: {fileID: 21300000, guid: dace80b470aea8843bec91780658d97f, type: 3}
+    seleccionado: {fileID: 21300000, guid: cbd0cad3924aa994b9ff565a842872a7, type: 3}
+    seleccionadoFemenino: {fileID: 0}
+  - opcion: 1
+    normal: {fileID: 21300000, guid: c92149bb662258941a92ea3d53b87e45, type: 3}
+    seleccionado: {fileID: 21300000, guid: a323dba49521156499d83c457abdc6e5, type: 3}
+    seleccionadoFemenino: {fileID: 0}
+  - opcion: 2
+    normal: {fileID: 21300000, guid: be243c57630b79745a78470b476e549d, type: 3}
+    seleccionado: {fileID: 21300000, guid: 7f6d433b9216fea4d8cdb78e29365e28, type: 3}
+    seleccionadoFemenino: {fileID: 21300000, guid: 2715d696bbc626b4da96a5a4ac5b4e66, type: 3}
+  - opcion: 3
+    normal: {fileID: 21300000, guid: 66738d498b8175840b015d9bf72a3376, type: 3}
+    seleccionado: {fileID: 21300000, guid: 06e5cf72bfbede34da67ede19c9d8ab2, type: 3}
+    seleccionadoFemenino: {fileID: 0}
+  - opcion: 4
+    normal: {fileID: 21300000, guid: 6f0462e7af93fcc48bbef14ddfc9c92e, type: 3}
+    seleccionado: {fileID: 21300000, guid: 7230c9057d9f3a2489d143079d88ee5a, type: 3}
+    seleccionadoFemenino: {fileID: 21300000, guid: b0fd2d4a5ea0c6145b6bd3d5fa7bbc31, type: 3}
+  - opcion: 5
+    normal: {fileID: 21300000, guid: 001da580f50f5df4885a55a083421f38, type: 3}
+    seleccionado: {fileID: 21300000, guid: 1e6e60e56f630bb4da4a6ef9706bcb9c, type: 3}
+    seleccionadoFemenino: {fileID: 0}
+  - opcion: 6
+    normal: {fileID: 21300000, guid: 1381912490538f546bb17cf21278c684, type: 3}
+    seleccionado: {fileID: 21300000, guid: 13ec498e09f98884c8d6e07f9367e95d, type: 3}
+    seleccionadoFemenino: {fileID: 0}
+  fuente: {fileID: 0}
+  tamanoFuente: 29
+  colorTexto: {r: 0.98039216, g: 0.98039216, b: 0.98039216, a: 1}
+  colorSombra: {r: 0.29411766, g: 0.29411766, b: 0.29411766, a: 1}
+  distanciaSombra: {x: 2, y: -2}
+  desplazamientoTexto: {x: 0, y: 0}
+  resolucionReferencia: {x: 512, y: 384}
+  ordenCanvas: 100
+  fotogramasPorSegundo: 40
+--- !u!114 &1217181834
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217181826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f263603cfc5b324caebf2e3f8d4998c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PokemonAnil.UI.MenuPausa
+  configuracion: {fileID: 0}
+  estadoJugador: {fileID: 0}
+  componentesABloquear:
+  - {fileID: 0}
+  nombresScriptsABloquear:
+  - PlayerMovement
+  alAbrir:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11500000, guid: d48a24f77178f474f90bd9d7516c467e, type: 3}
+        m_TargetAssemblyTypeName: UnityEditor.MonoScript, UnityEditor.CoreModule
+        m_MethodName: set_name
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: PlayerMovement.cs
+          m_BoolArgument: 0
+        m_CallState: 2
+  alCerrar:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11500000, guid: d48a24f77178f474f90bd9d7516c467e, type: 3}
+        m_TargetAssemblyTypeName: UnityEditor.MonoScript, UnityEditor.CoreModule
+        m_MethodName: set_name
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: PlayerMovement.cs
+          m_BoolArgument: 0
+        m_CallState: 2
+  manejadoresOpciones: []
+  registrarEnConsola: 1
+  mostrarPanelDepuracion: 0
+--- !u!114 &1217181835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217181826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32b390d4082db914bb05b1bbf948610c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PokemonAnil.UI.EstadoJugadorMenu
+  tienePokedex: 1
+  pokemonEnEquipo: 1
+  nombreJugador: Jugador
+  jugadorEsMujer: 0
 --- !u!1 &1258989999
 GameObject:
   m_ObjectHideFlags: 0

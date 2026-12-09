@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 7be0b0952e5655046a3387528d2dc63c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8492064795871617123
+    second: WYRDEER_0
+  - first:
+      213: -4816236507017011214
+    second: WYRDEER_1
+  - first:
+      213: -9049177512220164534
+    second: WYRDEER_2
+  - first:
+      213: -1885754460743333207
+    second: WYRDEER_3
+  - first:
+      213: -227017011342377260
+    second: WYRDEER_4
+  - first:
+      213: 1574954380157450017
+    second: WYRDEER_5
+  - first:
+      213: -7083435085233100220
+    second: WYRDEER_6
+  - first:
+      213: -4499583194168435261
+    second: WYRDEER_7
+  - first:
+      213: -304522452327902082
+    second: WYRDEER_8
+  - first:
+      213: 5590561924663684498
+    second: WYRDEER_9
+  - first:
+      213: -3784002641239162457
+    second: WYRDEER_10
+  - first:
+      213: 3536870434731218613
+    second: WYRDEER_11
+  - first:
+      213: 7206652261913743111
+    second: WYRDEER_12
+  - first:
+      213: -4398709358692813103
+    second: WYRDEER_13
+  - first:
+      213: -1030106503706146325
+    second: WYRDEER_14
+  - first:
+      213: -7400243288382398288
+    second: WYRDEER_15
+  - first:
+      213: 8460286286857151157
+    second: WYRDEER_16
+  - first:
+      213: 7351416190901218413
+    second: WYRDEER_17
+  - first:
+      213: 44945758752818027
+    second: WYRDEER_18
+  - first:
+      213: -3541707368034211528
+    second: WYRDEER_19
+  - first:
+      213: 3616298943380234452
+    second: WYRDEER_20
+  - first:
+      213: 227332276629665188
+    second: WYRDEER_21
+  - first:
+      213: 983406853151506674
+    second: WYRDEER_22
+  - first:
+      213: -2568720980424124705
+    second: WYRDEER_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WYRDEER_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 5
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360278f50ffd9d570800000000000000
+      internalID: 8492064795871617123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 5
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff9bf41a6a492db0800000000000000
+      internalID: -4816236507017011214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_2
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 5
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ef9aa4ffcda6280800000000000000
+      internalID: -9049177512220164534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_3
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 5
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa09c12f4474d5e0800000000000000
+      internalID: -1885754460743333207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_4
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 5
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de77f02b3979dcf0800000000000000
+      internalID: -227017011342377260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_5
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 5
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127fabe0aac5bd510800000000000000
+      internalID: 1574954380157450017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_6
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 5
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a6423d15592bd90800000000000000
+      internalID: -7083435085233100220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_7
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 5
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdd54abce44e81c0800000000000000
+      internalID: -4499583194168435261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_8
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 5
+        width: 76
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e745dda617e16cbf0800000000000000
+      internalID: -304522452327902082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_9
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 5
+        width: 76
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d276e437aa59d40800000000000000
+      internalID: 5590561924663684498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_10
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 5
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1ccc375a58c7bc0800000000000000
+      internalID: -3784002641239162457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_11
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 5
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b65cb6dbec751130800000000000000
+      internalID: 3536870434731218613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_12
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 5
+        width: 70
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f422bbc0c230460800000000000000
+      internalID: 7206652261913743111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_13
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 5
+        width: 70
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6bde4c425a4f2c0800000000000000
+      internalID: -4398709358692813103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_14
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 5
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be986c5b79354b1f0800000000000000
+      internalID: -1030106503706146325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_15
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 5
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0af78ffed0d4990800000000000000
+      internalID: -7400243288382398288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_16
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 5
+        width: 76
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2aa3aad89f86570800000000000000
+      internalID: 8460286286857151157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_17
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 5
+        width: 76
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ce8be731a750660800000000000000
+      internalID: 7351416190901218413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_18
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 5
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b634f90fdedaf9000800000000000000
+      internalID: 44945758752818027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_19
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 5
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839efedd9e359dec0800000000000000
+      internalID: -3541707368034211528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_20
+      rect:
+        serializedVersion: 2
+        x: 2219
+        y: 5
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0acc1aabcaf2230800000000000000
+      internalID: 3616298943380234452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_21
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 5
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5fd7a4085a72300800000000000000
+      internalID: 227332276629665188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_22
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 5
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0c7c79253c5ad00800000000000000
+      internalID: 983406853151506674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WYRDEER_23
+      rect:
+        serializedVersion: 2
+        x: 2549
+        y: 5
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd61ab2c0e11a5cd0800000000000000
+      internalID: -2568720980424124705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WYRDEER_0: 8492064795871617123
+      WYRDEER_1: -4816236507017011214
+      WYRDEER_10: -3784002641239162457
+      WYRDEER_11: 3536870434731218613
+      WYRDEER_12: 7206652261913743111
+      WYRDEER_13: -4398709358692813103
+      WYRDEER_14: -1030106503706146325
+      WYRDEER_15: -7400243288382398288
+      WYRDEER_16: 8460286286857151157
+      WYRDEER_17: 7351416190901218413
+      WYRDEER_18: 44945758752818027
+      WYRDEER_19: -3541707368034211528
+      WYRDEER_2: -9049177512220164534
+      WYRDEER_20: 3616298943380234452
+      WYRDEER_21: 227332276629665188
+      WYRDEER_22: 983406853151506674
+      WYRDEER_23: -2568720980424124705
+      WYRDEER_3: -1885754460743333207
+      WYRDEER_4: -227017011342377260
+      WYRDEER_5: 1574954380157450017
+      WYRDEER_6: -7083435085233100220
+      WYRDEER_7: -4499583194168435261
+      WYRDEER_8: -304522452327902082
+      WYRDEER_9: 5590561924663684498
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

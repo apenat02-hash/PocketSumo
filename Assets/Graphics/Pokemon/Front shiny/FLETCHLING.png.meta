@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 13ccc9225b7b9ce409280d50f3347810
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3021786046028334609
+    second: FLETCHLING_0
+  - first:
+      213: 862985090421537783
+    second: FLETCHLING_1
+  - first:
+      213: -3608024005180315683
+    second: FLETCHLING_2
+  - first:
+      213: 596066852006452567
+    second: FLETCHLING_3
+  - first:
+      213: -5779837181292342183
+    second: FLETCHLING_4
+  - first:
+      213: 5569765966651698233
+    second: FLETCHLING_5
+  - first:
+      213: -4997701160692107560
+    second: FLETCHLING_6
+  - first:
+      213: 4069032979293039283
+    second: FLETCHLING_7
+  - first:
+      213: 4855348383743138067
+    second: FLETCHLING_8
+  - first:
+      213: 288296532931592281
+    second: FLETCHLING_9
+  - first:
+      213: -3923891502198689784
+    second: FLETCHLING_10
+  - first:
+      213: -7706718769939361504
+    second: FLETCHLING_11
+  - first:
+      213: -3740050208917247990
+    second: FLETCHLING_12
+  - first:
+      213: -8533007248932240579
+    second: FLETCHLING_13
+  - first:
+      213: -9178222933564789135
+    second: FLETCHLING_14
+  - first:
+      213: -1987271850190328970
+    second: FLETCHLING_15
+  - first:
+      213: -6949306388877289594
+    second: FLETCHLING_16
+  - first:
+      213: 3917216148322170862
+    second: FLETCHLING_17
+  - first:
+      213: 4955363562720455
+    second: FLETCHLING_18
+  - first:
+      213: -3473704455095936147
+    second: FLETCHLING_19
+  - first:
+      213: 2752444781318183176
+    second: FLETCHLING_20
+  - first:
+      213: 2645567785816566329
+    second: FLETCHLING_21
+  - first:
+      213: 728723648735015376
+    second: FLETCHLING_22
+  - first:
+      213: 2746910494758892856
+    second: FLETCHLING_23
+  - first:
+      213: -887379961796865706
+    second: FLETCHLING_24
+  - first:
+      213: 6129353525735532305
+    second: FLETCHLING_25
+  - first:
+      213: -8105917495779280934
+    second: FLETCHLING_26
+  - first:
+      213: 4425864462053999393
+    second: FLETCHLING_27
+  - first:
+      213: -181828455094700905
+    second: FLETCHLING_28
+  - first:
+      213: -7492360630985507691
+    second: FLETCHLING_29
+  - first:
+      213: 2827430597755719974
+    second: FLETCHLING_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FLETCHLING_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 3
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9bf3be9957016d0800000000000000
+      internalID: -3021786046028334609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 3
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbb8011e50f9fb00800000000000000
+      internalID: 862985090421537783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_2
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 3
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7252e8849bdedc0800000000000000
+      internalID: -3608024005180315683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_3
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 3
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dda30d4a7a54800800000000000000
+      internalID: 596066852006452567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_4
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 3
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954997dd4b4e9cfa0800000000000000
+      internalID: -5779837181292342183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_5
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 3
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ca55403a8cb4d40800000000000000
+      internalID: 5569765966651698233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_6
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 6
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6b367f54994aab0800000000000000
+      internalID: -4997701160692107560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_7
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 3
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba6c1e9feb187830800000000000000
+      internalID: 4069032979293039283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_8
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 3
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319d6c951a9a16340800000000000000
+      internalID: 4855348383743138067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_9
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 3
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9504d535b2c300400800000000000000
+      internalID: 288296532931592281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_10
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 3
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800f54ae7798b89c0800000000000000
+      internalID: -3923891502198689784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_11
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 3
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021dde55c1c3c0590800000000000000
+      internalID: -7706718769939361504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_12
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 3
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08ac5f862ca81cc0800000000000000
+      internalID: -3740050208917247990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_13
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 3
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d338f8ded1ba49980800000000000000
+      internalID: -8533007248932240579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_14
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 6
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ee687ced660a080800000000000000
+      internalID: -9178222933564789135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_15
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 3
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ba54108cacb64e0800000000000000
+      internalID: -1987271850190328970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_16
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 3
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687dd9788aa1f8f90800000000000000
+      internalID: -6949306388877289594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_17
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 3
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7ba25255fbc5630800000000000000
+      internalID: 3917216148322170862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_18
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 3
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc83ec70ea911000800000000000000
+      internalID: 4955363562720455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_19
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 3
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b905bd33ceacfc0800000000000000
+      internalID: -3473704455095936147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_20
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 3
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809195e02f5a23620800000000000000
+      internalID: 2752444781318183176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_21
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 6
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a20d662e1f6b420800000000000000
+      internalID: 2645567785816566329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_22
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 3
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1f64e2c42fc1a00800000000000000
+      internalID: 728723648735015376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_23
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 3
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83575ed8a8cfe1620800000000000000
+      internalID: 2746910494758892856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_24
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 3
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6515c4450a46fa3f0800000000000000
+      internalID: -887379961796865706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_25
+      rect:
+        serializedVersion: 2
+        x: 2429
+        y: 3
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11721449e86df0550800000000000000
+      internalID: 6129353525735532305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_26
+      rect:
+        serializedVersion: 2
+        x: 2525
+        y: 3
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7b37d0cfef18f80800000000000000
+      internalID: -8105917495779280934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_27
+      rect:
+        serializedVersion: 2
+        x: 2622
+        y: 3
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12301cc6744db6d30800000000000000
+      internalID: 4425864462053999393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_28
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 3
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794b504cbf30a7df0800000000000000
+      internalID: -181828455094700905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_29
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 6
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cbcfcc3b9c50890800000000000000
+      internalID: -7492360630985507691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLETCHLING_30
+      rect:
+        serializedVersion: 2
+        x: 2913
+        y: 3
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621dc46f52d0d3720800000000000000
+      internalID: 2827430597755719974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FLETCHLING_0: -3021786046028334609
+      FLETCHLING_1: 862985090421537783
+      FLETCHLING_10: -3923891502198689784
+      FLETCHLING_11: -7706718769939361504
+      FLETCHLING_12: -3740050208917247990
+      FLETCHLING_13: -8533007248932240579
+      FLETCHLING_14: -9178222933564789135
+      FLETCHLING_15: -1987271850190328970
+      FLETCHLING_16: -6949306388877289594
+      FLETCHLING_17: 3917216148322170862
+      FLETCHLING_18: 4955363562720455
+      FLETCHLING_19: -3473704455095936147
+      FLETCHLING_2: -3608024005180315683
+      FLETCHLING_20: 2752444781318183176
+      FLETCHLING_21: 2645567785816566329
+      FLETCHLING_22: 728723648735015376
+      FLETCHLING_23: 2746910494758892856
+      FLETCHLING_24: -887379961796865706
+      FLETCHLING_25: 6129353525735532305
+      FLETCHLING_26: -8105917495779280934
+      FLETCHLING_27: 4425864462053999393
+      FLETCHLING_28: -181828455094700905
+      FLETCHLING_29: -7492360630985507691
+      FLETCHLING_3: 596066852006452567
+      FLETCHLING_30: 2827430597755719974
+      FLETCHLING_4: -5779837181292342183
+      FLETCHLING_5: 5569765966651698233
+      FLETCHLING_6: -4997701160692107560
+      FLETCHLING_7: 4069032979293039283
+      FLETCHLING_8: 4855348383743138067
+      FLETCHLING_9: 288296532931592281
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

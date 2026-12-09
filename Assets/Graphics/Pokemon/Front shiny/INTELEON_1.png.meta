@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 7cf9d93eab0b7e04daa5c57dc65093cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8937733957948100817
+    second: INTELEON_1_0
+  - first:
+      213: -5080828158953506634
+    second: INTELEON_1_1
+  - first:
+      213: -2398241057061527840
+    second: INTELEON_1_2
+  - first:
+      213: 3400154001179114722
+    second: INTELEON_1_3
+  - first:
+      213: 56555224572111213
+    second: INTELEON_1_4
+  - first:
+      213: 6087966001065458141
+    second: INTELEON_1_5
+  - first:
+      213: 6162704684017467555
+    second: INTELEON_1_6
+  - first:
+      213: -7502086472677752352
+    second: INTELEON_1_7
+  - first:
+      213: 225252295343063634
+    second: INTELEON_1_8
+  - first:
+      213: -3993546946932422793
+    second: INTELEON_1_9
+  - first:
+      213: 2038629146093361743
+    second: INTELEON_1_10
+  - first:
+      213: 6134831014314933698
+    second: INTELEON_1_11
+  - first:
+      213: -2749029754680537058
+    second: INTELEON_1_12
+  - first:
+      213: -2646100358651163861
+    second: INTELEON_1_13
+  - first:
+      213: 1890692463731647922
+    second: INTELEON_1_14
+  - first:
+      213: 4176955811988186795
+    second: INTELEON_1_15
+  - first:
+      213: 6351426838268819271
+    second: INTELEON_1_16
+  - first:
+      213: 5629404748723417542
+    second: INTELEON_1_17
+  - first:
+      213: -4923383859975521801
+    second: INTELEON_1_18
+  - first:
+      213: -4391335566128918990
+    second: INTELEON_1_19
+  - first:
+      213: -7658131223810350727
+    second: INTELEON_1_20
+  - first:
+      213: -7298815322027699326
+    second: INTELEON_1_21
+  - first:
+      213: 5040546540964480021
+    second: INTELEON_1_22
+  - first:
+      213: 4687514326780357071
+    second: INTELEON_1_23
+  - first:
+      213: 2864237751479428385
+    second: INTELEON_1_24
+  - first:
+      213: 2217035685943506907
+    second: INTELEON_1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: INTELEON_1_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 0
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fae83c15ac6f380800000000000000
+      internalID: -8937733957948100817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 0
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b836c475b54d79b0800000000000000
+      internalID: -5080828158953506634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_2
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 0
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee171c077cb7bed0800000000000000
+      internalID: -2398241057061527840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_3
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 0
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec77ed9c06cf2f20800000000000000
+      internalID: 3400154001179114722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_4
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 0
+        width: 65
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6920d65dace8c000800000000000000
+      internalID: 56555224572111213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 0
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9792292dccc7450800000000000000
+      internalID: 6087966001065458141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_6
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 0
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a04f7a3243568550800000000000000
+      internalID: 6162704684017467555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 0
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e187c1d91c33e790800000000000000
+      internalID: -7502086472677752352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_8
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 0
+        width: 70
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252c3c8e4c1402300800000000000000
+      internalID: 225252295343063634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_9
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7774f32e5321498c0800000000000000
+      internalID: -3993546946932422793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_10
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a17a1486aaa4c10800000000000000
+      internalID: 2038629146093361743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_11
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd7a45cd4c432550800000000000000
+      internalID: 6134831014314933698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_12
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10994bc00c79d9d0800000000000000
+      internalID: -2749029754680537058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_13
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b40925eb9274bd0800000000000000
+      internalID: -2646100358651163861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_14
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5ab3847c61d3a10800000000000000
+      internalID: 1890692463731647922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_15
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba62f083e2787f930800000000000000
+      internalID: 4176955811988186795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_16
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74735efde0dc42850800000000000000
+      internalID: 6351426838268819271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_17
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 0
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c17e880bc9af1e40800000000000000
+      internalID: 5629404748723417542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_18
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 0
+        width: 70
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9744de670acabb0800000000000000
+      internalID: -4923383859975521801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_19
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 0
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ec853a197de03c0800000000000000
+      internalID: -4391335566128918990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_20
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 0
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971e479f93ad8b590800000000000000
+      internalID: -7658131223810350727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_21
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 0
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2835c59a22665ba90800000000000000
+      internalID: -7298815322027699326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_22
+      rect:
+        serializedVersion: 2
+        x: 2125
+        y: 0
+        width: 65
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51403008f5e93f540800000000000000
+      internalID: 5040546540964480021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_23
+      rect:
+        serializedVersion: 2
+        x: 2221
+        y: 0
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc92c47d1756d0140800000000000000
+      internalID: 4687514326780357071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_24
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 0
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125e1314f01dfb720800000000000000
+      internalID: 2864237751479428385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: INTELEON_1_25
+      rect:
+        serializedVersion: 2
+        x: 2413
+        y: 0
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7f603c53e74ce10800000000000000
+      internalID: 2217035685943506907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      INTELEON_1_0: -8937733957948100817
+      INTELEON_1_1: -5080828158953506634
+      INTELEON_1_10: 2038629146093361743
+      INTELEON_1_11: 6134831014314933698
+      INTELEON_1_12: -2749029754680537058
+      INTELEON_1_13: -2646100358651163861
+      INTELEON_1_14: 1890692463731647922
+      INTELEON_1_15: 4176955811988186795
+      INTELEON_1_16: 6351426838268819271
+      INTELEON_1_17: 5629404748723417542
+      INTELEON_1_18: -4923383859975521801
+      INTELEON_1_19: -4391335566128918990
+      INTELEON_1_2: -2398241057061527840
+      INTELEON_1_20: -7658131223810350727
+      INTELEON_1_21: -7298815322027699326
+      INTELEON_1_22: 5040546540964480021
+      INTELEON_1_23: 4687514326780357071
+      INTELEON_1_24: 2864237751479428385
+      INTELEON_1_25: 2217035685943506907
+      INTELEON_1_3: 3400154001179114722
+      INTELEON_1_4: 56555224572111213
+      INTELEON_1_5: 6087966001065458141
+      INTELEON_1_6: 6162704684017467555
+      INTELEON_1_7: -7502086472677752352
+      INTELEON_1_8: 225252295343063634
+      INTELEON_1_9: -3993546946932422793
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: ca2550a9e4bec254981ede62d6ca71b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8357258015797419793
+    second: Aura Inner_0
+  - first:
+      213: -3972720795860850893
+    second: Aura Inner_1
+  - first:
+      213: -771831917889307503
+    second: Aura Inner_2
+  - first:
+      213: 4549576216860870078
+    second: Aura Inner_3
+  - first:
+      213: 2468396717624891550
+    second: Aura Inner_4
+  - first:
+      213: -7616487521111542453
+    second: Aura Inner_5
+  - first:
+      213: 3817241862100527564
+    second: Aura Inner_6
+  - first:
+      213: 4925332809041914096
+    second: Aura Inner_7
+  - first:
+      213: 4426345089102647628
+    second: Aura Inner_8
+  - first:
+      213: 8375542099195039649
+    second: Aura Inner_9
+  - first:
+      213: 3411475448698133837
+    second: Aura Inner_10
+  - first:
+      213: 470072188296157544
+    second: Aura Inner_11
+  - first:
+      213: -3855297653934623363
+    second: Aura Inner_12
+  - first:
+      213: -5393729673996518090
+    second: Aura Inner_13
+  - first:
+      213: -5062937904699009094
+    second: Aura Inner_14
+  - first:
+      213: -1462701879812225893
+    second: Aura Inner_15
+  - first:
+      213: 7303465589401257230
+    second: Aura Inner_16
+  - first:
+      213: -7245233079542068658
+    second: Aura Inner_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aura Inner_0
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 425
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0eb100d1e050c80800000000000000
+      internalID: -8357258015797419793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 459
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33728ea0c7f0ed8c0800000000000000
+      internalID: -3972720795860850893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_2
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 459
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c36e3c5f6e945f0800000000000000
+      internalID: -771831917889307503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_3
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 425
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5ce8ce677532f30800000000000000
+      internalID: 4549576216860870078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 371
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9895ce8cb1814220800000000000000
+      internalID: 2468396717624891550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 371
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4573f314fccc4690800000000000000
+      internalID: -7616487521111542453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 303
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9a04cbf3199f430800000000000000
+      internalID: 3817241862100527564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_7
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 303
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f82583281c4a5440800000000000000
+      internalID: 4925332809041914096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_8
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 229
+        width: 8
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41124128698d6d30800000000000000
+      internalID: 4426345089102647628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_9
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 229
+        width: 8
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af89d7e927eb3470800000000000000
+      internalID: 8375542099195039649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_10
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 158
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d5e9788def75f20800000000000000
+      internalID: 3411475448698133837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_11
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 158
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869de2a2a28068600800000000000000
+      internalID: 470072188296157544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_12
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 99
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7574d1c53b3f7ac0800000000000000
+      internalID: -3855297653934623363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_13
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 99
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d34fe407f9525b0800000000000000
+      internalID: -5393729673996518090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_14
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 59
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab71e8edcc4dcb9b0800000000000000
+      internalID: -5062937904699009094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 44
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b940f79d36073bbe0800000000000000
+      internalID: -1462701879812225893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_16
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 44
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e050d85124f1b5560800000000000000
+      internalID: 7303465589401257230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura Inner_17
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 59
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a4cfaa6e2c37b90800000000000000
+      internalID: -7245233079542068658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Aura Inner_0: -8357258015797419793
+      Aura Inner_1: -3972720795860850893
+      Aura Inner_10: 3411475448698133837
+      Aura Inner_11: 470072188296157544
+      Aura Inner_12: -3855297653934623363
+      Aura Inner_13: -5393729673996518090
+      Aura Inner_14: -5062937904699009094
+      Aura Inner_15: -1462701879812225893
+      Aura Inner_16: 7303465589401257230
+      Aura Inner_17: -7245233079542068658
+      Aura Inner_2: -771831917889307503
+      Aura Inner_3: 4549576216860870078
+      Aura Inner_4: 2468396717624891550
+      Aura Inner_5: -7616487521111542453
+      Aura Inner_6: 3817241862100527564
+      Aura Inner_7: 4925332809041914096
+      Aura Inner_8: 4426345089102647628
+      Aura Inner_9: 8375542099195039649
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

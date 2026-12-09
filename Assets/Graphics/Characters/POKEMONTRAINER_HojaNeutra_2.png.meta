@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 36b025991d02fe741851e2140c44dea7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1417001324380355279
+    second: POKEMONTRAINER_HojaNeutra_2_0
+  - first:
+      213: 889221458633975367
+    second: POKEMONTRAINER_HojaNeutra_2_1
+  - first:
+      213: -6150097115573148950
+    second: POKEMONTRAINER_HojaNeutra_2_2
+  - first:
+      213: 7189828938171023066
+    second: POKEMONTRAINER_HojaNeutra_2_3
+  - first:
+      213: 4647057837943264084
+    second: POKEMONTRAINER_HojaNeutra_2_4
+  - first:
+      213: 3345030833581323778
+    second: POKEMONTRAINER_HojaNeutra_2_5
+  - first:
+      213: 2717443328654100650
+    second: POKEMONTRAINER_HojaNeutra_2_6
+  - first:
+      213: -7415977110639801732
+    second: POKEMONTRAINER_HojaNeutra_2_7
+  - first:
+      213: -5450031314748789514
+    second: POKEMONTRAINER_HojaNeutra_2_8
+  - first:
+      213: -7452744352495215123
+    second: POKEMONTRAINER_HojaNeutra_2_9
+  - first:
+      213: -784209004031697982
+    second: POKEMONTRAINER_HojaNeutra_2_10
+  - first:
+      213: 3237377992342783619
+    second: POKEMONTRAINER_HojaNeutra_2_11
+  - first:
+      213: -3497983088728969332
+    second: POKEMONTRAINER_HojaNeutra_2_12
+  - first:
+      213: 5440237561010918828
+    second: POKEMONTRAINER_HojaNeutra_2_13
+  - first:
+      213: -3110113604007448451
+    second: POKEMONTRAINER_HojaNeutra_2_14
+  - first:
+      213: -5237314217551900479
+    second: POKEMONTRAINER_HojaNeutra_2_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 191
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcaf2f962333aa310800000000000000
+      internalID: 1417001324380355279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 195
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74668809436275c00800000000000000
+      internalID: 889221458633975367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 193
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2ab1c024776aaa0800000000000000
+      internalID: -6150097115573148950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 195
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adef18f635767c360800000000000000
+      internalID: 7189828938171023066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 127
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4539d418b7aad7040800000000000000
+      internalID: 4647057837943264084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 133
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206f75602dfeb6e20800000000000000
+      internalID: 3345030833581323778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 131
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8cead4f4c46b520800000000000000
+      internalID: 2717443328654100650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_7
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 133
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a03e10c18251990800000000000000
+      internalID: -7415977110639801732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 63
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fca4ad05699d54b0800000000000000
+      internalID: -5450031314748789514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_9
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 69
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded59bb6f78829890800000000000000
+      internalID: -7452744352495215123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 67
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb1705d01eed15f0800000000000000
+      internalID: -784209004031697982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_11
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 69
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3864245b12a7dec20800000000000000
+      internalID: 3237377992342783619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 52
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f6cf5f9eaa47fc0800000000000000
+      internalID: -3497983088728969332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_13
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 3
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca51bc5fc3b9f7b40800000000000000
+      internalID: 5440237561010918828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70b60eb728a6d4d0800000000000000
+      internalID: -3110113604007448451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_HojaNeutra_2_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 3
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c057b5b7725157b0800000000000000
+      internalID: -5237314217551900479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      POKEMONTRAINER_HojaNeutra_2_0: 1417001324380355279
+      POKEMONTRAINER_HojaNeutra_2_1: 889221458633975367
+      POKEMONTRAINER_HojaNeutra_2_10: -784209004031697982
+      POKEMONTRAINER_HojaNeutra_2_11: 3237377992342783619
+      POKEMONTRAINER_HojaNeutra_2_12: -3497983088728969332
+      POKEMONTRAINER_HojaNeutra_2_13: 5440237561010918828
+      POKEMONTRAINER_HojaNeutra_2_14: -3110113604007448451
+      POKEMONTRAINER_HojaNeutra_2_15: -5237314217551900479
+      POKEMONTRAINER_HojaNeutra_2_2: -6150097115573148950
+      POKEMONTRAINER_HojaNeutra_2_3: 7189828938171023066
+      POKEMONTRAINER_HojaNeutra_2_4: 4647057837943264084
+      POKEMONTRAINER_HojaNeutra_2_5: 3345030833581323778
+      POKEMONTRAINER_HojaNeutra_2_6: 2717443328654100650
+      POKEMONTRAINER_HojaNeutra_2_7: -7415977110639801732
+      POKEMONTRAINER_HojaNeutra_2_8: -5450031314748789514
+      POKEMONTRAINER_HojaNeutra_2_9: -7452744352495215123
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

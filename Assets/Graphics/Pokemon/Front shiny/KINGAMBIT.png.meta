@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: c5e1c1456d7e1f24a946b716f395a077
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8101204419790489409
+    second: KINGAMBIT_0
+  - first:
+      213: 548870373752070844
+    second: KINGAMBIT_1
+  - first:
+      213: -658351415691742715
+    second: KINGAMBIT_2
+  - first:
+      213: -2680876955355229405
+    second: KINGAMBIT_3
+  - first:
+      213: -6541485861280500741
+    second: KINGAMBIT_4
+  - first:
+      213: 5220977301478925632
+    second: KINGAMBIT_5
+  - first:
+      213: -5484592350586453534
+    second: KINGAMBIT_6
+  - first:
+      213: 5293787700278154768
+    second: KINGAMBIT_7
+  - first:
+      213: 2997736948526523761
+    second: KINGAMBIT_8
+  - first:
+      213: 4971444362982510706
+    second: KINGAMBIT_9
+  - first:
+      213: -7174717142784051040
+    second: KINGAMBIT_10
+  - first:
+      213: 1717435636808820004
+    second: KINGAMBIT_11
+  - first:
+      213: 6640712621785177046
+    second: KINGAMBIT_12
+  - first:
+      213: 6884569126702606401
+    second: KINGAMBIT_13
+  - first:
+      213: 8075040433772705622
+    second: KINGAMBIT_14
+  - first:
+      213: -8887973598195140415
+    second: KINGAMBIT_15
+  - first:
+      213: 4036223522296094861
+    second: KINGAMBIT_16
+  - first:
+      213: -7438636406283929213
+    second: KINGAMBIT_17
+  - first:
+      213: 5861630462017796475
+    second: KINGAMBIT_18
+  - first:
+      213: -201135114538491675
+    second: KINGAMBIT_19
+  - first:
+      213: 463291373801569450
+    second: KINGAMBIT_20
+  - first:
+      213: -1208697535081668939
+    second: KINGAMBIT_21
+  - first:
+      213: 5866895930979654757
+    second: KINGAMBIT_22
+  - first:
+      213: -8637703517795915554
+    second: KINGAMBIT_23
+  - first:
+      213: 3984525662407159163
+    second: KINGAMBIT_24
+  - first:
+      213: 5475878278902103040
+    second: KINGAMBIT_25
+  - first:
+      213: -6178274829555567572
+    second: KINGAMBIT_26
+  - first:
+      213: 4535608447076405145
+    second: KINGAMBIT_27
+  - first:
+      213: 4177544494394101363
+    second: KINGAMBIT_28
+  - first:
+      213: 4156577161538808135
+    second: KINGAMBIT_29
+  - first:
+      213: 5240134509033134290
+    second: KINGAMBIT_30
+  - first:
+      213: 6039288268912663610
+    second: KINGAMBIT_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KINGAMBIT_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb83091908db29f80800000000000000
+      internalID: -8101204419790489409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb26a3762bafd9700800000000000000
+      internalID: 548870373752070844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502715220e01dd6f0800000000000000
+      internalID: -658351415691742715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_3
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323558dec9c9bcad0800000000000000
+      internalID: -2680876955355229405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_4
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3b2277449f735a0800000000000000
+      internalID: -6541485861280500741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_5
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045670b9133a47840800000000000000
+      internalID: 5220977301478925632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_6
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e14875d050d2e3b0800000000000000
+      internalID: -5484592350586453534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_7
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016596f9ddf477940800000000000000
+      internalID: 5293787700278154768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_8
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175acfa3fd91a9920800000000000000
+      internalID: 2997736948526523761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_9
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270d03cee4e1ef440800000000000000
+      internalID: 4971444362982510706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_10
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8737c95c84e6c90800000000000000
+      internalID: -7174717142784051040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_11
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4252690cc9e85d710800000000000000
+      internalID: 1717435636808820004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_12
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 14
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db55fc02fc882c50800000000000000
+      internalID: 6640712621785177046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_13
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 14
+        width: 61
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148eabc0527ea8f50800000000000000
+      internalID: 6884569126702606401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_14
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65730f9bd7e401070800000000000000
+      internalID: 8075040433772705622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_15
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8378a5a1397a480800000000000000
+      internalID: -8887973598195140415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_16
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80e880a8eb830830800000000000000
+      internalID: 4036223522296094861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_17
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389782e9997a4c890800000000000000
+      internalID: -7438636406283929213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_18
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79fd2559d1b85150800000000000000
+      internalID: 5861630462017796475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_19
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e06312ddac653df0800000000000000
+      internalID: -201135114538491675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_20
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacf1f2cc01fd6600800000000000000
+      internalID: 463291373801569450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_21
+      rect:
+        serializedVersion: 2
+        x: 2550
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be119ceef7d93fe0800000000000000
+      internalID: -1208697535081668939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_22
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c1a3cd3c66b6150800000000000000
+      internalID: 5866895930979654757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_23
+      rect:
+        serializedVersion: 2
+        x: 2790
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8e1a24a66b02880800000000000000
+      internalID: -8637703517795915554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_24
+      rect:
+        serializedVersion: 2
+        x: 2910
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7de432aaf0eb4730800000000000000
+      internalID: 3984525662407159163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_25
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cbc3f384a3efb40800000000000000
+      internalID: 5475878278902103040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_26
+      rect:
+        serializedVersion: 2
+        x: 3150
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c247a93c6cb524aa0800000000000000
+      internalID: -6178274829555567572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_27
+      rect:
+        serializedVersion: 2
+        x: 3270
+        y: 14
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f00481ad7b1fe30800000000000000
+      internalID: 4535608447076405145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_28
+      rect:
+        serializedVersion: 2
+        x: 3390
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ecfb5859e99f930800000000000000
+      internalID: 4177544494394101363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_29
+      rect:
+        serializedVersion: 2
+        x: 3510
+        y: 14
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749a50be7e02fa930800000000000000
+      internalID: 4156577161538808135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_30
+      rect:
+        serializedVersion: 2
+        x: 3630
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d89f229292b8b840800000000000000
+      internalID: 5240134509033134290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KINGAMBIT_31
+      rect:
+        serializedVersion: 2
+        x: 3750
+        y: 14
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c19bcdeacdfc350800000000000000
+      internalID: 6039288268912663610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KINGAMBIT_0: -8101204419790489409
+      KINGAMBIT_1: 548870373752070844
+      KINGAMBIT_10: -7174717142784051040
+      KINGAMBIT_11: 1717435636808820004
+      KINGAMBIT_12: 6640712621785177046
+      KINGAMBIT_13: 6884569126702606401
+      KINGAMBIT_14: 8075040433772705622
+      KINGAMBIT_15: -8887973598195140415
+      KINGAMBIT_16: 4036223522296094861
+      KINGAMBIT_17: -7438636406283929213
+      KINGAMBIT_18: 5861630462017796475
+      KINGAMBIT_19: -201135114538491675
+      KINGAMBIT_2: -658351415691742715
+      KINGAMBIT_20: 463291373801569450
+      KINGAMBIT_21: -1208697535081668939
+      KINGAMBIT_22: 5866895930979654757
+      KINGAMBIT_23: -8637703517795915554
+      KINGAMBIT_24: 3984525662407159163
+      KINGAMBIT_25: 5475878278902103040
+      KINGAMBIT_26: -6178274829555567572
+      KINGAMBIT_27: 4535608447076405145
+      KINGAMBIT_28: 4177544494394101363
+      KINGAMBIT_29: 4156577161538808135
+      KINGAMBIT_3: -2680876955355229405
+      KINGAMBIT_30: 5240134509033134290
+      KINGAMBIT_31: 6039288268912663610
+      KINGAMBIT_4: -6541485861280500741
+      KINGAMBIT_5: 5220977301478925632
+      KINGAMBIT_6: -5484592350586453534
+      KINGAMBIT_7: 5293787700278154768
+      KINGAMBIT_8: 2997736948526523761
+      KINGAMBIT_9: 4971444362982510706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

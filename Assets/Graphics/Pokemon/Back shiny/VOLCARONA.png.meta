@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 8aff8521c039c64468cea109a8195ecd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -962053250528649976
+    second: VOLCARONA_0
+  - first:
+      213: 713525089236614599
+    second: VOLCARONA_1
+  - first:
+      213: -7654142355915592778
+    second: VOLCARONA_2
+  - first:
+      213: -8920109891050239992
+    second: VOLCARONA_3
+  - first:
+      213: -7883230017430230146
+    second: VOLCARONA_4
+  - first:
+      213: 7273323339174160021
+    second: VOLCARONA_5
+  - first:
+      213: 6261483304019478748
+    second: VOLCARONA_6
+  - first:
+      213: 293551321832989657
+    second: VOLCARONA_7
+  - first:
+      213: 5431862366412569698
+    second: VOLCARONA_8
+  - first:
+      213: -1018095976443397714
+    second: VOLCARONA_9
+  - first:
+      213: 4479885752729407508
+    second: VOLCARONA_10
+  - first:
+      213: 4007610165862455640
+    second: VOLCARONA_11
+  - first:
+      213: -8239416210944561287
+    second: VOLCARONA_12
+  - first:
+      213: -6597289750413748366
+    second: VOLCARONA_13
+  - first:
+      213: 7104403936206315952
+    second: VOLCARONA_14
+  - first:
+      213: 9015741615874302100
+    second: VOLCARONA_15
+  - first:
+      213: 5595906790471177489
+    second: VOLCARONA_16
+  - first:
+      213: 9182506330062776288
+    second: VOLCARONA_17
+  - first:
+      213: 7519342280525167731
+    second: VOLCARONA_18
+  - first:
+      213: -8439439636665401209
+    second: VOLCARONA_19
+  - first:
+      213: 3138193920634906689
+    second: VOLCARONA_20
+  - first:
+      213: -7131512922352987634
+    second: VOLCARONA_21
+  - first:
+      213: -3549335921271548149
+    second: VOLCARONA_22
+  - first:
+      213: 8975706675877679802
+    second: VOLCARONA_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VOLCARONA_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 13
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dda337aa916a2f0800000000000000
+      internalID: -962053250528649976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 12
+        width: 79
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdf64ac943f6e900800000000000000
+      internalID: 713525089236614599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 12
+        width: 80
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb2167a41607c590800000000000000
+      internalID: -7654142355915592778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_3
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 11
+        width: 80
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808808a9057653480800000000000000
+      internalID: -8920109891050239992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_4
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 10
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bef58f014299290800000000000000
+      internalID: -7883230017430230146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_5
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 11
+        width: 77
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596a8009a0900f460800000000000000
+      internalID: 7273323339174160021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_6
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 13
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8ce17e3e145e650800000000000000
+      internalID: 6261483304019478748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_7
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 12
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3a3353f57e21400800000000000000
+      internalID: 293551321832989657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_8
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 12
+        width: 71
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c75d20b0ad16b40800000000000000
+      internalID: 5431862366412569698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_9
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 11
+        width: 73
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea936d08a1ffed1f0800000000000000
+      internalID: -1018095976443397714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_10
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 11
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41015cd4b50cb2e30800000000000000
+      internalID: 4479885752729407508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_11
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 12
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859d97e6634ed9730800000000000000
+      internalID: 4007610165862455640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_12
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 13
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fed064c96b7ad80800000000000000
+      internalID: -8239416210944561287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_13
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 12
+        width: 79
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277534a0de7b174a0800000000000000
+      internalID: -6597289750413748366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_14
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 12
+        width: 80
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1e67e3db9e79260800000000000000
+      internalID: 7104403936206315952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_15
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 11
+        width: 80
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490e4e07b395e1d70800000000000000
+      internalID: 9015741615874302100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_16
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 10
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1151b3ad397a8ad40800000000000000
+      internalID: 5595906790471177489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_17
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 11
+        width: 77
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7ea2f2bd0de6f70800000000000000
+      internalID: 9182506330062776288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_18
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 13
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c374707f11a5860800000000000000
+      internalID: 7519342280525167731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_19
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 12
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78005315d5611ea80800000000000000
+      internalID: -8439439636665401209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_20
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 12
+        width: 71
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148ebb37eba1d8b20800000000000000
+      internalID: 3138193920634906689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_21
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 11
+        width: 73
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02da0018c6c70d90800000000000000
+      internalID: -7131512922352987634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_22
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 11
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b075318e8c93ebec0800000000000000
+      internalID: -3549335921271548149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VOLCARONA_23
+      rect:
+        serializedVersion: 2
+        x: 2103
+        y: 12
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab29ac79aad109c70800000000000000
+      internalID: 8975706675877679802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VOLCARONA_0: -962053250528649976
+      VOLCARONA_1: 713525089236614599
+      VOLCARONA_10: 4479885752729407508
+      VOLCARONA_11: 4007610165862455640
+      VOLCARONA_12: -8239416210944561287
+      VOLCARONA_13: -6597289750413748366
+      VOLCARONA_14: 7104403936206315952
+      VOLCARONA_15: 9015741615874302100
+      VOLCARONA_16: 5595906790471177489
+      VOLCARONA_17: 9182506330062776288
+      VOLCARONA_18: 7519342280525167731
+      VOLCARONA_19: -8439439636665401209
+      VOLCARONA_2: -7654142355915592778
+      VOLCARONA_20: 3138193920634906689
+      VOLCARONA_21: -7131512922352987634
+      VOLCARONA_22: -3549335921271548149
+      VOLCARONA_23: 8975706675877679802
+      VOLCARONA_3: -8920109891050239992
+      VOLCARONA_4: -7883230017430230146
+      VOLCARONA_5: 7273323339174160021
+      VOLCARONA_6: 6261483304019478748
+      VOLCARONA_7: 293551321832989657
+      VOLCARONA_8: 5431862366412569698
+      VOLCARONA_9: -1018095976443397714
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

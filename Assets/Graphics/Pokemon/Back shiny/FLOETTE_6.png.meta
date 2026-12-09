@@ -1,0 +1,574 @@
+fileFormatVersion: 2
+guid: f7db6c886f67f02498672093d39497fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6651951695706123676
+    second: FLOETTE_6_0
+  - first:
+      213: -2886680462276039994
+    second: FLOETTE_6_1
+  - first:
+      213: -2909441789671079510
+    second: FLOETTE_6_2
+  - first:
+      213: -3046541057103329548
+    second: FLOETTE_6_3
+  - first:
+      213: 2963638081979083947
+    second: FLOETTE_6_4
+  - first:
+      213: -1686256775694841800
+    second: FLOETTE_6_5
+  - first:
+      213: -4753895565123276349
+    second: FLOETTE_6_6
+  - first:
+      213: 4378525093925566292
+    second: FLOETTE_6_7
+  - first:
+      213: -4563555810813274224
+    second: FLOETTE_6_8
+  - first:
+      213: 7038181451574626023
+    second: FLOETTE_6_9
+  - first:
+      213: -2870451698068954262
+    second: FLOETTE_6_10
+  - first:
+      213: 784011876193432249
+    second: FLOETTE_6_11
+  - first:
+      213: 6031154723738238422
+    second: FLOETTE_6_12
+  - first:
+      213: 6710016172943074806
+    second: FLOETTE_6_13
+  - first:
+      213: 8177842325976690477
+    second: FLOETTE_6_14
+  - first:
+      213: 6268787863424724684
+    second: FLOETTE_6_15
+  - first:
+      213: 5243410400682838552
+    second: FLOETTE_6_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FLOETTE_6_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 14
+        width: 92
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9dee9dd2da705c50800000000000000
+      internalID: 6651951695706123676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 13
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cae9f1f96370f7d0800000000000000
+      internalID: -2886680462276039994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_2
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 12
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa18aff6b169f97d0800000000000000
+      internalID: -2909441789671079510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_3
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 11
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f686b1cc0388b5d0800000000000000
+      internalID: -3046541057103329548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_4
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 12
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacee2f2225f02920800000000000000
+      internalID: 2963638081979083947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_5
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 12
+        width: 87
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8380d9c85663998e0800000000000000
+      internalID: -1686256775694841800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 13
+        width: 88
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1b585bb25c60eb0800000000000000
+      internalID: -4753895565123276349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_7
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 14
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457319fdf55a3cc30800000000000000
+      internalID: 4378525093925566292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_8
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 14
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0971ec73b2efaa0c0800000000000000
+      internalID: -4563555810813274224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_9
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 14
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e649d58db4aca160800000000000000
+      internalID: 7038181451574626023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_10
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 13
+        width: 88
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63eeaf836b1a28d0800000000000000
+      internalID: -2870451698068954262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_11
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 12
+        width: 87
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b27234c5ae51ea00800000000000000
+      internalID: 784011876193432249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_12
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 12
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd36dd4447f2b350800000000000000
+      internalID: 6031154723738238422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_13
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 11
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5e5697824ce1d50800000000000000
+      internalID: 6710016172943074806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_14
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 12
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2faef474488d7170800000000000000
+      internalID: 8177842325976690477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_15
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 13
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccee5bb29553ff650800000000000000
+      internalID: 6268787863424724684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLOETTE_6_16
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 14
+        width: 92
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a0a488af554c840800000000000000
+      internalID: 5243410400682838552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FLOETTE_6_0: 6651951695706123676
+      FLOETTE_6_1: -2886680462276039994
+      FLOETTE_6_10: -2870451698068954262
+      FLOETTE_6_11: 784011876193432249
+      FLOETTE_6_12: 6031154723738238422
+      FLOETTE_6_13: 6710016172943074806
+      FLOETTE_6_14: 8177842325976690477
+      FLOETTE_6_15: 6268787863424724684
+      FLOETTE_6_16: 5243410400682838552
+      FLOETTE_6_2: -2909441789671079510
+      FLOETTE_6_3: -3046541057103329548
+      FLOETTE_6_4: 2963638081979083947
+      FLOETTE_6_5: -1686256775694841800
+      FLOETTE_6_6: -4753895565123276349
+      FLOETTE_6_7: 4378525093925566292
+      FLOETTE_6_8: -4563555810813274224
+      FLOETTE_6_9: 7038181451574626023
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

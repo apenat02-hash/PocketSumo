@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: a5a37fa006a4a7447a99a11294cbb6ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1681469003901187242
+    second: OINKOLOGNE_1_0
+  - first:
+      213: -6797215295427170253
+    second: OINKOLOGNE_1_1
+  - first:
+      213: -6097102569432602092
+    second: OINKOLOGNE_1_2
+  - first:
+      213: 7024091551414907735
+    second: OINKOLOGNE_1_3
+  - first:
+      213: 2338001553969701508
+    second: OINKOLOGNE_1_4
+  - first:
+      213: -125950242594218513
+    second: OINKOLOGNE_1_5
+  - first:
+      213: 3087138566230097200
+    second: OINKOLOGNE_1_6
+  - first:
+      213: 4588930150993402987
+    second: OINKOLOGNE_1_7
+  - first:
+      213: 9041750258800612179
+    second: OINKOLOGNE_1_8
+  - first:
+      213: -745531405864226553
+    second: OINKOLOGNE_1_9
+  - first:
+      213: -7700891562840745554
+    second: OINKOLOGNE_1_10
+  - first:
+      213: -5323084628227812059
+    second: OINKOLOGNE_1_11
+  - first:
+      213: -3126950534007962659
+    second: OINKOLOGNE_1_12
+  - first:
+      213: -4180339228878558754
+    second: OINKOLOGNE_1_13
+  - first:
+      213: -1979219425895491178
+    second: OINKOLOGNE_1_14
+  - first:
+      213: 3336946338979219170
+    second: OINKOLOGNE_1_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 19
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bc3a989d83aa8e0800000000000000
+      internalID: -1681469003901187242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 19
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3303636b3b07ba1a0800000000000000
+      internalID: -6797215295427170253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_2
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 19
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a29d5548db26ba0800000000000000
+      internalID: -6097102569432602092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_3
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 19
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75378effc069a7160800000000000000
+      internalID: 7024091551414907735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_4
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 19
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482ecaca600427020800000000000000
+      internalID: 2338001553969701508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_5
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 19
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed1cc2fbe8804ef0800000000000000
+      internalID: -125950242594218513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_6
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 19
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03dbd8c6b28b7da20800000000000000
+      internalID: 3087138566230097200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_7
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 19
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c9a0db8a72faf30800000000000000
+      internalID: 4588930150993402987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_8
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 19
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3535b9384ffba7d70800000000000000
+      internalID: 9041750258800612179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_9
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 19
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701b098e22757a5f0800000000000000
+      internalID: -745531405864226553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_10
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 19
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea91317bcefe02590800000000000000
+      internalID: -7700891562840745554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_11
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 19
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5259329cbba9026b0800000000000000
+      internalID: -5323084628227812059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_12
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 19
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3cc3e7e07da94d0800000000000000
+      internalID: -3126950534007962659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_13
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 19
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed92016ae937cf5c0800000000000000
+      internalID: -4180339228878558754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_14
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 19
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69952f22b666884e0800000000000000
+      internalID: -1979219425895491178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OINKOLOGNE_1_15
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 19
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e68561f3073f4e20800000000000000
+      internalID: 3336946338979219170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OINKOLOGNE_1_0: -1681469003901187242
+      OINKOLOGNE_1_1: -6797215295427170253
+      OINKOLOGNE_1_10: -7700891562840745554
+      OINKOLOGNE_1_11: -5323084628227812059
+      OINKOLOGNE_1_12: -3126950534007962659
+      OINKOLOGNE_1_13: -4180339228878558754
+      OINKOLOGNE_1_14: -1979219425895491178
+      OINKOLOGNE_1_15: 3336946338979219170
+      OINKOLOGNE_1_2: -6097102569432602092
+      OINKOLOGNE_1_3: 7024091551414907735
+      OINKOLOGNE_1_4: 2338001553969701508
+      OINKOLOGNE_1_5: -125950242594218513
+      OINKOLOGNE_1_6: 3087138566230097200
+      OINKOLOGNE_1_7: 4588930150993402987
+      OINKOLOGNE_1_8: 9041750258800612179
+      OINKOLOGNE_1_9: -745531405864226553
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

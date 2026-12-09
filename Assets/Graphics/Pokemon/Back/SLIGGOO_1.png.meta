@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: f527dd8a262372b49a752213bf2a6419
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8516455151791063444
+    second: SLIGGOO_1_0
+  - first:
+      213: -7513160873423332923
+    second: SLIGGOO_1_1
+  - first:
+      213: 5564810809016485546
+    second: SLIGGOO_1_2
+  - first:
+      213: -8641487848446751195
+    second: SLIGGOO_1_3
+  - first:
+      213: 4467287749045890298
+    second: SLIGGOO_1_4
+  - first:
+      213: 2350615770513319360
+    second: SLIGGOO_1_5
+  - first:
+      213: 4542285338604123937
+    second: SLIGGOO_1_6
+  - first:
+      213: -4192789916544081406
+    second: SLIGGOO_1_7
+  - first:
+      213: 951412325031431008
+    second: SLIGGOO_1_8
+  - first:
+      213: -2484006520544504330
+    second: SLIGGOO_1_9
+  - first:
+      213: -7419673351239144872
+    second: SLIGGOO_1_10
+  - first:
+      213: 8224200629339502930
+    second: SLIGGOO_1_11
+  - first:
+      213: -4026471748657710551
+    second: SLIGGOO_1_12
+  - first:
+      213: 4886202512304103539
+    second: SLIGGOO_1_13
+  - first:
+      213: -1460840068144198185
+    second: SLIGGOO_1_14
+  - first:
+      213: -1457139777339121548
+    second: SLIGGOO_1_15
+  - first:
+      213: -2187284767836589512
+    second: SLIGGOO_1_16
+  - first:
+      213: 4235162203395771617
+    second: SLIGGOO_1_17
+  - first:
+      213: -4212054302488500705
+    second: SLIGGOO_1_18
+  - first:
+      213: -3059955647782289333
+    second: SLIGGOO_1_19
+  - first:
+      213: -8765186615589412354
+    second: SLIGGOO_1_20
+  - first:
+      213: -2808616164556738427
+    second: SLIGGOO_1_21
+  - first:
+      213: 4389944575776781675
+    second: SLIGGOO_1_22
+  - first:
+      213: 7814015308608540105
+    second: SLIGGOO_1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SLIGGOO_1_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 15
+        width: 53
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4914d04a6d6803670800000000000000
+      internalID: 8516455151791063444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 15
+        width: 53
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c91d37fdf3ebb790800000000000000
+      internalID: -7513160873423332923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 15
+        width: 52
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa68ea972fd2a3d40800000000000000
+      internalID: 5564810809016485546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_3
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 15
+        width: 52
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e0a7e1694431880800000000000000
+      internalID: -8641487848446751195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_4
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afca55ff98efefd30800000000000000
+      internalID: 4467287749045890298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_5
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5a0e4d6901f9020800000000000000
+      internalID: 2350615770513319360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 15
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127b6fb0370790f30800000000000000
+      internalID: 4542285338604123937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_7
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 15
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202ec8609c730d5c0800000000000000
+      internalID: -4192789916544081406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_8
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 15
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b4d640878143d00800000000000000
+      internalID: 951412325031431008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_9
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 15
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5d03bfa39078dd0800000000000000
+      internalID: -2484006520544504330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_10
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a65fde566080990800000000000000
+      internalID: -7419673351239144872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_11
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259335116ea322270800000000000000
+      internalID: 8224200629339502930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_12
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a7c1b17491f18c0800000000000000
+      internalID: -4026471748657710551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_13
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370e186fb474fc340800000000000000
+      internalID: 4886202512304103539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_14
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd8b98a2bd0abbe0800000000000000
+      internalID: -1460840068144198185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_15
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4702c9fb71337cbe0800000000000000
+      internalID: -1457139777339121548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_16
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 15
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8323a76a71435a1e0800000000000000
+      internalID: -2187284767836589512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_17
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 15
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ecc09bc59156ca30800000000000000
+      internalID: 4235162203395771617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_18
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 15
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f166485ade6cb85c0800000000000000
+      internalID: -4212054302488500705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_19
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 15
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b408c79fc8ad885d0800000000000000
+      internalID: -3059955647782289333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_20
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1e8cb863dcb5680800000000000000
+      internalID: -8765186615589412354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_21
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 15
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580fc21aa7ac509d0800000000000000
+      internalID: -2808616164556738427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_22
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 15
+        width: 52
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65f3de25573cec30800000000000000
+      internalID: 4389944575776781675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SLIGGOO_1_23
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 15
+        width: 52
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd8313d585f07c60800000000000000
+      internalID: 7814015308608540105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SLIGGOO_1_0: 8516455151791063444
+      SLIGGOO_1_1: -7513160873423332923
+      SLIGGOO_1_10: -7419673351239144872
+      SLIGGOO_1_11: 8224200629339502930
+      SLIGGOO_1_12: -4026471748657710551
+      SLIGGOO_1_13: 4886202512304103539
+      SLIGGOO_1_14: -1460840068144198185
+      SLIGGOO_1_15: -1457139777339121548
+      SLIGGOO_1_16: -2187284767836589512
+      SLIGGOO_1_17: 4235162203395771617
+      SLIGGOO_1_18: -4212054302488500705
+      SLIGGOO_1_19: -3059955647782289333
+      SLIGGOO_1_2: 5564810809016485546
+      SLIGGOO_1_20: -8765186615589412354
+      SLIGGOO_1_21: -2808616164556738427
+      SLIGGOO_1_22: 4389944575776781675
+      SLIGGOO_1_23: 7814015308608540105
+      SLIGGOO_1_3: -8641487848446751195
+      SLIGGOO_1_4: 4467287749045890298
+      SLIGGOO_1_5: 2350615770513319360
+      SLIGGOO_1_6: 4542285338604123937
+      SLIGGOO_1_7: -4192789916544081406
+      SLIGGOO_1_8: 951412325031431008
+      SLIGGOO_1_9: -2484006520544504330
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 3582857894fca6841b65cce811bf0b86
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1518765606967798921
+    second: GIMMIGHOUL_0
+  - first:
+      213: 9054447521739857578
+    second: GIMMIGHOUL_1
+  - first:
+      213: 8439692411641939835
+    second: GIMMIGHOUL_2
+  - first:
+      213: -8905681173696406679
+    second: GIMMIGHOUL_3
+  - first:
+      213: -2745360875109424553
+    second: GIMMIGHOUL_4
+  - first:
+      213: -705911669833851092
+    second: GIMMIGHOUL_5
+  - first:
+      213: 6527669745436009856
+    second: GIMMIGHOUL_6
+  - first:
+      213: -2281177510579853376
+    second: GIMMIGHOUL_7
+  - first:
+      213: 7496214479412313325
+    second: GIMMIGHOUL_8
+  - first:
+      213: 8494095015505056734
+    second: GIMMIGHOUL_9
+  - first:
+      213: -4817771535856985584
+    second: GIMMIGHOUL_10
+  - first:
+      213: 9115437430027510470
+    second: GIMMIGHOUL_11
+  - first:
+      213: -1636605140547891881
+    second: GIMMIGHOUL_12
+  - first:
+      213: 1226849252121062200
+    second: GIMMIGHOUL_13
+  - first:
+      213: -2378902507710494936
+    second: GIMMIGHOUL_14
+  - first:
+      213: -8657732040042592416
+    second: GIMMIGHOUL_15
+  - first:
+      213: -969871799319232184
+    second: GIMMIGHOUL_16
+  - first:
+      213: 6821226430120323847
+    second: GIMMIGHOUL_17
+  - first:
+      213: 1208501267888332573
+    second: GIMMIGHOUL_18
+  - first:
+      213: -7429626302109658723
+    second: GIMMIGHOUL_19
+  - first:
+      213: 6286471942555772277
+    second: GIMMIGHOUL_20
+  - first:
+      213: -3154694757886339423
+    second: GIMMIGHOUL_21
+  - first:
+      213: -7665159824976375684
+    second: GIMMIGHOUL_22
+  - first:
+      213: 7571417536339274890
+    second: GIMMIGHOUL_23
+  - first:
+      213: 3340236761479833478
+    second: GIMMIGHOUL_24
+  - first:
+      213: -2684041936366647498
+    second: GIMMIGHOUL_25
+  - first:
+      213: 4504117359972378582
+    second: GIMMIGHOUL_26
+  - first:
+      213: 8876670598859574453
+    second: GIMMIGHOUL_27
+  - first:
+      213: -8573249960731232571
+    second: GIMMIGHOUL_28
+  - first:
+      213: -6146638834701850717
+    second: GIMMIGHOUL_29
+  - first:
+      213: -2987471031136147691
+    second: GIMMIGHOUL_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GIMMIGHOUL_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7739a9b2ab24ceae0800000000000000
+      internalID: -1518765606967798921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae58ba6c0cd7ad70800000000000000
+      internalID: 9054447521739857578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_2
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b774a71788fcf1570800000000000000
+      internalID: 8439692411641939835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_3
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b11f6282aa86480800000000000000
+      internalID: -8905681173696406679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_4
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 0
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752e8d264d486e9d0800000000000000
+      internalID: -2745360875109424553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_5
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 0
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f10cc83191436f0800000000000000
+      internalID: -705911669833851092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_6
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 0
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08527c36c01f69a50800000000000000
+      internalID: 6527669745436009856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_7
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7274ce321a750e0800000000000000
+      internalID: -2281177510579853376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_8
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 0
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decb2853a57e70860800000000000000
+      internalID: 7496214479412313325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_9
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed35897b96611e570800000000000000
+      internalID: 8494095015505056734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_10
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 0
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a91445056d32db0800000000000000
+      internalID: -4817771535856985584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_11
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2e6150c0a808e70800000000000000
+      internalID: 9115437430027510470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_12
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 0
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d8018bb4c9949e0800000000000000
+      internalID: -1636605140547891881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_13
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 0
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b21a905e4a60110800000000000000
+      internalID: 1226849252121062200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_14
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 0
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82741a0f5c07cfed0800000000000000
+      internalID: -2378902507710494936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_15
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 0
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0674eb8849e89d780800000000000000
+      internalID: -8657732040042592416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_16
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 0
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84188e3bcb25a82f0800000000000000
+      internalID: -969871799319232184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_17
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70be3db3c4dd9ae50800000000000000
+      internalID: 6821226430120323847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_18
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 0
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fd71f008575c010800000000000000
+      internalID: 1208501267888332573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_19
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 0
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91dad8fd3aa4e890800000000000000
+      internalID: -7429626302109658723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_20
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 0
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5752f72bce80e3750800000000000000
+      internalID: 6286471942555772277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_21
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 0
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6d56df4d54834d0800000000000000
+      internalID: -3154694757886339423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_22
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 0
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7010bd30c1ef9590800000000000000
+      internalID: -7665159824976375684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_23
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 0
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c6aab5224131960800000000000000
+      internalID: 7571417536339274890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_24
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 4
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687e4b123a7ea5e20800000000000000
+      internalID: 3340236761479833478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_25
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 0
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6374d9c541e50cad0800000000000000
+      internalID: -2684041936366647498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_26
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 0
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7e2d300e6d18e30800000000000000
+      internalID: 4504117359972378582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_27
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 0
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bccd2901e4403b70800000000000000
+      internalID: 8876670598859574453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_28
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 0
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6bbff6592b50980800000000000000
+      internalID: -8573249960731232571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_29
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 0
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7a9fecb80c2baa0800000000000000
+      internalID: -6146638834701850717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GIMMIGHOUL_30
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 0
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5172c5cecee5a86d0800000000000000
+      internalID: -2987471031136147691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GIMMIGHOUL_0: -1518765606967798921
+      GIMMIGHOUL_1: 9054447521739857578
+      GIMMIGHOUL_10: -4817771535856985584
+      GIMMIGHOUL_11: 9115437430027510470
+      GIMMIGHOUL_12: -1636605140547891881
+      GIMMIGHOUL_13: 1226849252121062200
+      GIMMIGHOUL_14: -2378902507710494936
+      GIMMIGHOUL_15: -8657732040042592416
+      GIMMIGHOUL_16: -969871799319232184
+      GIMMIGHOUL_17: 6821226430120323847
+      GIMMIGHOUL_18: 1208501267888332573
+      GIMMIGHOUL_19: -7429626302109658723
+      GIMMIGHOUL_2: 8439692411641939835
+      GIMMIGHOUL_20: 6286471942555772277
+      GIMMIGHOUL_21: -3154694757886339423
+      GIMMIGHOUL_22: -7665159824976375684
+      GIMMIGHOUL_23: 7571417536339274890
+      GIMMIGHOUL_24: 3340236761479833478
+      GIMMIGHOUL_25: -2684041936366647498
+      GIMMIGHOUL_26: 4504117359972378582
+      GIMMIGHOUL_27: 8876670598859574453
+      GIMMIGHOUL_28: -8573249960731232571
+      GIMMIGHOUL_29: -6146638834701850717
+      GIMMIGHOUL_3: -8905681173696406679
+      GIMMIGHOUL_30: -2987471031136147691
+      GIMMIGHOUL_4: -2745360875109424553
+      GIMMIGHOUL_5: -705911669833851092
+      GIMMIGHOUL_6: 6527669745436009856
+      GIMMIGHOUL_7: -2281177510579853376
+      GIMMIGHOUL_8: 7496214479412313325
+      GIMMIGHOUL_9: 8494095015505056734
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

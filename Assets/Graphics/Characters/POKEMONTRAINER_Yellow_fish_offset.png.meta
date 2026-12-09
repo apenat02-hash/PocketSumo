@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 51593c7451debe54d9c060eaba7906f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3132698711020665404
+    second: POKEMONTRAINER_Yellow_fish_offset_0
+  - first:
+      213: -1612240473985705589
+    second: POKEMONTRAINER_Yellow_fish_offset_1
+  - first:
+      213: -6908993873816355681
+    second: POKEMONTRAINER_Yellow_fish_offset_2
+  - first:
+      213: 3526955295786472957
+    second: POKEMONTRAINER_Yellow_fish_offset_3
+  - first:
+      213: 5298918473191112611
+    second: POKEMONTRAINER_Yellow_fish_offset_4
+  - first:
+      213: 3758542200258940342
+    second: POKEMONTRAINER_Yellow_fish_offset_5
+  - first:
+      213: 6246796875342062104
+    second: POKEMONTRAINER_Yellow_fish_offset_6
+  - first:
+      213: -1688177131365397928
+    second: POKEMONTRAINER_Yellow_fish_offset_7
+  - first:
+      213: 2760309624677940586
+    second: POKEMONTRAINER_Yellow_fish_offset_8
+  - first:
+      213: 8780557739928909260
+    second: POKEMONTRAINER_Yellow_fish_offset_9
+  - first:
+      213: 10900465249781325
+    second: POKEMONTRAINER_Yellow_fish_offset_10
+  - first:
+      213: -1929795520901150388
+    second: POKEMONTRAINER_Yellow_fish_offset_11
+  - first:
+      213: -4890979531844688445
+    second: POKEMONTRAINER_Yellow_fish_offset_12
+  - first:
+      213: 6855899616081721142
+    second: POKEMONTRAINER_Yellow_fish_offset_13
+  - first:
+      213: -534789762037362305
+    second: POKEMONTRAINER_Yellow_fish_offset_14
+  - first:
+      213: -8680578516229160042
+    second: POKEMONTRAINER_Yellow_fish_offset_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 383
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3af5b241e4997b20800000000000000
+      internalID: 3132698711020665404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_1
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 383
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b891397b4db20a9e0800000000000000
+      internalID: -1612240473985705589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_2
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 383
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c73db5da25e10a0800000000000000
+      internalID: -6908993873816355681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_3
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 383
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df51908a72342f030800000000000000
+      internalID: 3526955295786472957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_4
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 269
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afbf48c64a898940800000000000000
+      internalID: 5298918473191112611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_5
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 269
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdcfbfa736092430800000000000000
+      internalID: 3758542200258940342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_6
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 269
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812a8c249a411b650800000000000000
+      internalID: 6246796875342062104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_7
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 269
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a0707e7d36298e0800000000000000
+      internalID: -1688177131365397928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_8
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 141
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d35099af69e4620800000000000000
+      internalID: 2760309624677940586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_9
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 141
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5f44a3ebecad970800000000000000
+      internalID: 8780557739928909260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_10
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 141
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4689175ae9b62000800000000000000
+      internalID: 10900465249781325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_11
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 141
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c490c8fb23df735e0800000000000000
+      internalID: -1929795520901150388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_12
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 13
+        width: 50
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5e0b08700cf1cb0800000000000000
+      internalID: -4890979531844688445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 13
+        width: 50
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637b940706c052f50800000000000000
+      internalID: 6855899616081721142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_14
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 13
+        width: 50
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f715f3c7b8b0498f0800000000000000
+      internalID: -534789762037362305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POKEMONTRAINER_Yellow_fish_offset_15
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 13
+        width: 50
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6930647c4d3688780800000000000000
+      internalID: -8680578516229160042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      POKEMONTRAINER_Yellow_fish_offset_0: 3132698711020665404
+      POKEMONTRAINER_Yellow_fish_offset_1: -1612240473985705589
+      POKEMONTRAINER_Yellow_fish_offset_10: 10900465249781325
+      POKEMONTRAINER_Yellow_fish_offset_11: -1929795520901150388
+      POKEMONTRAINER_Yellow_fish_offset_12: -4890979531844688445
+      POKEMONTRAINER_Yellow_fish_offset_13: 6855899616081721142
+      POKEMONTRAINER_Yellow_fish_offset_14: -534789762037362305
+      POKEMONTRAINER_Yellow_fish_offset_15: -8680578516229160042
+      POKEMONTRAINER_Yellow_fish_offset_2: -6908993873816355681
+      POKEMONTRAINER_Yellow_fish_offset_3: 3526955295786472957
+      POKEMONTRAINER_Yellow_fish_offset_4: 5298918473191112611
+      POKEMONTRAINER_Yellow_fish_offset_5: 3758542200258940342
+      POKEMONTRAINER_Yellow_fish_offset_6: 6246796875342062104
+      POKEMONTRAINER_Yellow_fish_offset_7: -1688177131365397928
+      POKEMONTRAINER_Yellow_fish_offset_8: 2760309624677940586
+      POKEMONTRAINER_Yellow_fish_offset_9: 8780557739928909260
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

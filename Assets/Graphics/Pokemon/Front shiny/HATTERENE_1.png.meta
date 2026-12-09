@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 9753a65a7bc2d074895c1d8fac17dd4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2736004917334407078
+    second: HATTERENE_1_0
+  - first:
+      213: 795573251529071507
+    second: HATTERENE_1_1
+  - first:
+      213: 6735935246638330785
+    second: HATTERENE_1_2
+  - first:
+      213: 5670793423318631474
+    second: HATTERENE_1_3
+  - first:
+      213: 3032884642169436280
+    second: HATTERENE_1_4
+  - first:
+      213: -2271775254038083698
+    second: HATTERENE_1_5
+  - first:
+      213: -3054438952570217748
+    second: HATTERENE_1_6
+  - first:
+      213: 1041592629419820326
+    second: HATTERENE_1_7
+  - first:
+      213: 6201292185527732143
+    second: HATTERENE_1_8
+  - first:
+      213: -8500821932931523516
+    second: HATTERENE_1_9
+  - first:
+      213: -5282701949705499967
+    second: HATTERENE_1_10
+  - first:
+      213: 2265371457403479421
+    second: HATTERENE_1_11
+  - first:
+      213: -6202986371922786359
+    second: HATTERENE_1_12
+  - first:
+      213: -1461298741202099925
+    second: HATTERENE_1_13
+  - first:
+      213: -7774199691096237623
+    second: HATTERENE_1_14
+  - first:
+      213: -8988642517576026475
+    second: HATTERENE_1_15
+  - first:
+      213: -4130284535245068383
+    second: HATTERENE_1_16
+  - first:
+      213: -3970318284561157490
+    second: HATTERENE_1_17
+  - first:
+      213: -5608426842950698032
+    second: HATTERENE_1_18
+  - first:
+      213: 3390558292300035269
+    second: HATTERENE_1_19
+  - first:
+      213: 9201558965798600862
+    second: HATTERENE_1_20
+  - first:
+      213: 7825542411575148821
+    second: HATTERENE_1_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HATTERENE_1_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a77071f9fd38f520800000000000000
+      internalID: 2736004917334407078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 0
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b513a38a17a0b00800000000000000
+      internalID: 795573251529071507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_2
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a339e51b69da7d50800000000000000
+      internalID: 6735935246638330785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_3
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2344787c294b2be40800000000000000
+      internalID: 5670793423318631474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_4
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 0
+        width: 79
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8783f3d5388f61a20800000000000000
+      internalID: 3032884642169436280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_5
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 0
+        width: 79
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87898d51780970e0800000000000000
+      internalID: -2271775254038083698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_6
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 0
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea9feba4f37c95d0800000000000000
+      internalID: -3054438952570217748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_7
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 0
+        width: 76
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625cb355afa747e00800000000000000
+      internalID: 1041592629419820326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_8
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 0
+        width: 75
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa749ca036a6f0650800000000000000
+      internalID: 6201292185527732143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_9
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 0
+        width: 73
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c54c4cd73070a80800000000000000
+      internalID: -8500821932931523516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_10
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 0
+        width: 73
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca4a81d09210b6b0800000000000000
+      internalID: -5282701949705499967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_11
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 0
+        width: 73
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75e7da8657307f10800000000000000
+      internalID: 2265371457403479421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_12
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 0
+        width: 74
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c704f272c09ae9a0800000000000000
+      internalID: -6202986371922786359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_13
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 76
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b216ce3898c68bbe0800000000000000
+      internalID: -1461298741202099925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_14
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 0
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9d147029e7c1490800000000000000
+      internalID: -7774199691096237623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_15
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 0
+        width: 80
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59678ee014de14380800000000000000
+      internalID: -8988642517576026475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_16
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 0
+        width: 79
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7ad6f29184ea6c0800000000000000
+      internalID: -4130284535245068383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_17
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 0
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e827e7b4e8896e8c0800000000000000
+      internalID: -3970318284561157490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_18
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 0
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db7825408dda22b0800000000000000
+      internalID: -5608426842950698032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_19
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 0
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c47cca8dcead0f20800000000000000
+      internalID: 3390558292300035269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_20
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 0
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e908c30a02182bf70800000000000000
+      internalID: 9201558965798600862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HATTERENE_1_21
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 0
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511c0b0ac59e99c60800000000000000
+      internalID: 7825542411575148821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HATTERENE_1_0: 2736004917334407078
+      HATTERENE_1_1: 795573251529071507
+      HATTERENE_1_10: -5282701949705499967
+      HATTERENE_1_11: 2265371457403479421
+      HATTERENE_1_12: -6202986371922786359
+      HATTERENE_1_13: -1461298741202099925
+      HATTERENE_1_14: -7774199691096237623
+      HATTERENE_1_15: -8988642517576026475
+      HATTERENE_1_16: -4130284535245068383
+      HATTERENE_1_17: -3970318284561157490
+      HATTERENE_1_18: -5608426842950698032
+      HATTERENE_1_19: 3390558292300035269
+      HATTERENE_1_2: 6735935246638330785
+      HATTERENE_1_20: 9201558965798600862
+      HATTERENE_1_21: 7825542411575148821
+      HATTERENE_1_3: 5670793423318631474
+      HATTERENE_1_4: 3032884642169436280
+      HATTERENE_1_5: -2271775254038083698
+      HATTERENE_1_6: -3054438952570217748
+      HATTERENE_1_7: 1041592629419820326
+      HATTERENE_1_8: 6201292185527732143
+      HATTERENE_1_9: -8500821932931523516
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

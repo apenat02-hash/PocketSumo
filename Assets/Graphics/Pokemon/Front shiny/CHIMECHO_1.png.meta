@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: e0e54bfd8a422df4997f031e3596936e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1311188171314108639
+    second: CHIMECHO_1_0
+  - first:
+      213: 1824358447100402244
+    second: CHIMECHO_1_1
+  - first:
+      213: -4473188145237103314
+    second: CHIMECHO_1_2
+  - first:
+      213: -1051987534211058116
+    second: CHIMECHO_1_3
+  - first:
+      213: -6608954657246053369
+    second: CHIMECHO_1_4
+  - first:
+      213: -3781808955581229253
+    second: CHIMECHO_1_5
+  - first:
+      213: 2607470267858927606
+    second: CHIMECHO_1_6
+  - first:
+      213: 5808647149254110516
+    second: CHIMECHO_1_7
+  - first:
+      213: 5152415761010974428
+    second: CHIMECHO_1_8
+  - first:
+      213: -8220169767916415021
+    second: CHIMECHO_1_9
+  - first:
+      213: 2127879433108128285
+    second: CHIMECHO_1_10
+  - first:
+      213: -1247266198635749212
+    second: CHIMECHO_1_11
+  - first:
+      213: -4450448136649439984
+    second: CHIMECHO_1_12
+  - first:
+      213: 7612889118777612027
+    second: CHIMECHO_1_13
+  - first:
+      213: -7310738245481801316
+    second: CHIMECHO_1_14
+  - first:
+      213: 3087565688540260416
+    second: CHIMECHO_1_15
+  - first:
+      213: -2780171747232400639
+    second: CHIMECHO_1_16
+  - first:
+      213: -8496409450452611996
+    second: CHIMECHO_1_17
+  - first:
+      213: -7823794572842390775
+    second: CHIMECHO_1_18
+  - first:
+      213: -1650507752843458023
+    second: CHIMECHO_1_19
+  - first:
+      213: -7452211335090252348
+    second: CHIMECHO_1_20
+  - first:
+      213: 701347699140773736
+    second: CHIMECHO_1_21
+  - first:
+      213: -7705320230959729096
+    second: CHIMECHO_1_22
+  - first:
+      213: -1541104723471999253
+    second: CHIMECHO_1_23
+  - first:
+      213: -68083691958497607
+    second: CHIMECHO_1_24
+  - first:
+      213: -7916474626887262055
+    second: CHIMECHO_1_25
+  - first:
+      213: 6660134507374213568
+    second: CHIMECHO_1_26
+  - first:
+      213: 2093061434477992128
+    second: CHIMECHO_1_27
+  - first:
+      213: 424674791293225608
+    second: CHIMECHO_1_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CHIMECHO_1_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 8
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127e02f1e49bdcde0800000000000000
+      internalID: -1311188171314108639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 8
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a176e775c615910800000000000000
+      internalID: 1824358447100402244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 8
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d67a5f41b0ce1c0800000000000000
+      internalID: -4473188145237103314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_3
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 8
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36f53b49e69661f0800000000000000
+      internalID: -1051987534211058116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_4
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 7
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c7f2641c64844a0800000000000000
+      internalID: -6608954657246053369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_5
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 7
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b379032bac0548bc0800000000000000
+      internalID: -3781808955581229253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 7
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffbf16c4689f2420800000000000000
+      internalID: 2607470267858927606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 7
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d60e48ec57c9050800000000000000
+      internalID: 5808647149254110516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_8
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 7
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdede2206de018740800000000000000
+      internalID: 5152415761010974428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_9
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 6
+        width: 82
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7dfedf5271ced80800000000000000
+      internalID: -8220169767916415021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_10
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 6
+        width: 82
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d120547021fb78d10800000000000000
+      internalID: 2127879433108128285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_11
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 6
+        width: 82
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0e6f92002d0bee0800000000000000
+      internalID: -1247266198635749212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_12
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 6
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01506bbcff4dc32c0800000000000000
+      internalID: -4450448136649439984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_13
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 6
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf61d27915a66a960800000000000000
+      internalID: 7612889118777612027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_14
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 6
+        width: 82
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99d138bc4a0b8a90800000000000000
+      internalID: -7310738245481801316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_15
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 6
+        width: 82
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048602692ac39da20800000000000000
+      internalID: 3087565688540260416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_16
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 7
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10bb2af9688da69d0800000000000000
+      internalID: -2780171747232400639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_17
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 7
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c0087ee90b61a80800000000000000
+      internalID: -8496409450452611996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_18
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 7
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ba91ac94c4c6390800000000000000
+      internalID: -7823794572842390775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_19
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 7
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91accbc81f73819e0800000000000000
+      internalID: -1650507752843458023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_20
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 7
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c55ec4364d649890800000000000000
+      internalID: -7452211335090252348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_21
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 7
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867c2573400bbb900800000000000000
+      internalID: 701347699140773736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_22
+      rect:
+        serializedVersion: 2
+        x: 2119
+        y: 7
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836b3011314311590800000000000000
+      internalID: -7705320230959729096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_23
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 8
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee56cb4b65ec9ae0800000000000000
+      internalID: -1541104723471999253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_24
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 8
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be01dd2e3e1e0ff0800000000000000
+      internalID: -68083691958497607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_25
+      rect:
+        serializedVersion: 2
+        x: 2406
+        y: 8
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990edf62548032290800000000000000
+      internalID: -7916474626887262055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_26
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 8
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c97c5c2c0d8d6c50800000000000000
+      internalID: 6660134507374213568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_27
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 8
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8512ff84c0c0d10800000000000000
+      internalID: 2093061434477992128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIMECHO_1_28
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 8
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a8810097fb4e500800000000000000
+      internalID: 424674791293225608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CHIMECHO_1_0: -1311188171314108639
+      CHIMECHO_1_1: 1824358447100402244
+      CHIMECHO_1_10: 2127879433108128285
+      CHIMECHO_1_11: -1247266198635749212
+      CHIMECHO_1_12: -4450448136649439984
+      CHIMECHO_1_13: 7612889118777612027
+      CHIMECHO_1_14: -7310738245481801316
+      CHIMECHO_1_15: 3087565688540260416
+      CHIMECHO_1_16: -2780171747232400639
+      CHIMECHO_1_17: -8496409450452611996
+      CHIMECHO_1_18: -7823794572842390775
+      CHIMECHO_1_19: -1650507752843458023
+      CHIMECHO_1_2: -4473188145237103314
+      CHIMECHO_1_20: -7452211335090252348
+      CHIMECHO_1_21: 701347699140773736
+      CHIMECHO_1_22: -7705320230959729096
+      CHIMECHO_1_23: -1541104723471999253
+      CHIMECHO_1_24: -68083691958497607
+      CHIMECHO_1_25: -7916474626887262055
+      CHIMECHO_1_26: 6660134507374213568
+      CHIMECHO_1_27: 2093061434477992128
+      CHIMECHO_1_28: 424674791293225608
+      CHIMECHO_1_3: -1051987534211058116
+      CHIMECHO_1_4: -6608954657246053369
+      CHIMECHO_1_5: -3781808955581229253
+      CHIMECHO_1_6: 2607470267858927606
+      CHIMECHO_1_7: 5808647149254110516
+      CHIMECHO_1_8: 5152415761010974428
+      CHIMECHO_1_9: -8220169767916415021
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

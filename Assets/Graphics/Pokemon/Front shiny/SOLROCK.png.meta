@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: cac892d84cc5340468f54cd76504c7d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1648800166596442968
+    second: SOLROCK_0
+  - first:
+      213: 7685887385130833468
+    second: SOLROCK_1
+  - first:
+      213: -109389307861868752
+    second: SOLROCK_2
+  - first:
+      213: -1976142690544821726
+    second: SOLROCK_3
+  - first:
+      213: 47534881800716101
+    second: SOLROCK_4
+  - first:
+      213: -6175895597863784380
+    second: SOLROCK_5
+  - first:
+      213: -7211478466926386785
+    second: SOLROCK_6
+  - first:
+      213: -816327875802422780
+    second: SOLROCK_7
+  - first:
+      213: -2540248912517745837
+    second: SOLROCK_8
+  - first:
+      213: 1274673418982653593
+    second: SOLROCK_9
+  - first:
+      213: -3651767199606289148
+    second: SOLROCK_10
+  - first:
+      213: -766356837814503165
+    second: SOLROCK_11
+  - first:
+      213: -1124710733187906533
+    second: SOLROCK_12
+  - first:
+      213: 5846098460753332248
+    second: SOLROCK_13
+  - first:
+      213: -5905600628834874224
+    second: SOLROCK_14
+  - first:
+      213: -4564521729569129662
+    second: SOLROCK_15
+  - first:
+      213: -214910144338690059
+    second: SOLROCK_16
+  - first:
+      213: -401998391556916827
+    second: SOLROCK_17
+  - first:
+      213: -2881532690880452938
+    second: SOLROCK_18
+  - first:
+      213: -6444754093149427209
+    second: SOLROCK_19
+  - first:
+      213: 4364385855830871888
+    second: SOLROCK_20
+  - first:
+      213: 543812882624143230
+    second: SOLROCK_21
+  - first:
+      213: -1417484338337655730
+    second: SOLROCK_22
+  - first:
+      213: -6738708131976362829
+    second: SOLROCK_23
+  - first:
+      213: 2178359834446484982
+    second: SOLROCK_24
+  - first:
+      213: -4841319337124574724
+    second: SOLROCK_25
+  - first:
+      213: 7895192350224230163
+    second: SOLROCK_26
+  - first:
+      213: -5737861980157913590
+    second: SOLROCK_27
+  - first:
+      213: -8722245496111902246
+    second: SOLROCK_28
+  - first:
+      213: -5195082451062118
+    second: SOLROCK_29
+  - first:
+      213: -2632998149860134027
+    second: SOLROCK_30
+  - first:
+      213: 7907605284367576034
+    second: SOLROCK_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SOLROCK_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bf59b0407b1e610800000000000000
+      internalID: 1648800166596442968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36116eead1c9aa60800000000000000
+      internalID: 7685887385130833468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_2
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fdaaa010f5b7ef0800000000000000
+      internalID: -109389307861868752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_3
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a579861b45394e0800000000000000
+      internalID: -1976142690544821726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_4
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ffb2029b0e8a000800000000000000
+      internalID: 47534881800716101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_5
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4403e6fccafca4aa0800000000000000
+      internalID: -6175895597863784380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_6
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f916979da8eabeb90800000000000000
+      internalID: -7211478466926386785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_7
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4022c8e3f12dba4f0800000000000000
+      internalID: -816327875802422780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_8
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353be48a2193fbcd0800000000000000
+      internalID: -2540248912517745837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_9
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ef71798bc80b110800000000000000
+      internalID: 1274673418982653593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_10
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d4b017411525dc0800000000000000
+      internalID: -3651767199606289148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_11
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309ffde248a5d55f0800000000000000
+      internalID: -766356837814503165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_12
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1404411c893460f0800000000000000
+      internalID: -1124710733187906533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_13
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818092b7393812150800000000000000
+      internalID: 5846098460753332248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_14
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c49fc64871b0ea0800000000000000
+      internalID: -5905600628834874224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_15
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bfa7bbbaf87a0c0800000000000000
+      internalID: -4564521729569129662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_16
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff7014cc5c740df0800000000000000
+      internalID: -214910144338690059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_17
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9b8feb790db6af0800000000000000
+      internalID: -401998391556916827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_18
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6256fd84db208d0800000000000000
+      internalID: -2881532690880452938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_19
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9651d4c42af86a0800000000000000
+      internalID: -6444754093149427209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_20
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fc987ffc9619c30800000000000000
+      internalID: 4364385855830871888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_21
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fd71d7fe20c8700800000000000000
+      internalID: 543812882624143230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_22
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4454b22185145ce0800000000000000
+      internalID: -1417484338337655730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_23
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4438c38ac4b72a0800000000000000
+      internalID: -6738708131976362829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_24
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5592d5ab61b3e10800000000000000
+      internalID: 2178359834446484982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_25
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9c57a96bd20dcb0800000000000000
+      internalID: -4841319337124574724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_26
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3172f7cac9b519d60800000000000000
+      internalID: 7895192350224230163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_27
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06d776fde40f50b0800000000000000
+      internalID: -5737861980157913590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_28
+      rect:
+        serializedVersion: 2
+        x: 2161
+        y: 6
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1df780feb54f680800000000000000
+      internalID: -8722245496111902246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_29
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 6
+        width: 67
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92fceb991b8deff0800000000000000
+      internalID: -5195082451062118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_30
+      rect:
+        serializedVersion: 2
+        x: 2320
+        y: 5
+        width: 67
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57373570226b57bd0800000000000000
+      internalID: -2632998149860134027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SOLROCK_31
+      rect:
+        serializedVersion: 2
+        x: 2398
+        y: 5
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb2bbe1c157dbd60800000000000000
+      internalID: 7907605284367576034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SOLROCK_0: 1648800166596442968
+      SOLROCK_1: 7685887385130833468
+      SOLROCK_10: -3651767199606289148
+      SOLROCK_11: -766356837814503165
+      SOLROCK_12: -1124710733187906533
+      SOLROCK_13: 5846098460753332248
+      SOLROCK_14: -5905600628834874224
+      SOLROCK_15: -4564521729569129662
+      SOLROCK_16: -214910144338690059
+      SOLROCK_17: -401998391556916827
+      SOLROCK_18: -2881532690880452938
+      SOLROCK_19: -6444754093149427209
+      SOLROCK_2: -109389307861868752
+      SOLROCK_20: 4364385855830871888
+      SOLROCK_21: 543812882624143230
+      SOLROCK_22: -1417484338337655730
+      SOLROCK_23: -6738708131976362829
+      SOLROCK_24: 2178359834446484982
+      SOLROCK_25: -4841319337124574724
+      SOLROCK_26: 7895192350224230163
+      SOLROCK_27: -5737861980157913590
+      SOLROCK_28: -8722245496111902246
+      SOLROCK_29: -5195082451062118
+      SOLROCK_3: -1976142690544821726
+      SOLROCK_30: -2632998149860134027
+      SOLROCK_31: 7907605284367576034
+      SOLROCK_4: 47534881800716101
+      SOLROCK_5: -6175895597863784380
+      SOLROCK_6: -7211478466926386785
+      SOLROCK_7: -816327875802422780
+      SOLROCK_8: -2540248912517745837
+      SOLROCK_9: 1274673418982653593
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

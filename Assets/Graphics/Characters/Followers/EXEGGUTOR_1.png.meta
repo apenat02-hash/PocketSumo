@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 801a1ebcc4361614a91b2ba8c8bddba0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3933710187778592721
+    second: EXEGGUTOR_1_0
+  - first:
+      213: 7805873347435942904
+    second: EXEGGUTOR_1_1
+  - first:
+      213: 8041977339119513328
+    second: EXEGGUTOR_1_2
+  - first:
+      213: 2657750825880264217
+    second: EXEGGUTOR_1_3
+  - first:
+      213: 4832493847158859043
+    second: EXEGGUTOR_1_4
+  - first:
+      213: -8937627054633692320
+    second: EXEGGUTOR_1_5
+  - first:
+      213: -2244281619504619152
+    second: EXEGGUTOR_1_6
+  - first:
+      213: -264348478698714563
+    second: EXEGGUTOR_1_7
+  - first:
+      213: -5989926373713484671
+    second: EXEGGUTOR_1_8
+  - first:
+      213: -7540362095879264590
+    second: EXEGGUTOR_1_9
+  - first:
+      213: 8213962362547173007
+    second: EXEGGUTOR_1_10
+  - first:
+      213: -6396118508440458283
+    second: EXEGGUTOR_1_11
+  - first:
+      213: 1164210053425713636
+    second: EXEGGUTOR_1_12
+  - first:
+      213: 6024496495116822831
+    second: EXEGGUTOR_1_13
+  - first:
+      213: 794813446559307516
+    second: EXEGGUTOR_1_14
+  - first:
+      213: 3170592855403681611
+    second: EXEGGUTOR_1_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 391
+        width: 50
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f203f180d67a869c0800000000000000
+      internalID: -3933710187778592721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 389
+        width: 50
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3db93c378045c60800000000000000
+      internalID: 7805873347435942904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_2
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 391
+        width: 50
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fea5fd18c7da9f60800000000000000
+      internalID: 8041977339119513328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_3
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 389
+        width: 50
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e18167b4a32e420800000000000000
+      internalID: 2657750825880264217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_4
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 265
+        width: 64
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3252a23ec87701340800000000000000
+      internalID: 4832493847158859043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 263
+        width: 64
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06353a12c8b27f380800000000000000
+      internalID: -8937627054633692320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_6
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 263
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0712d7df1c5bad0e0800000000000000
+      internalID: -2244281619504619152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_7
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 261
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a8f3e8578d45cf0800000000000000
+      internalID: -264348478698714563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 137
+        width: 64
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1846018f2b18fdca0800000000000000
+      internalID: -5989926373713484671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 135
+        width: 64
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6eb45df904b5790800000000000000
+      internalID: -7540362095879264590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_10
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 137
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f867d02df3bddf170800000000000000
+      internalID: 8213962362547173007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_11
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 135
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbea1bca1c6c37a0800000000000000
+      internalID: -6396118508440458283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_12
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 7
+        width: 50
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1d06610ea182010800000000000000
+      internalID: 1164210053425713636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_13
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 5
+        width: 50
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f292606a4af4b9350800000000000000
+      internalID: 6024496495116822831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_14
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 7
+        width: 50
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf61fd85e9eb70b00800000000000000
+      internalID: 794813446559307516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXEGGUTOR_1_15
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 5
+        width: 50
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b475ab94765300c20800000000000000
+      internalID: 3170592855403681611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EXEGGUTOR_1_0: -3933710187778592721
+      EXEGGUTOR_1_1: 7805873347435942904
+      EXEGGUTOR_1_10: 8213962362547173007
+      EXEGGUTOR_1_11: -6396118508440458283
+      EXEGGUTOR_1_12: 1164210053425713636
+      EXEGGUTOR_1_13: 6024496495116822831
+      EXEGGUTOR_1_14: 794813446559307516
+      EXEGGUTOR_1_15: 3170592855403681611
+      EXEGGUTOR_1_2: 8041977339119513328
+      EXEGGUTOR_1_3: 2657750825880264217
+      EXEGGUTOR_1_4: 4832493847158859043
+      EXEGGUTOR_1_5: -8937627054633692320
+      EXEGGUTOR_1_6: -2244281619504619152
+      EXEGGUTOR_1_7: -264348478698714563
+      EXEGGUTOR_1_8: -5989926373713484671
+      EXEGGUTOR_1_9: -7540362095879264590
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

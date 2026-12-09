@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: e6e807a114daae9448a9f41b2e80c25b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7332359392317911671
+    second: KYUREM_1_0
+  - first:
+      213: 2981868182599311481
+    second: KYUREM_1_1
+  - first:
+      213: -2669013485169752174
+    second: KYUREM_1_2
+  - first:
+      213: -8875744157725658028
+    second: KYUREM_1_3
+  - first:
+      213: 2968157702583790259
+    second: KYUREM_1_4
+  - first:
+      213: -6610559905879495285
+    second: KYUREM_1_5
+  - first:
+      213: 2221390653634122780
+    second: KYUREM_1_6
+  - first:
+      213: -4982402763893805287
+    second: KYUREM_1_7
+  - first:
+      213: -1252084248208864475
+    second: KYUREM_1_8
+  - first:
+      213: -709375929618560112
+    second: KYUREM_1_9
+  - first:
+      213: -2485257876398506645
+    second: KYUREM_1_10
+  - first:
+      213: 9106044905162375871
+    second: KYUREM_1_11
+  - first:
+      213: 7243443093240817661
+    second: KYUREM_1_12
+  - first:
+      213: 663717958281776969
+    second: KYUREM_1_13
+  - first:
+      213: 8570384059472425900
+    second: KYUREM_1_14
+  - first:
+      213: -2277202049809623695
+    second: KYUREM_1_15
+  - first:
+      213: 640337484420282727
+    second: KYUREM_1_16
+  - first:
+      213: 2254504924197569707
+    second: KYUREM_1_17
+  - first:
+      213: 8961746212201018838
+    second: KYUREM_1_18
+  - first:
+      213: -8019274491642030921
+    second: KYUREM_1_19
+  - first:
+      213: 469677970361782123
+    second: KYUREM_1_20
+  - first:
+      213: 428797071092070269
+    second: KYUREM_1_21
+  - first:
+      213: -248357548255370226
+    second: KYUREM_1_22
+  - first:
+      213: 8529223990078133787
+    second: KYUREM_1_23
+  - first:
+      213: 2151845960547268811
+    second: KYUREM_1_24
+  - first:
+      213: 873761664271206401
+    second: KYUREM_1_25
+  - first:
+      213: -8409564996875281236
+    second: KYUREM_1_26
+  - first:
+      213: 33617684225770952
+    second: KYUREM_1_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KYUREM_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 112
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772bb90d406c1c560800000000000000
+      internalID: 7332359392317911671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 8
+        width: 113
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9702fde3059b16920800000000000000
+      internalID: 2981868182599311481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_2
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 8
+        width: 113
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297cab35062c5fad0800000000000000
+      internalID: -2669013485169752174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_3
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 8
+        width: 111
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4547389d6b503d480800000000000000
+      internalID: -8875744157725658028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_4
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 8
+        width: 111
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baa8db54b3013920800000000000000
+      internalID: 2968157702583790259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_5
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 8
+        width: 110
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dec933ac29244a0800000000000000
+      internalID: -6610559905879495285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_6
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 8
+        width: 110
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c141c31b707f3de10800000000000000
+      internalID: 2221390653634122780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_7
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 8
+        width: 110
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f6f2a8513fadab0800000000000000
+      internalID: -4982402763893805287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_8
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 8
+        width: 110
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b06a49204bf9ee0800000000000000
+      internalID: -1252084248208864475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_9
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 8
+        width: 111
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b8fd6b95ac726f0800000000000000
+      internalID: -709375929618560112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_10
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 8
+        width: 111
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d760ef027928dd0800000000000000
+      internalID: -2485257876398506645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_11
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 8
+        width: 112
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb285f8689b2f5e70800000000000000
+      internalID: 9106044905162375871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_12
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 8
+        width: 112
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7206bad11e58460800000000000000
+      internalID: 7243443093240817661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_13
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 8
+        width: 113
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fce6e67fff53900800000000000000
+      internalID: 663717958281776969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_14
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 8
+        width: 113
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3368de4ee10f670800000000000000
+      internalID: 8570384059472425900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_15
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 8
+        width: 112
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1755e430dc0c560e0800000000000000
+      internalID: -2277202049809623695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_16
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 8
+        width: 112
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769fc37ac8fe2e800800000000000000
+      internalID: 640337484420282727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_17
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 8
+        width: 112
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba44a2f984c994f10800000000000000
+      internalID: 2254504924197569707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_18
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 8
+        width: 112
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5b179d2b48e5c70800000000000000
+      internalID: 8961746212201018838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_19
+      rect:
+        serializedVersion: 2
+        x: 2147
+        y: 8
+        width: 113
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b453597650d5b090800000000000000
+      internalID: -8019274491642030921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_20
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 8
+        width: 113
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f8d3620a1a48600800000000000000
+      internalID: 469677970361782123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_21
+      rect:
+        serializedVersion: 2
+        x: 2373
+        y: 8
+        width: 114
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77bb2f0aa463f500800000000000000
+      internalID: 428797071092070269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_22
+      rect:
+        serializedVersion: 2
+        x: 2486
+        y: 8
+        width: 114
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04a3fe2028ad8cf0800000000000000
+      internalID: -248357548255370226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_23
+      rect:
+        serializedVersion: 2
+        x: 2599
+        y: 8
+        width: 113
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16d85a7704ed5670800000000000000
+      internalID: 8529223990078133787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_24
+      rect:
+        serializedVersion: 2
+        x: 2712
+        y: 8
+        width: 113
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc877c90084ecdd10800000000000000
+      internalID: 2151845960547268811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_25
+      rect:
+        serializedVersion: 2
+        x: 2824
+        y: 8
+        width: 114
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1084d31ba99302c00800000000000000
+      internalID: 873761664271206401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_26
+      rect:
+        serializedVersion: 2
+        x: 2937
+        y: 8
+        width: 114
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac90bde0393b4b80800000000000000
+      internalID: -8409564996875281236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KYUREM_1_27
+      rect:
+        serializedVersion: 2
+        x: 3050
+        y: 8
+        width: 114
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5c27e0b1f677000800000000000000
+      internalID: 33617684225770952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KYUREM_1_0: 7332359392317911671
+      KYUREM_1_1: 2981868182599311481
+      KYUREM_1_10: -2485257876398506645
+      KYUREM_1_11: 9106044905162375871
+      KYUREM_1_12: 7243443093240817661
+      KYUREM_1_13: 663717958281776969
+      KYUREM_1_14: 8570384059472425900
+      KYUREM_1_15: -2277202049809623695
+      KYUREM_1_16: 640337484420282727
+      KYUREM_1_17: 2254504924197569707
+      KYUREM_1_18: 8961746212201018838
+      KYUREM_1_19: -8019274491642030921
+      KYUREM_1_2: -2669013485169752174
+      KYUREM_1_20: 469677970361782123
+      KYUREM_1_21: 428797071092070269
+      KYUREM_1_22: -248357548255370226
+      KYUREM_1_23: 8529223990078133787
+      KYUREM_1_24: 2151845960547268811
+      KYUREM_1_25: 873761664271206401
+      KYUREM_1_26: -8409564996875281236
+      KYUREM_1_27: 33617684225770952
+      KYUREM_1_3: -8875744157725658028
+      KYUREM_1_4: 2968157702583790259
+      KYUREM_1_5: -6610559905879495285
+      KYUREM_1_6: 2221390653634122780
+      KYUREM_1_7: -4982402763893805287
+      KYUREM_1_8: -1252084248208864475
+      KYUREM_1_9: -709375929618560112
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

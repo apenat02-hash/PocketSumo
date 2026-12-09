@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 9cf14d42f7e8ee34fabc10df37188ec2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2029570463023455455
+    second: AERODACTYL_1_0
+  - first:
+      213: 2789916483238424491
+    second: AERODACTYL_1_1
+  - first:
+      213: -7437786958997220211
+    second: AERODACTYL_1_2
+  - first:
+      213: -7149150756236803394
+    second: AERODACTYL_1_3
+  - first:
+      213: 862303333781898647
+    second: AERODACTYL_1_4
+  - first:
+      213: 3063122606441289188
+    second: AERODACTYL_1_5
+  - first:
+      213: 3786977490304947903
+    second: AERODACTYL_1_6
+  - first:
+      213: 3136706433910443086
+    second: AERODACTYL_1_7
+  - first:
+      213: 1596632718883562836
+    second: AERODACTYL_1_8
+  - first:
+      213: -1812111378836825293
+    second: AERODACTYL_1_9
+  - first:
+      213: 6709233583391094600
+    second: AERODACTYL_1_10
+  - first:
+      213: -4138830499084400398
+    second: AERODACTYL_1_11
+  - first:
+      213: 7624490127468149375
+    second: AERODACTYL_1_12
+  - first:
+      213: -908014853321603778
+    second: AERODACTYL_1_13
+  - first:
+      213: -307321268578212218
+    second: AERODACTYL_1_14
+  - first:
+      213: 6974485065998198854
+    second: AERODACTYL_1_15
+  - first:
+      213: 6621184952295537558
+    second: AERODACTYL_1_16
+  - first:
+      213: 6832582128626057854
+    second: AERODACTYL_1_17
+  - first:
+      213: -7368756054310112903
+    second: AERODACTYL_1_18
+  - first:
+      213: -9139068890254507396
+    second: AERODACTYL_1_19
+  - first:
+      213: -8508657591484969006
+    second: AERODACTYL_1_20
+  - first:
+      213: 9218674399884534234
+    second: AERODACTYL_1_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AERODACTYL_1_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 22
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc532f359b7a2c10800000000000000
+      internalID: 2029570463023455455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_1
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 22
+        width: 81
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafee688246c7b620800000000000000
+      internalID: 2789916483238424491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 23
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8410f9fa2ca7c890800000000000000
+      internalID: -7437786958997220211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_3
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 23
+        width: 91
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb24ac8d34d19cc90800000000000000
+      internalID: -7149150756236803394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 24
+        width: 93
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79584ba305487fb00800000000000000
+      internalID: 862303333781898647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 24
+        width: 97
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5d66c08c5628a20800000000000000
+      internalID: 3063122606441289188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_6
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 25
+        width: 98
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6d60296fb0e8430800000000000000
+      internalID: 3786977490304947903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_7
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 16
+        width: 88
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c0ae5f1e1d78b20800000000000000
+      internalID: 3136706433910443086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_8
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 12
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45522dd9ff0682610800000000000000
+      internalID: 1596632718883562836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_9
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 12
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bdcfa4d461ad6e0800000000000000
+      internalID: -1812111378836825293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_10
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 11
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847b525a56cfb1d50800000000000000
+      internalID: 6709233583391094600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_11
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 6
+        width: 71
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8858ce69bef86c0800000000000000
+      internalID: -4138830499084400398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_12
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 5
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a3639ef51afc960800000000000000
+      internalID: 7624490127468149375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_13
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 5
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35ccf04d451663f0800000000000000
+      internalID: -908014853321603778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_14
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 23
+        width: 91
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686297a3fec2cbbf0800000000000000
+      internalID: -307321268578212218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_15
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 25
+        width: 98
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648e61217395ac060800000000000000
+      internalID: 6974485065998198854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_16
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 24
+        width: 97
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bbcb132ac23eb50800000000000000
+      internalID: 6621184952295537558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_17
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 24
+        width: 93
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e724073de3532de50800000000000000
+      internalID: 6832582128626057854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_18
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 23
+        width: 91
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9713652f86becb990800000000000000
+      internalID: -7368756054310112903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_19
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 23
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c728e82e3418b2180800000000000000
+      internalID: -9139068890254507396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_20
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 22
+        width: 81
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df8b18500d2be980800000000000000
+      internalID: -8508657591484969006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AERODACTYL_1_21
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 22
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1ea19268f4fef70800000000000000
+      internalID: 9218674399884534234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AERODACTYL_1_0: 2029570463023455455
+      AERODACTYL_1_1: 2789916483238424491
+      AERODACTYL_1_10: 6709233583391094600
+      AERODACTYL_1_11: -4138830499084400398
+      AERODACTYL_1_12: 7624490127468149375
+      AERODACTYL_1_13: -908014853321603778
+      AERODACTYL_1_14: -307321268578212218
+      AERODACTYL_1_15: 6974485065998198854
+      AERODACTYL_1_16: 6621184952295537558
+      AERODACTYL_1_17: 6832582128626057854
+      AERODACTYL_1_18: -7368756054310112903
+      AERODACTYL_1_19: -9139068890254507396
+      AERODACTYL_1_2: -7437786958997220211
+      AERODACTYL_1_20: -8508657591484969006
+      AERODACTYL_1_21: 9218674399884534234
+      AERODACTYL_1_3: -7149150756236803394
+      AERODACTYL_1_4: 862303333781898647
+      AERODACTYL_1_5: 3063122606441289188
+      AERODACTYL_1_6: 3786977490304947903
+      AERODACTYL_1_7: 3136706433910443086
+      AERODACTYL_1_8: 1596632718883562836
+      AERODACTYL_1_9: -1812111378836825293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

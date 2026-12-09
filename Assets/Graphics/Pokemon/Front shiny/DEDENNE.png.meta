@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 445b7a543fe7eb844be261ade1eb67bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5228147602224629811
+    second: DEDENNE_0
+  - first:
+      213: -312307880643274142
+    second: DEDENNE_1
+  - first:
+      213: 5488387690365111916
+    second: DEDENNE_2
+  - first:
+      213: -6498763140632592697
+    second: DEDENNE_3
+  - first:
+      213: 8142266361873134622
+    second: DEDENNE_4
+  - first:
+      213: -5931386195340444374
+    second: DEDENNE_5
+  - first:
+      213: -5424361073700481747
+    second: DEDENNE_6
+  - first:
+      213: -6161567799595496664
+    second: DEDENNE_7
+  - first:
+      213: 4983415678007079048
+    second: DEDENNE_8
+  - first:
+      213: -4705230414157259248
+    second: DEDENNE_9
+  - first:
+      213: -6768267347453835803
+    second: DEDENNE_10
+  - first:
+      213: 2229677951506381950
+    second: DEDENNE_11
+  - first:
+      213: 3884801617694200746
+    second: DEDENNE_12
+  - first:
+      213: -6758890713079158977
+    second: DEDENNE_13
+  - first:
+      213: -2194169014536097416
+    second: DEDENNE_14
+  - first:
+      213: 6557543012412646886
+    second: DEDENNE_15
+  - first:
+      213: 249253430035031080
+    second: DEDENNE_16
+  - first:
+      213: 8937642733291699181
+    second: DEDENNE_17
+  - first:
+      213: 5094028424069079986
+    second: DEDENNE_18
+  - first:
+      213: -8497829079500144383
+    second: DEDENNE_19
+  - first:
+      213: -8627217344162055088
+    second: DEDENNE_20
+  - first:
+      213: 6603385381575743185
+    second: DEDENNE_21
+  - first:
+      213: 7251318492478722082
+    second: DEDENNE_22
+  - first:
+      213: -3918505181834115175
+    second: DEDENNE_23
+  - first:
+      213: -5135515390262537873
+    second: DEDENNE_24
+  - first:
+      213: -2685562315704003645
+    second: DEDENNE_25
+  - first:
+      213: 8856798095386207266
+    second: DEDENNE_26
+  - first:
+      213: 5452878734115383364
+    second: DEDENNE_27
+  - first:
+      213: 5296581193714238421
+    second: DEDENNE_28
+  - first:
+      213: -7256680179368306612
+    second: DEDENNE_29
+  - first:
+      213: -4758653808813025320
+    second: DEDENNE_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DEDENNE_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 29
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc73718a473e177b0800000000000000
+      internalID: -5228147602224629811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 29
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ad3b123a57aabf0800000000000000
+      internalID: -312307880643274142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_2
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 29
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ec6d1968baa2c40800000000000000
+      internalID: 5488387690365111916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_3
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 29
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce31330b51cfc5a0800000000000000
+      internalID: -6498763140632592697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_4
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 29
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e147f06dd142ff070800000000000000
+      internalID: 8142266361873134622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_5
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 29
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2db3116eab7fada0800000000000000
+      internalID: -5931386195340444374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 29
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2550acc75cc8b4b0800000000000000
+      internalID: -5424361073700481747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_7
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 29
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b00ad4bb6bd7aa0800000000000000
+      internalID: -6161567799595496664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_8
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 29
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88079b7e726a82540800000000000000
+      internalID: 4983415678007079048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_9
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 29
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01edac12ed9a3beb0800000000000000
+      internalID: -4705230414157259248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_10
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 29
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5832215b84212a0800000000000000
+      internalID: -6768267347453835803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_11
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 29
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cfe07984861fe10800000000000000
+      internalID: 2229677951506381950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_12
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 29
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3968d1d7699e530800000000000000
+      internalID: 3884801617694200746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_13
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 29
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37ea33e4b89332a0800000000000000
+      internalID: -6758890713079158977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_14
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 29
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871386f08eebc81e0800000000000000
+      internalID: -2194169014536097416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_15
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 29
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5633e50a2110b50800000000000000
+      internalID: 6557543012412646886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_16
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 29
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824294c8ca6857300800000000000000
+      internalID: 249253430035031080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_17
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 29
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debf33756b2e80c70800000000000000
+      internalID: 8937642733291699181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_18
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 29
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b36164ccdf91b640800000000000000
+      internalID: 5094028424069079986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_19
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 29
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101c862c975a11a80800000000000000
+      internalID: -8497829079500144383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_20
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 29
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cb121d887f54880800000000000000
+      internalID: -8627217344162055088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_21
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 29
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d654dfa400f3ab50800000000000000
+      internalID: 6603385381575743185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_22
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 29
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2205a61ffbbd1a460800000000000000
+      internalID: 7251318492478722082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_23
+      rect:
+        serializedVersion: 2
+        x: 2235
+        y: 29
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997004a5c4cae99c0800000000000000
+      internalID: -3918505181834115175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_24
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 29
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6199d036fbfab8b0800000000000000
+      internalID: -5135515390262537873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_25
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 29
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c399467d47fabad0800000000000000
+      internalID: -2685562315704003645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_26
+      rect:
+        serializedVersion: 2
+        x: 2523
+        y: 29
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224e9d241faa9ea70800000000000000
+      internalID: 8856798095386207266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_27
+      rect:
+        serializedVersion: 2
+        x: 2619
+        y: 29
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448aa3e61548cab40800000000000000
+      internalID: 5452878734115383364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_28
+      rect:
+        serializedVersion: 2
+        x: 2715
+        y: 29
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d30a5f788c318940800000000000000
+      internalID: 5296581193714238421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_29
+      rect:
+        serializedVersion: 2
+        x: 2810
+        y: 29
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48522c03d71b4b90800000000000000
+      internalID: -7256680179368306612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DEDENNE_30
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 29
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7d3a4c29dd5fdb0800000000000000
+      internalID: -4758653808813025320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DEDENNE_0: -5228147602224629811
+      DEDENNE_1: -312307880643274142
+      DEDENNE_10: -6768267347453835803
+      DEDENNE_11: 2229677951506381950
+      DEDENNE_12: 3884801617694200746
+      DEDENNE_13: -6758890713079158977
+      DEDENNE_14: -2194169014536097416
+      DEDENNE_15: 6557543012412646886
+      DEDENNE_16: 249253430035031080
+      DEDENNE_17: 8937642733291699181
+      DEDENNE_18: 5094028424069079986
+      DEDENNE_19: -8497829079500144383
+      DEDENNE_2: 5488387690365111916
+      DEDENNE_20: -8627217344162055088
+      DEDENNE_21: 6603385381575743185
+      DEDENNE_22: 7251318492478722082
+      DEDENNE_23: -3918505181834115175
+      DEDENNE_24: -5135515390262537873
+      DEDENNE_25: -2685562315704003645
+      DEDENNE_26: 8856798095386207266
+      DEDENNE_27: 5452878734115383364
+      DEDENNE_28: 5296581193714238421
+      DEDENNE_29: -7256680179368306612
+      DEDENNE_3: -6498763140632592697
+      DEDENNE_30: -4758653808813025320
+      DEDENNE_4: 8142266361873134622
+      DEDENNE_5: -5931386195340444374
+      DEDENNE_6: -5424361073700481747
+      DEDENNE_7: -6161567799595496664
+      DEDENNE_8: 4983415678007079048
+      DEDENNE_9: -4705230414157259248
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

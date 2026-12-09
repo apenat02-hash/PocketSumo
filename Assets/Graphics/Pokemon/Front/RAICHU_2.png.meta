@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 9fe57ff1acfe3a147bce1674539295fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8850699284332739141
+    second: RAICHU_2_0
+  - first:
+      213: -10929486683625438
+    second: RAICHU_2_1
+  - first:
+      213: -2132856115089018928
+    second: RAICHU_2_2
+  - first:
+      213: -126808658943472519
+    second: RAICHU_2_3
+  - first:
+      213: -2469886039026985810
+    second: RAICHU_2_4
+  - first:
+      213: -7067862065810306459
+    second: RAICHU_2_5
+  - first:
+      213: -1308881629319111705
+    second: RAICHU_2_6
+  - first:
+      213: 5451723905018139664
+    second: RAICHU_2_7
+  - first:
+      213: -6703479516979662264
+    second: RAICHU_2_8
+  - first:
+      213: 5867331793432593708
+    second: RAICHU_2_9
+  - first:
+      213: 2209074503707946213
+    second: RAICHU_2_10
+  - first:
+      213: 8186283837736510188
+    second: RAICHU_2_11
+  - first:
+      213: -4883040181581954760
+    second: RAICHU_2_12
+  - first:
+      213: 7200313441610524375
+    second: RAICHU_2_13
+  - first:
+      213: 5104968146933624078
+    second: RAICHU_2_14
+  - first:
+      213: 3008758633059209043
+    second: RAICHU_2_15
+  - first:
+      213: -8876430107135401861
+    second: RAICHU_2_16
+  - first:
+      213: 8794709043960914980
+    second: RAICHU_2_17
+  - first:
+      213: 4748339791947694667
+    second: RAICHU_2_18
+  - first:
+      213: 8176910658628679298
+    second: RAICHU_2_19
+  - first:
+      213: 1198091668866473933
+    second: RAICHU_2_20
+  - first:
+      213: -3147128068466086117
+    second: RAICHU_2_21
+  - first:
+      213: 4709293180048122239
+    second: RAICHU_2_22
+  - first:
+      213: 2861476322611891358
+    second: RAICHU_2_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RAICHU_2_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 33
+        width: 113
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb50b87d4effb2580800000000000000
+      internalID: -8850699284332739141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_1
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 35
+        width: 115
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22825a490bb29dff0800000000000000
+      internalID: -10929486683625438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 36
+        width: 116
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df6917e9a29662e0800000000000000
+      internalID: -2132856115089018928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_3
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 37
+        width: 118
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c0b31523c7d3ef0800000000000000
+      internalID: -126808658943472519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_4
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 39
+        width: 119
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea49918cbb339bdd0800000000000000
+      internalID: -2469886039026985810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_5
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 40
+        width: 121
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a0be5f5e8e9ed90800000000000000
+      internalID: -7067862065810306459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_6
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 41
+        width: 122
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb5667c71be5dde0800000000000000
+      internalID: -1308881629319111705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 40
+        width: 124
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0149c14d10a68ab40800000000000000
+      internalID: 5451723905018139664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_8
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 39
+        width: 125
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842f15755e478f2a0800000000000000
+      internalID: -6703479516979662264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_9
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 38
+        width: 126
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25c7eefd23fc6150800000000000000
+      internalID: 5867331793432593708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_10
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 38
+        width: 127
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec62e39e8538ae10800000000000000
+      internalID: 2209074503707946213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_11
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 37
+        width: 128
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce26ec217c58b9170800000000000000
+      internalID: 8186283837736510188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_12
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 36
+        width: 130
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83149d883d4fb3cb0800000000000000
+      internalID: -4883040181581954760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_13
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 35
+        width: 129
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d66aae1de6ace360800000000000000
+      internalID: 7200313441610524375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_14
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 34
+        width: 130
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0da9ab7b7d78d640800000000000000
+      internalID: 5104968146933624078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_15
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 33
+        width: 131
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f4262290241c920800000000000000
+      internalID: 3008758633059209043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_16
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 31
+        width: 131
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70ac9ec8d590d480800000000000000
+      internalID: -8876430107135401861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_17
+      rect:
+        serializedVersion: 2
+        x: 2209
+        y: 29
+        width: 132
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424a43477451d0a70800000000000000
+      internalID: 8794709043960914980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_18
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 27
+        width: 131
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4205eb02ed75e140800000000000000
+      internalID: 4748339791947694667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_19
+      rect:
+        serializedVersion: 2
+        x: 2471
+        y: 30
+        width: 129
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286faafbbe83a7170800000000000000
+      internalID: 8176910658628679298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_20
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 31
+        width: 127
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf142b660a70a010800000000000000
+      internalID: 1198091668866473933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_21
+      rect:
+        serializedVersion: 2
+        x: 2735
+        y: 32
+        width: 124
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fea6822b72354d0800000000000000
+      internalID: -3147128068466086117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_22
+      rect:
+        serializedVersion: 2
+        x: 2867
+        y: 33
+        width: 120
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7120f34235ca5140800000000000000
+      internalID: 4709293180048122239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RAICHU_2_23
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 33
+        width: 116
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c097efd8106b720800000000000000
+      internalID: 2861476322611891358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RAICHU_2_0: -8850699284332739141
+      RAICHU_2_1: -10929486683625438
+      RAICHU_2_10: 2209074503707946213
+      RAICHU_2_11: 8186283837736510188
+      RAICHU_2_12: -4883040181581954760
+      RAICHU_2_13: 7200313441610524375
+      RAICHU_2_14: 5104968146933624078
+      RAICHU_2_15: 3008758633059209043
+      RAICHU_2_16: -8876430107135401861
+      RAICHU_2_17: 8794709043960914980
+      RAICHU_2_18: 4748339791947694667
+      RAICHU_2_19: 8176910658628679298
+      RAICHU_2_2: -2132856115089018928
+      RAICHU_2_20: 1198091668866473933
+      RAICHU_2_21: -3147128068466086117
+      RAICHU_2_22: 4709293180048122239
+      RAICHU_2_23: 2861476322611891358
+      RAICHU_2_3: -126808658943472519
+      RAICHU_2_4: -2469886039026985810
+      RAICHU_2_5: -7067862065810306459
+      RAICHU_2_6: -1308881629319111705
+      RAICHU_2_7: 5451723905018139664
+      RAICHU_2_8: -6703479516979662264
+      RAICHU_2_9: 5867331793432593708
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

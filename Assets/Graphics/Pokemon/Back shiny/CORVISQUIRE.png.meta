@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 6a7dda2c06e146747b6bea27ea2bb9b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2717156537152664412
+    second: CORVISQUIRE_0
+  - first:
+      213: -4519531937708988169
+    second: CORVISQUIRE_1
+  - first:
+      213: 6157253265647949711
+    second: CORVISQUIRE_2
+  - first:
+      213: 7662116332422147852
+    second: CORVISQUIRE_3
+  - first:
+      213: -2666091760161510108
+    second: CORVISQUIRE_4
+  - first:
+      213: 6122339758252004684
+    second: CORVISQUIRE_5
+  - first:
+      213: -8943857912044044906
+    second: CORVISQUIRE_6
+  - first:
+      213: -254252616859771720
+    second: CORVISQUIRE_7
+  - first:
+      213: -7739018203285215105
+    second: CORVISQUIRE_8
+  - first:
+      213: -6286446188743519342
+    second: CORVISQUIRE_9
+  - first:
+      213: 8360649681946470189
+    second: CORVISQUIRE_10
+  - first:
+      213: -8516512738572160403
+    second: CORVISQUIRE_11
+  - first:
+      213: -1143933765841528773
+    second: CORVISQUIRE_12
+  - first:
+      213: 8412292380728297344
+    second: CORVISQUIRE_13
+  - first:
+      213: 6865497216504024407
+    second: CORVISQUIRE_14
+  - first:
+      213: -7688389844209889981
+    second: CORVISQUIRE_15
+  - first:
+      213: -2167723981735063597
+    second: CORVISQUIRE_16
+  - first:
+      213: 3100457780681372127
+    second: CORVISQUIRE_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CORVISQUIRE_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 10
+        width: 79
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac82eb8688ba4ad0800000000000000
+      internalID: -2717156537152664412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 10
+        width: 80
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8a2dde5a56741c0800000000000000
+      internalID: -4519531937708988169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 68
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f875f0bf835f27550800000000000000
+      internalID: 6157253265647949711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_3
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 13
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fadbd653e455a60800000000000000
+      internalID: 7662116332422147852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_4
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 14
+        width: 80
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d2af07ba3200bd0800000000000000
+      internalID: -2666091760161510108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_5
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 16
+        width: 75
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c459cd4929be6f450800000000000000
+      internalID: 6122339758252004684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_6
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 6
+        width: 68
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d3c079d9801e380800000000000000
+      internalID: -8943857912044044906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_7
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 19
+        width: 77
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc1cd09796b87cf0800000000000000
+      internalID: -254252616859771720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_8
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 19
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7827ea72fb799490800000000000000
+      internalID: -7739018203285215105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_9
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 23
+        width: 75
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29395549f7e02c8a0800000000000000
+      internalID: -6286446188743519342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_10
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 12
+        width: 68
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27e6efc69ef60470800000000000000
+      internalID: 8360649681946470189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_11
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 25
+        width: 77
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62315469c44fc980800000000000000
+      internalID: -8516512738572160403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_12
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 27
+        width: 80
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38d0700d4eef10f0800000000000000
+      internalID: -1143933765841528773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_13
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 24
+        width: 75
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087090c99577eb470800000000000000
+      internalID: 8412292380728297344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_14
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 22
+        width: 73
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dc72ce755274f50800000000000000
+      internalID: 6865497216504024407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_15
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 18
+        width: 71
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d0629eb2a5d4590800000000000000
+      internalID: -7688389844209889981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_16
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 15
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df06911682bae1e0800000000000000
+      internalID: -2167723981735063597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CORVISQUIRE_17
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 12
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1fb92bce9070b20800000000000000
+      internalID: 3100457780681372127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CORVISQUIRE_0: -2717156537152664412
+      CORVISQUIRE_1: -4519531937708988169
+      CORVISQUIRE_10: 8360649681946470189
+      CORVISQUIRE_11: -8516512738572160403
+      CORVISQUIRE_12: -1143933765841528773
+      CORVISQUIRE_13: 8412292380728297344
+      CORVISQUIRE_14: 6865497216504024407
+      CORVISQUIRE_15: -7688389844209889981
+      CORVISQUIRE_16: -2167723981735063597
+      CORVISQUIRE_17: 3100457780681372127
+      CORVISQUIRE_2: 6157253265647949711
+      CORVISQUIRE_3: 7662116332422147852
+      CORVISQUIRE_4: -2666091760161510108
+      CORVISQUIRE_5: 6122339758252004684
+      CORVISQUIRE_6: -8943857912044044906
+      CORVISQUIRE_7: -254252616859771720
+      CORVISQUIRE_8: -7739018203285215105
+      CORVISQUIRE_9: -6286446188743519342
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

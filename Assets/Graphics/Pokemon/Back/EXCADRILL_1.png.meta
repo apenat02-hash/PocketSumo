@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: c15131e9b264a0043aede15b8a4fb812
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4143721580328862751
+    second: EXCADRILL_1_0
+  - first:
+      213: 2231806144113560574
+    second: EXCADRILL_1_1
+  - first:
+      213: -1608934438618887463
+    second: EXCADRILL_1_2
+  - first:
+      213: 1297547800382946165
+    second: EXCADRILL_1_3
+  - first:
+      213: 803320929094222661
+    second: EXCADRILL_1_4
+  - first:
+      213: -5563041454709378980
+    second: EXCADRILL_1_5
+  - first:
+      213: -578679874154904975
+    second: EXCADRILL_1_6
+  - first:
+      213: -9202217332414409177
+    second: EXCADRILL_1_7
+  - first:
+      213: 3209391342329453953
+    second: EXCADRILL_1_8
+  - first:
+      213: 5581493574209352956
+    second: EXCADRILL_1_9
+  - first:
+      213: -8764105385097226853
+    second: EXCADRILL_1_10
+  - first:
+      213: -6367987705936622263
+    second: EXCADRILL_1_11
+  - first:
+      213: 8097320561774491855
+    second: EXCADRILL_1_12
+  - first:
+      213: 438291589580203659
+    second: EXCADRILL_1_13
+  - first:
+      213: 1751148037241489140
+    second: EXCADRILL_1_14
+  - first:
+      213: 8627428165732637469
+    second: EXCADRILL_1_15
+  - first:
+      213: 408723716337308983
+    second: EXCADRILL_1_16
+  - first:
+      213: -5297517841370393954
+    second: EXCADRILL_1_17
+  - first:
+      213: -5120636358649278406
+    second: EXCADRILL_1_18
+  - first:
+      213: 2096850452807883003
+    second: EXCADRILL_1_19
+  - first:
+      213: -5921209417678448831
+    second: EXCADRILL_1_20
+  - first:
+      213: -8747846614519284404
+    second: EXCADRILL_1_21
+  - first:
+      213: 7475724119720190326
+    second: EXCADRILL_1_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EXCADRILL_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 112
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f144f9ba2d4718930800000000000000
+      internalID: 4143721580328862751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 13
+        width: 111
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb4c6b0dd7f8fe10800000000000000
+      internalID: 2231806144113560574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 13
+        width: 110
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da8a3f07aaeba9e0800000000000000
+      internalID: -1608934438618887463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 13
+        width: 108
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b3ae889d0d10210800000000000000
+      internalID: 1297547800382946165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_4
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 13
+        width: 106
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5434c4bf028f52b00800000000000000
+      internalID: 803320929094222661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_5
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 13
+        width: 107
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50764d654b1cc2b0800000000000000
+      internalID: -5563041454709378980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_6
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 13
+        width: 107
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172445e68bd18f7f0800000000000000
+      internalID: -578679874154904975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_7
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 13
+        width: 106
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7261f7377182b4080800000000000000
+      internalID: -9202217332414409177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_8
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 13
+        width: 104
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dd2c8fb6c0a8c20800000000000000
+      internalID: 3209391342329453953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_9
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 13
+        width: 102
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4bfde65d2757d40800000000000000
+      internalID: 5581493574209352956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_10
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 13
+        width: 101
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9511332694af5680800000000000000
+      internalID: -8764105385097226853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_11
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 13
+        width: 101
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dc795abec50a7a0800000000000000
+      internalID: -6367987705936622263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_12
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 13
+        width: 101
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8f80546267f5070800000000000000
+      internalID: 8097320561774491855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_13
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 13
+        width: 102
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8628f8e0ef151600800000000000000
+      internalID: 438291589580203659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_14
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 13
+        width: 104
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6c6e4acd35d4810800000000000000
+      internalID: 1751148037241489140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_15
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 13
+        width: 106
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b91b7e438cab770800000000000000
+      internalID: 8627428165732637469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_16
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 13
+        width: 107
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7351093fd041ca500800000000000000
+      internalID: 408723716337308983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_17
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 13
+        width: 107
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92d2d9379f6b76b0800000000000000
+      internalID: -5297517841370393954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_18
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 13
+        width: 106
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3092c2bc58dfe8b0800000000000000
+      internalID: -5120636358649278406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_19
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 13
+        width: 108
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf81bb29062891d10800000000000000
+      internalID: 2096850452807883003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_20
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 13
+        width: 110
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14714921863a3dda0800000000000000
+      internalID: -5921209417678448831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_21
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 13
+        width: 111
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d79f72ad7699680800000000000000
+      internalID: -8747846614519284404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EXCADRILL_1_22
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 13
+        width: 112
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671edb29a7b1fb760800000000000000
+      internalID: 7475724119720190326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EXCADRILL_1_0: 4143721580328862751
+      EXCADRILL_1_1: 2231806144113560574
+      EXCADRILL_1_10: -8764105385097226853
+      EXCADRILL_1_11: -6367987705936622263
+      EXCADRILL_1_12: 8097320561774491855
+      EXCADRILL_1_13: 438291589580203659
+      EXCADRILL_1_14: 1751148037241489140
+      EXCADRILL_1_15: 8627428165732637469
+      EXCADRILL_1_16: 408723716337308983
+      EXCADRILL_1_17: -5297517841370393954
+      EXCADRILL_1_18: -5120636358649278406
+      EXCADRILL_1_19: 2096850452807883003
+      EXCADRILL_1_2: -1608934438618887463
+      EXCADRILL_1_20: -5921209417678448831
+      EXCADRILL_1_21: -8747846614519284404
+      EXCADRILL_1_22: 7475724119720190326
+      EXCADRILL_1_3: 1297547800382946165
+      EXCADRILL_1_4: 803320929094222661
+      EXCADRILL_1_5: -5563041454709378980
+      EXCADRILL_1_6: -578679874154904975
+      EXCADRILL_1_7: -9202217332414409177
+      EXCADRILL_1_8: 3209391342329453953
+      EXCADRILL_1_9: 5581493574209352956
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
