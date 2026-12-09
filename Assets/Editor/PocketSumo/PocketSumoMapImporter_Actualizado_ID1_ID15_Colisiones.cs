@@ -121,9 +121,7 @@ public class PSMNpcPageRecord
 }
 
 // ============================================================
-// IMPORTADOR UNIVERSAL CON COLISIONES DIRECCIONALES - V3
-// Corregido: páginas de tileset ordenadas de arriba hacia abajo.
-// Limpia previews ya cargados sin borrar sus archivos .unity. 
+// IMPORTADOR UNIVERSAL CON COLISIONES DIRECCIONALES
 // ============================================================
 
 public class PocketSumoMapImporter : EditorWindow
@@ -393,14 +391,7 @@ public class PocketSumoMapImporter : EditorWindow
             if (pagePaths.Count == 0)
                 throw new Exception(
                     "No se encontraron las imágenes del tileset " +
-                    tileset.tileset_name +
-                    ". Comprueba que has instalado todos los archivos " +
-                    tileset.tileset_name + "_partXX.png en Graphics/Tilesets.");
-
-            Debug.Log(
-                "Orden de páginas de " + tileset.tileset_name + ": " +
-                string.Join(" -> ", pagePaths.Select(
-                    p => Path.GetFileName(p)).ToArray()));
+                    tileset.tileset_name);
 
             List<Texture2D> pages = LoadTilesetPages(pagePaths);
 
@@ -780,22 +771,12 @@ public class PocketSumoMapImporter : EditorWindow
             AssetDatabase.SaveAssets();
             AssetDatabase.Refresh();
 
-            // Evitar que previsualizaciones importadas anteriormente
-            // permanezcan cargadas y aparezcan repetidas en la Scene View.
-            // Solo se cierran escenas *_NPCPreview dentro de Generated;
-            // los archivos .unity anteriores permanecen guardados en disco.
-            int closedPreviews = CloseOtherGeneratedPreviewScenes(
-                previewScene, outputFolder);
-
-            // Dejar activa la escena recién creada. Las escenas normales del
-            // usuario permanecen abiertas y los previews antiguos se descargan.
-            if (previewScene.IsValid() && previewScene.isLoaded)
-                SceneManager.SetActiveScene(previewScene);
+            if (previousScene.IsValid() && previousScene.isLoaded)
+                SceneManager.SetActiveScene(previousScene);
 
             Debug.Log(
                 "PREVIEW CON NPCs CREADO\n" +
                 "Mapa: " + map.map_name + " (ID " + map.map_id + ")\n" +
-                "Previsualizaciones anteriores cerradas: " + closedPreviews + "\n" +
                 "Tileset: " + tileset.name + "\n" +
                 "Capas: " + layerCount + "\n" +
                 "Tiles normales colocados: " + placedNormal + "\n" +
@@ -842,72 +823,6 @@ public class PocketSumoMapImporter : EditorWindow
                 "\n\nLas escenas anteriores no se han sustituido.",
                 "Aceptar");
         }
-    }
-
-    // Cierra otras previsualizaciones de este importador que sigan abiertas
-    // en el editor. No elimina ni modifica los archivos de escena guardados.
-    private static int CloseOtherGeneratedPreviewScenes(
-        Scene keepScene,
-        string generatedRoot)
-    {
-        if (string.IsNullOrEmpty(generatedRoot))
-            return 0;
-
-        string normalizedRoot = generatedRoot
-            .Replace('\\', '/')
-            .TrimEnd('/') + "/";
-
-        int closedCount = 0;
-
-        // Iterar de atrás hacia delante porque CloseScene cambia sceneCount.
-        for (int i = SceneManager.sceneCount - 1; i >= 0; i--)
-        {
-            Scene loadedScene = SceneManager.GetSceneAt(i);
-
-            if (!loadedScene.IsValid() ||
-                !loadedScene.isLoaded ||
-                loadedScene == keepScene ||
-                string.IsNullOrEmpty(loadedScene.path))
-                continue;
-
-            string scenePath = loadedScene.path.Replace('\\', '/');
-            string fileName = Path.GetFileNameWithoutExtension(scenePath);
-
-            bool previewNameMatches =
-                fileName.EndsWith(
-                    "_NPCPreview",
-                    StringComparison.OrdinalIgnoreCase) ||
-                loadedScene.name.EndsWith(
-                    "_NPCPreview",
-                    StringComparison.OrdinalIgnoreCase);
-
-            bool pathIsInsideGeneratedRoot =
-                scenePath.StartsWith(
-                    normalizedRoot,
-                    StringComparison.OrdinalIgnoreCase);
-
-            // Normalmente se exige la carpeta Generated. También se admite
-            // el nombre propio del preview porque algunos previews antiguos
-            // pueden haber sido guardados en una carpeta de salida distinta.
-            bool isGeneratedPreview =
-                previewNameMatches &&
-                (pathIsInsideGeneratedRoot ||
-                 loadedScene.name.EndsWith(
-                    "_NPCPreview",
-                    StringComparison.OrdinalIgnoreCase));
-
-            if (!isGeneratedPreview)
-                continue;
-
-            if (EditorSceneManager.CloseScene(loadedScene, true))
-                closedCount++;
-            else
-                Debug.LogWarning(
-                    "No se pudo cerrar la previsualización anterior: " +
-                    loadedScene.path);
-        }
-
-        return closedCount;
     }
 
     // ========================================================
@@ -1874,31 +1789,7 @@ public class PocketSumoMapImporter : EditorWindow
         }
 
         if (parts.Count > 0)
-        {
-            // Las páginas de PocketSumo se generan desde abajo hacia arriba:
-            // part00 contiene la zona inferior, part01 la central y part02
-            // la superior. Para reconstruir el orden de filas del tileset,
-            // debemos cargar la página con número más alto primero.
-            List<string> orderedParts = parts
-                .OrderByDescending(GetPartNumber)
-                .ToList();
-
-            // Evitar importaciones silenciosamente incompletas si falta una página.
-            int maxPart = orderedParts.Max(GetPartNumber);
-            HashSet<int> presentParts = new HashSet<int>(
-                orderedParts.Select(GetPartNumber));
-
-            for (int i = 0; i <= maxPart; i++)
-            {
-                if (!presentParts.Contains(i))
-                    throw new Exception(
-                        "Falta la página " + tilesetName + "_part" +
-                        i.ToString("00") + ".png. Instala todas las páginas " +
-                        "del paquete PocketSumo de tilesets.");
-            }
-
-            return orderedParts;
-        }
+            return parts.OrderBy(GetPartNumber).ToList();
 
         return fullImage == null
             ? new List<string>()
